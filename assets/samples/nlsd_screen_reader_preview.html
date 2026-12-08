@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Lenox School District 122 budget · Screen reader preview</title>
+<style>:root {
+  color-scheme: light;
+  --navy: #10293e;
+  --muted: #435469;
+  --paper: #fff;
+  --wash: #edf3f7;
+  --mint: #cff4e3;
+  --line: #bdcbd7;
+  --focus: #006a55;
+  --header-height: 12rem;
+  color: var(--navy);
+  background: var(--wash);
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: .2em; }
+button { font: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.pane:focus-visible { outline-offset: -4px; }
+.skip {
+  position: fixed;
+  top: .5rem;
+  left: .5rem;
+  z-index: 3;
+  padding: .6rem 1rem;
+  background: var(--paper);
+}
+.skip:not(:focus) { clip-path: inset(50%); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: .8rem clamp(.75rem, 2vw, 1.75rem);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.heading-row, .metrics, .control-row, nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .35rem .8rem;
+}
+h1 { margin: 0; font-size: clamp(1.12rem, 2.5vw, 1.5rem); line-height: 1.2; overflow-wrap: anywhere; }
+.status {
+  padding: .16rem .54rem;
+  border-radius: .25rem;
+  color: #114c38;
+  background: var(--mint);
+  font-size: .78rem;
+  font-weight: 750;
+}
+.status.advisory { color: #653700; background: #ffebce; }
+.status.fail, .status.error { color: #791a2c; background: #fde8ed; }
+.back-link { margin-left: auto; font-size: .88rem; font-weight: 700; }
+.metrics { margin: .5rem 0; font-size: .84rem; }
+.metrics div { display: flex; gap: .33rem; align-items: baseline; }
+.metrics dt { color: var(--muted); }
+.metrics dd { margin: 0; font-weight: 750; }
+.control-row { justify-content: space-between; }
+nav { max-height: min(18vh, 6.5rem); padding: .26rem; margin: -.26rem; overflow: auto; gap: .35rem; }
+nav a, #sync-scroll, .ordinal {
+  display: inline-grid;
+  place-items: center;
+  min-height: 2rem;
+  padding: .2rem .56rem;
+  border: 1px solid #6a7e8e;
+  border-radius: .34rem;
+  background: var(--paper);
+  color: var(--navy);
+  font-size: .83rem;
+  font-weight: 750;
+  text-decoration: none;
+  cursor: pointer;
+}
+nav a:hover, #sync-scroll:hover, .ordinal:hover { background: var(--wash); text-decoration: underline; }
+nav a[aria-current="page"], .ordinal[aria-pressed="true"] { background: var(--navy); color: white; }
+#sync-scroll[aria-pressed="true"] { background: var(--mint); }
+#sync-scroll { display: none; }
+.findings {
+  margin-top: .55rem;
+  padding: .3rem .6rem;
+  border-left: 3px solid #895417;
+  background: #fff2df;
+  color: #573400;
+  font-size: .84rem;
+}
+.findings summary { cursor: pointer; font-weight: 750; }
+.findings ul { max-height: 16vh; margin: .4rem 0; padding: 0 0 0 1.4rem; overflow: auto; overflow-wrap: anywhere; }
+.findings li + li { margin-top: .35rem; }
+
+.panes { display: none; }
+.pairs { width: min(100%, 54rem); margin: auto; }
+.page-pair, #preview { scroll-margin-top: calc(var(--header-height) + .5rem); }
+.page-pair { padding: .75rem; }
+.overlay-page { margin: 0; }
+.overlay-page figcaption { margin-bottom: .55rem; font-weight: 750; }
+.overlay-page img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: .28rem;
+  background: var(--paper);
+}
+.page-group { padding: 1rem 0 0; min-width: 0; }
+h2 { margin: 0 0 .6rem; font-size: 1.13rem; }
+.reader-block {
+  margin-bottom: .55rem;
+  padding: .65rem;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.reader-block.selected { border-color: var(--focus); box-shadow: inset 0 0 0 2px var(--focus); }
+.block-label { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; }
+.ordinal { min-width: 2.25rem; font-family: ui-monospace, monospace; }
+.entry { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem; margin: .25rem 0 0; }
+.entry span:last-child { flex: 1 1 9rem; min-width: 0; }
+.badge { border-radius: .22rem; background: #e7edf4; color: #233b51; padding: .1rem .35rem; font: 700 .78rem/1.4 ui-monospace, monospace; }
+.heading { background: #e8defb; color: #3f1978; }
+.table { background: #d8f1ee; color: #0c514d; }
+.figure { background: #ffe4c9; color: #783700; }
+.link { background: #dceaff; color: #154672; }
+.list { background: #e8efc8; color: #344719; }
+.figure-alt { margin: .5rem 0 0; padding: .6rem; background: #fff4e7; border-left: 3px solid #ac5a0b; }
+.figure-alt .badge { margin-right: .3rem; }
+.grid { margin: .55rem 0 0; max-width: 100%; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .84rem; }
+caption { text-align: left; padding-bottom: .35rem; color: var(--muted); }
+th, td { border: 1px solid #a6bac8; padding: .28rem clamp(.18rem, .48vw, .5rem); text-align: left; vertical-align: top; }
+th { background: #eaf6f6; }
+td .entry, th .entry { display: block; margin-top: .12rem; }
+
+footer {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  padding: .5rem clamp(.75rem, 2vw, 1.75rem);
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--muted);
+  font-size: .78rem;
+  overflow-wrap: anywhere;
+}
+footer code { font-size: .76rem; }
+
+@media (min-width: 960px) {
+  body.split { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
+  .split main { display: flex; flex: 1; min-height: 0; }
+  .split .panes { display: grid; grid-template-columns: minmax(0, 52fr) minmax(0, 48fr); width: 100%; }
+  .split .pairs { display: none; }
+  .split #sync-scroll { display: inline-grid; }
+  .pane { position: relative; min-height: 0; overflow: auto; overscroll-behavior: contain; overflow-anchor: none; }
+  #overlay-panel { border-right: 1px solid var(--line); background: #e5edf4; }
+  .pane > :is(.overlay-page, .page-group) { padding: 1rem clamp(.75rem, 1.7vw, 1.5rem); }
+  .pane > :last-child { min-height: 100%; }
+}
+
+@media (max-width: 959px) {
+  .ordinal { scroll-margin-top: calc(var(--header-height) + .5rem); }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#preview">Skip to preview</a>
+<header class="topbar">
+  <div class="heading-row"><h1>New Lenox School District 122 budget</h1><span class="status pass">PASS</span><a class="back-link" href="../../index.html">← Back to showcase</a></div>
+  <dl class="metrics"><div><dt>PDF/UA-1</dt><dd>0 errors</dd></div><div><dt>WCAG 2.2</dt><dd>0 errors</dd></div><div><dt>Visual Diff</dt><dd>0.0000%</dd></div>
+    <div><dt>Pages</dt><dd>1</dd></div></dl>
+  <div class="control-row">
+    <nav aria-label="Jump to page"><a href="#page-1" data-jump="1" aria-current="page">Page 1</a></nav>
+    <button id="sync-scroll" type="button" aria-label="Sync scroll" aria-pressed="true">Sync scroll: ON</button>
+  </div>
+
+</header>
+<main id="preview" tabindex="-1">
+  <div class="panes">
+    <div id="overlay-panel" class="pane" role="region" aria-label="Numbered page overlays" tabindex="0"></div>
+    <div id="reader-panel" class="pane" role="region" aria-label="Screen reader flow" tabindex="0"></div>
+  </div>
+  <div class="pairs">
+    <div class="page-pair" id="page-1">
+    <figure class="overlay-page" data-page="1">
+      <figcaption>Page 1 of 1</figcaption>
+      <img src="nlsd_order_p1.png" width="1224" height="1584" decoding="async"
+           alt="PDF page 1 with numbered reading-order overlays">
+    </figure>
+    <section class="page-group" data-page="1"><h2>Page 1</h2>
+      <div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#1 · Show page 1 overlay">#1</button> <span class="badge heading">H1</span></div><div class="entry"><span>New Lenox School District 122. 2025-2026 Legal Budget Dashboard</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#2 · Show page 1 overlay">#2</button> <span class="badge heading">H2</span></div><div class="entry"><span>Financial Summary - Operating Funds</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#3 · Show page 1 overlay">#3</button> <span class="badge body">P</span></div><div class="entry"><span>Projected Budget Surplus $ 4,412,393 Fund Balance Reserves $ 43,852,143 Reserve to Exp Ratio 63% Consecutive Years w/ Surplus 11</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#4 · Show page 1 overlay">#4</button> <span class="badge table">Table 14x4</span></div><div class="grid"><table><caption class="visually-hidden">Table 14x4</caption><tbody><tr><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Revenue Sources</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>$/ Student</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Total</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>%</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Property Tax</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 11,847</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 59,601,475</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>80%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Food Service</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 110</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 553,886</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>School Fees</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 227</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 1,142,976</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Evidence Based Funding Grant</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 1,147</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 5,770,194</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>8%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Transportation</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 534</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 2,686,352</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>State Grants</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 287</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 1,442,781</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Federal Grants</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 281</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 1,411,825</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Interest Income</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 261</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 1,313,878</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Tuition from Other Districts</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 10</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 50,000</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.1%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Other</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 25,000</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.0%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>iPad/Laptop Rotation Sales</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ -</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ -</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.0%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>PTO</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 22</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 109,117</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.1%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Total</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 14,730</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 74,107,484</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>100%</span></div></td></tr></tbody></table></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#5 · Show page 1 overlay">#5</button> <span class="badge table">Table 13x4</span></div><div class="grid"><table><caption class="visually-hidden">Table 13x4</caption><tbody><tr><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Expenditure Sources</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>$/ Student</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Total</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>%</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Salaries</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 7,521</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 37,837,034</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>54%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Benefits</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 2,846</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 14,319,087</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>21%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Textbooks</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 129</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 650,000</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Transportation</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 1,081</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 5,439,756</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>8%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Supplies / Services</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 887</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 4,462,017</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>6%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Technology</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 549</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 2,764,300</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Utility Bills</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 308</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 1,552,000</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Night Cleaning</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 199</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 1,000,127</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>School Building Supply Budgets</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 165</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 830,755</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Food Service</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 92</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 465,014</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Instructional Software</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 75</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 375,000</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.5%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Total</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 13,853</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$ 69,695,091</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>100%</span></div></td></tr></tbody></table></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#6 · Show page 1 overlay">#6</button> <span class="badge heading">H2</span></div><div class="entry"><span>Cash Reserves Used for Capital Projects (instead of using debt)</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#7 · Show page 1 overlay">#7</button> <span class="badge body">P</span></div><div class="entry"><span>Capital Projects Completed FY15 - FY25 $ 36,062,099</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#8 · Show page 1 overlay">#8</button> <span class="badge body">P</span></div><div class="entry"><span>Projected spend for Summer 2026 = $8M</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#9 · Show page 1 overlay">#9</button> <span class="badge heading">H2</span></div><div class="entry"><span>5 Year Tax Rate History</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#10 · Show page 1 overlay">#10</button> <span class="badge table">Table 7x4</span></div><div class="grid"><table><caption class="visually-hidden">Table 7x4</caption><tbody><tr><td><span class="badge table">TD</span></td><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Operating</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Debt Service</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Total</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>2.96</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.67</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3.63</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2023</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>3.11</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.73</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3.89</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2022</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>3.13</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.76</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3.95</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2021</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>3.16</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.79</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4.02</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2020</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>3.22</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.80</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4.02</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Average</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>3.12</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0.75</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3.90</span></div></td></tr></tbody></table></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#11 · Show page 1 overlay">#11</button> <span class="badge heading">H2</span></div><div class="entry"><span>5 Year Levy Variables</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#12 · Show page 1 overlay">#12</button> <span class="badge table">Table 7x3</span></div><div class="grid"><table><caption class="visually-hidden">Table 7x3</caption><tbody><tr><td><span class="badge table">TD</span></td><th scope="col"><span class="badge table">TH</span><div class="entry"><span>New Property</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>CPI*</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 23,833,421</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2.9%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2023</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 14,328,854</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3.4%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2022</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 19,223,769</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>6.5%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2021</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 20,961,578</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>7.0%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2020</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 21,007,721</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1.4%</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Average</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>$ 19,871,069</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4.2%</span></div></td></tr></tbody></table></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#13 · Show page 1 overlay">#13</button> <span class="badge body">P</span></div><div class="entry"><span>*PTELL caps increase rate at 5% maximum</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#14 · Show page 1 overlay">#14</button> <span class="badge heading">H2</span></div><div class="entry"><span>General Education Transportation</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#15 · Show page 1 overlay">#15</button> <span class="badge body">P</span></div><div class="entry"><span>Number of Buses 33 Number of Miles 459,986 Number of Students 4,757 Annual Cost (includes homeless) $ 3,668,433 Cost Per Student $ 771 Cost per Mile $ 7.98 Cost Per Bus $ 111,165 Cost Per Bus / Day $ 632</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#16 · Show page 1 overlay">#16</button> <span class="badge heading">H2</span></div><div class="entry"><span>Special Education Transportation</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#17 · Show page 1 overlay">#17</button> <span class="badge body">P</span></div><div class="entry"><span>Number of Buses 27 Number of Miles 239,344 Number of Students 171 Annual Cost (includes private routes) $ 1,771,323 Cost Per Student $ 10,359 Cost per Mile $ 7.40 Cost Per Bus $ 65,605 Cost Per Bus / Day $ 373</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#18 · Show page 1 overlay">#18</button> <span class="badge heading">H2</span></div><div class="entry"><span>Bond Debt (as of 6/30/26) (as of Sept 2025)</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#19 · Show page 1 overlay">#19</button> <span class="badge body">P</span></div><div class="entry"><span>Remaining Bond Interest Due $ 18,703,361 Remaining Bond Principal Due $ 95,707,558 Total Payments Due $ 114,410,920 Payments Due over the next year $ 13,254,255 Number of Years Until Paid Off 8</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#20 · Show page 1 overlay">#20</button> <span class="badge heading">H2</span></div><div class="entry"><span>Facilities (excluding NLSD12 staff)</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#21 · Show page 1 overlay">#21</button> <span class="badge body">P</span></div><div class="entry"><span>Number of Schools 12 Total Square Footage 811,381 Total Acres 260 Number of Maintenance Staff 4</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#22 · Show page 1 overlay">#22</button> <span class="badge body">P</span></div><div class="entry"><span>Annual Electric Cost $ 1,150,000 Annual Natural Gas Cost $ 402,000 Night Cleaning Contract Cost $ 1,000,127 All other O&amp;M Cost $ 1,458,137 Electric $ per sq ft. $ 1.42 Gas $ per sq ft. $ 0.50 Cleaning $ per sq ft. $ 1.23 All other $ per sq ft. $ 1.80</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#23 · Show page 1 overlay">#23</button> <span class="badge heading">H2</span></div><div class="entry"><span>Enrollment Forecast</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#24 · Show page 1 overlay">#24</button> <span class="badge table">Table 12x2</span></div><div class="grid"><table><caption class="visually-hidden">Table 12x2</caption><tbody><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>K</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>411</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>1</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>477</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>2</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>512</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>3</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>540</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>4</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>568</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>5</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>552</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>6</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>603</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>7</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>607</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>8</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>594</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Subtotal</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>4,864</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Cherry Hill</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>167</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Total</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>5,031</span></div></td></tr></tbody></table></div></div>
+    </section>
+  </div>
+
+  </div>
+</main>
+<footer><strong>Automated hard gates · PASS</strong>
+  <span>PDF SHA-256 <code>83cf7e82cba9610eae6b424755482ce475c487666cde5967d76f99e6b4db7bae</code></span>
+</footer>
+<script>(() => {
+  const layout = matchMedia("(min-width: 960px)");
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const header = document.querySelector(".topbar");
+  const sync = document.querySelector("#sync-scroll");
+  const panes = [document.querySelector("#overlay-panel"), document.querySelector("#reader-panel")];
+  const pairs = [...document.querySelectorAll(".page-pair")];
+  const overlays = pairs.map(pair => pair.querySelector(".overlay-page"));
+  const streams = pairs.map(pair => pair.querySelector(".page-group"));
+  const groups = [overlays, streams];
+  const unmapped = document.querySelector(".page-group:not([data-page])");
+  const jumps = [...document.querySelectorAll("[data-jump]")];
+  const targets = new Map();
+  const scripted = new WeakMap();
+  let activePage = 0;
+  let activeSide = 1;
+  let animation = 0;
+  let previousTime = 0;
+
+  function setCurrent(index) {
+    if (index === activePage) return;
+    jumps[activePage].removeAttribute("aria-current");
+    activePage = index;
+    jumps[index].setAttribute("aria-current", "page");
+  }
+
+  function animate(time) {
+    animation = 0;
+    const step = 1 - Math.exp(-Math.max(16, time - previousTime) / 55);
+    previousTime = time;
+    for (const [pane, target] of targets) {
+      const end = Math.min(target, pane.scrollHeight - pane.clientHeight);
+      const delta = end - pane.scrollTop;
+      if (reducedMotion.matches || Math.abs(delta) <= 1) {
+        pane.scrollTop = end;
+        targets.delete(pane);
+      } else {
+        pane.scrollTop += delta * step;
+      }
+      scripted.set(pane, pane.scrollTop);
+    }
+    if (targets.size) animation = requestAnimationFrame(animate);
+  }
+
+  function move(pane, top) {
+    targets.set(pane, top);
+    if (!animation) {
+      previousTime = performance.now();
+      animation = requestAnimationFrame(animate);
+    }
+  }
+
+  function pagePosition(pane, pages) {
+    const top = pane.scrollTop;
+    let index = pages.findLastIndex(page => page.offsetTop <= top + 1);
+    index = Math.max(0, index);
+    const start = pages[index].offsetTop;
+    const end = pageEnd(pane, pages, index);
+    return {index, progress: Math.max(0, Math.min(1, (top - start) / Math.max(1, end - start)))};
+  }
+
+  function pageEnd(pane, pages, index) {
+    return pages[index + 1]?.offsetTop ?? pane.scrollHeight - pane.clientHeight;
+  }
+
+  // Both panels use the same page index and a fraction of that page's scroll range.
+  function synchronize(source, destination) {
+    const pane = panes[source];
+    if (pane.scrollTop === scripted.get(pane)) return;
+    targets.delete(pane);
+    activeSide = source;
+    const {index, progress} = pagePosition(pane, groups[source]);
+    setCurrent(index);
+    if (sync.getAttribute("aria-pressed") === "true") {
+      const other = panes[destination];
+      const otherPages = groups[destination];
+      const start = otherPages[index].offsetTop;
+      move(other, start + progress * (pageEnd(other, otherPages, index) - start));
+    }
+  }
+
+  function goToPage(index, selection = false) {
+    setCurrent(index);
+    if (!layout.matches) {
+      pairs[index].scrollIntoView({
+        block: "start", behavior: reducedMotion.matches ? "instant" : "smooth"
+      });
+      return;
+    }
+    for (const [side, pane] of panes.entries()) {
+      const pages = groups[side];
+      if (!selection || (side === 0 && pagePosition(pane, pages).index !== index)) {
+        move(pane, pages[index].offsetTop);
+      }
+    }
+  }
+
+  function useLayout() {
+    targets.clear();
+    document.body.classList.toggle("split", layout.matches);
+    for (const [index, pair] of pairs.entries()) {
+      if (layout.matches) {
+        panes[0].append(overlays[index]);
+        panes[1].append(streams[index]);
+      } else {
+        pair.append(overlays[index], streams[index]);
+      }
+    }
+    if (unmapped) (layout.matches ? panes[1] : document.querySelector(".pairs")).append(unmapped);
+    if (layout.matches) {
+      for (const [side, pane] of panes.entries()) {
+        pane.scrollTop = groups[side][activePage].offsetTop;
+        scripted.set(pane, pane.scrollTop);
+      }
+    } else if (activePage > 0) {
+      pairs[activePage].scrollIntoView({block: "start"});
+    }
+  }
+
+  panes.forEach((pane, side) => {
+    pane.addEventListener("scroll", () => synchronize(side, 1 - side), {passive: true});
+    for (const input of ["wheel", "touchstart", "pointerdown", "keydown"]) {
+      pane.addEventListener(input, () => targets.delete(pane), {passive: true});
+    }
+  });
+  for (const [index, jump] of jumps.entries()) {
+    jump.addEventListener("click", event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      goToPage(index);
+    });
+  }
+  sync.addEventListener("click", () => {
+    const enabled = sync.getAttribute("aria-pressed") !== "true";
+    sync.setAttribute("aria-pressed", enabled);
+    sync.textContent = `Sync scroll: ${enabled ? "ON" : "OFF"}`;
+    targets.clear();
+    if (enabled) {
+      scripted.delete(panes[activeSide]);
+      synchronize(activeSide, 1 - activeSide);
+    }
+  });
+  document.querySelector("#preview").addEventListener("click", event => {
+    const block = event.target.closest(".reader-block");
+    const control = block?.querySelector(".ordinal");
+    if (!control || (event.target !== control && !getSelection().isCollapsed)) return;
+    const selected = document.querySelector(".reader-block.selected");
+    selected?.classList.remove("selected");
+    selected?.querySelector(".ordinal").setAttribute("aria-pressed", "false");
+    block.classList.add("selected");
+    control.setAttribute("aria-pressed", "true");
+    activeSide = 1;
+    goToPage(Number(block.closest("[data-page]").dataset.page) - 1, true);
+  });
+  new ResizeObserver(() => {
+    document.documentElement.style.setProperty("--header-height", `${header.offsetHeight}px`);
+  }).observe(header);
+  window.addEventListener("scroll", () => {
+    if (layout.matches) return;
+    const index = pairs.findLastIndex(pair => pair.getBoundingClientRect().top <= header.offsetHeight + 9);
+    setCurrent(Math.max(0, index));
+  }, {passive: true});
+  layout.addEventListener("change", useLayout);
+  const initialPage = pairs.findIndex(pair => "#" + pair.id === location.hash);
+  if (initialPage >= 0) setCurrent(initialPage);
+  useLayout();
+})();
+</script>
+</body>
+</html>
