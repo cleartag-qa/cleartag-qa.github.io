@@ -17,8 +17,8 @@ Each sample includes both the remediated PDF and its matching QA Sign-Off report
 
 Download any PDF from `assets/` and verify independently using:
 
-- **PAC 2024** (PDF Accessibility Checker)
-- **axesCheck** (`https://axescheck.com/`)
+- **PAC 2024** (PDF Accessibility Checker, Windows)
+- **axesCheck** (`https://check.axes4.com/en`)
 - **veraPDF** (`verapdf --flavour ua1 <file.pdf>`)
 
 ## Contact
