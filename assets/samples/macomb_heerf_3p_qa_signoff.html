@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Macomb Community College HEERF | QA Sign-Off | ClearTag QA</title>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../../index.html">ClearTag <span>QA</span></a>
+      <nav aria-label="Main"><a href="../../index.html#samples">All samples</a></nav>
+    </div>
+  </header>
+  <main class="wrap section report" id="main" tabindex="-1">
+    <h1>Macomb Community College HEERF QA sign-off</h1>
+    <p class="report-meta">3 pages remediated · PDF/UA-1 (ISO 14289-1) · 2026-12-03 12:56 UTC</p>
+    <div class="report-actions">
+      <a class="button" href="macomb_heerf_3p_remediated.pdf" download>Download sample PDF</a>
+      <a class="button" href="macomb_heerf_3p_qa_signoff.md" download>Download original sign-off (Markdown)</a>
+    </div>
+    <h2>Automated validation</h2>
+    <table aria-label="Sample validation results">
+      <thead><tr><th scope="col">Check</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">veraPDF failed rules</th><td>10</td><td>0</td></tr>
+        <tr><th scope="row">veraPDF failed checks</th><td>1,465</td><td>0</td></tr>
+        <tr><th scope="row">Visual pixel change (150 DPI)</th><td>Baseline</td><td>0.0000%</td></tr>
+      </tbody>
+    </table>
+    <h2>axesCheck result</h2>
+    <p>PDF/UA and WCAG Fulfilled.</p>
+    <p class="fine">Recorded in the final project QA log. The original Markdown sign-off was generated before axesCheck verification.</p>
+    <h2>Structural remediation</h2>
+    <ul>
+       <li><strong>Document Metadata &amp; Viewer Settings</strong>: Set document <code>/Title</code>, <code>/Lang</code> (<code>en-US</code>), <code>/DisplayDocTitle true</code>, <code>/MarkInfo /Marked true</code>, and PDF/UA-1 XMP identifier (<code>pdfuaid:part=1</code>).</li>
+       <li><strong>Logical Reading Order &amp; Hierarchy</strong>: Corrected multi-column reading sequence and enforced sequential heading levels (<code>H1</code>–<code>H6</code>) without skipped levels.</li>
+       <li><strong>Artifacts</strong>: Tagged repeating headers, footers, page numbers, and decorative rules as <code>/Artifact</code> so assistive technologies skip redundant chrome.</li>
+       <li><strong>Complex Tables</strong>: Applied <code>&lt;TH&gt;</code> header tags, <code>/Scope</code> (<code>Column</code>/<code>Row</code>), <code>/ColSpan</code>/<code>/RowSpan</code>, and explicit <code>/ID</code> + <code>/Headers</code> associations for merged/multi-level headers.</li>
+       <li><strong>Non-Text Content</strong>: Added concise, context-accurate <code>/Alt</code> text for all informative figures and charts.</li>
+    </ul>
+    <h2>Manual checks in the original report</h2>
+    <ul>
+       <li><strong>Logical Reading Flow Audit</strong>: Reviewed extracted structure stream against source page layouts — <code>PENDING VISION JUDGE / HUMAN REVIEW</code></li>
+       <li><strong>Complex Table Header Announcement</strong>: Spot-checked in Adobe Acrobat Reader with VoiceOver — <code>PENDING VOICEOVER SPOT-CHECK</code></li>
+       <li><strong>Alternative Text Accuracy</strong>: Verified descriptive accuracy against visual figures — <code>PENDING ALT-TEXT REVIEW</code></li>
+    </ul>
+  </main>
+</body>
+</html>
