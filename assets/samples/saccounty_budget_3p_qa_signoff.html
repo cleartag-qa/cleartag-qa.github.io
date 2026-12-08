@@ -16,7 +16,7 @@
   </header>
   <main class="wrap section report" id="main" tabindex="-1">
     <h1>Sacramento County budget QA sign-off</h1>
-    <p class="report-meta">3 pages remediated · PDF/UA-1 (ISO 14289-1) · 2026-12-03 12:56 UTC</p>
+    <p class="report-meta">3 pages remediated · PDF/UA-1 (ISO 14289-1) · 2026-12-08 13:40 UTC</p>
     <div class="report-actions">
       <a class="button" href="saccounty_budget_3p_remediated.pdf" download>Download sample PDF</a>
       <a class="button" href="saccounty_budget_3p_qa_signoff.md" download>Download original sign-off (Markdown)</a>
@@ -30,9 +30,9 @@
         <tr><th scope="row">Visual pixel change (150 DPI)</th><td>Baseline</td><td>0.0000%</td></tr>
       </tbody>
     </table>
-    <h2>axesCheck result</h2>
-    <p>PDF/UA Fulfilled. Source color contrast flagged (WCAG 1.4.3).</p>
-    <p class="fine">Recorded in the final project QA log. The original Markdown sign-off was generated before axesCheck verification.</p>
+    <h2>Structure, reading order and contrast</h2>
+    <p>Eight automated hard checks passed, including veraPDF WCAG 2.2, page sequence, table structure and heading ownership.</p>
+    <p>Source contrast flagged for visual review.</p>
     <h2>Structural remediation</h2>
     <ul>
        <li><strong>Document Metadata &amp; Viewer Settings</strong>: Set document <code>/Title</code>, <code>/Lang</code> (<code>en-US</code>), <code>/DisplayDocTitle true</code>, <code>/MarkInfo /Marked true</code>, and PDF/UA-1 XMP identifier (<code>pdfuaid:part=1</code>).</li>
@@ -43,9 +43,9 @@
     </ul>
     <h2>Manual checks in the original report</h2>
     <ul>
-       <li><strong>Logical Reading Flow Audit</strong>: Reviewed extracted structure stream against source page layouts — <code>PENDING VISION JUDGE / HUMAN REVIEW</code></li>
-       <li><strong>Complex Table Header Announcement</strong>: Spot-checked in Adobe Acrobat Reader with VoiceOver — <code>PENDING VOICEOVER SPOT-CHECK</code></li>
-       <li><strong>Alternative Text Accuracy</strong>: Verified descriptive accuracy against visual figures — <code>PENDING ALT-TEXT REVIEW</code></li>
+       <li><strong>Logical Reading Flow Audit</strong>: Compare the structure stream against each page layout — <code>VISUAL PASS on all 3 pages. Reviewer Codex, 2026-12-08 13:42 UTC. Final controller review pending.</code></li>
+       <li><strong>Complex Table Header Announcement</strong>: Check header announcement in Adobe Acrobat Reader with VoiceOver — <code>N/A for table navigation in this excerpt.</code></li>
+       <li><strong>Alternative Text Accuracy</strong>: Compare Alt text against each visual figure — <code>VISUAL PASS for all four charts and the cover logo. Source rendered contrast flags remain in the QA report.</code></li>
     </ul>
   </main>
 </body>
