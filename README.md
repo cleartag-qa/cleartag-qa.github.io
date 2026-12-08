@@ -25,3 +25,4 @@ Download any PDF from `assets/` and verify independently using:
 
 - **Principal:** Owen — Harborline Desk (Hong Kong, UTC+8 overnight turnaround)
 - **Intake:** harborline.desk@gmail.com
+- **Escrow / Portfolio:** https://contra.com/owen_harborline_desk_3mhc63gm
