@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macomb Community College HEERF · Screen reader preview</title>
+<style>:root {
+  color-scheme: light;
+  --navy: #10293e;
+  --muted: #435469;
+  --paper: #fff;
+  --wash: #edf3f7;
+  --mint: #cff4e3;
+  --line: #bdcbd7;
+  --focus: #006a55;
+  --header-height: 12rem;
+  --full-header-height: 12rem;
+  --page-header-height: 2.75rem;
+  --pane-gutter: clamp(.75rem, 1.7vw, 1.5rem);
+  color: var(--navy);
+  background: var(--wash);
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: .2em; }
+button { font: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.pane:focus-visible { outline-offset: -4px; }
+.skip {
+  position: fixed;
+  top: .5rem;
+  left: .5rem;
+  z-index: 4;
+  padding: .6rem 1rem;
+  background: var(--paper);
+}
+.skip:not(:focus) { clip-path: inset(50%); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+
+.topbar-shell {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+.topbar {
+  padding-inline: clamp(.75rem, 2vw, 1.75rem);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-details {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 180ms ease;
+}
+.topbar.is-compact .topbar-details { grid-template-rows: 0fr; }
+.details-clip { min-height: 0; overflow: hidden; }
+.details-body { padding: .75rem .25rem .35rem; }
+.heading-row, .metrics {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .35rem .8rem;
+}
+h1 { margin: 0; font-size: clamp(1.12rem, 2.5vw, 1.5rem); line-height: 1.2; overflow-wrap: anywhere; }
+.status {
+  padding: .16rem .54rem;
+  border-radius: .25rem;
+  color: #114c38;
+  background: var(--mint);
+  font-size: .78rem;
+  font-weight: 750;
+}
+.status.advisory { color: #653700; background: #ffebce; }
+.status.fail, .status.error { color: #791a2c; background: #fde8ed; }
+.back-link { margin-left: auto; font-size: .88rem; font-weight: 700; white-space: nowrap; }
+.metrics { margin: .5rem 0 0; font-size: .84rem; }
+.metrics div { display: flex; gap: .33rem; align-items: baseline; }
+.metrics dt { color: var(--muted); }
+.metrics dd { margin: 0; font-weight: 750; }
+.control-row { display: flex; align-items: center; gap: .45rem; min-height: 3.125rem; }
+nav {
+  display: flex;
+  min-width: 0;
+  gap: .35rem;
+  padding: .25rem;
+  margin-left: -.25rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.control-row > button { flex: none; }
+.control-row > :is(.qa-brand, .back-link) { margin-left: auto; }
+.topbar .qa-brand { flex: 0 1 auto; max-width: 40%; }
+.topbar .qa-brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+nav a, #sync-scroll, #details-toggle, .ordinal {
+  display: inline-grid;
+  place-items: center;
+  min-height: 2rem;
+  padding: .2rem .56rem;
+  border: 1px solid #6a7e8e;
+  border-radius: .34rem;
+  background: var(--paper);
+  color: var(--navy);
+  font-size: .83rem;
+  font-weight: 750;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+nav a:hover, #sync-scroll:hover, #details-toggle:hover, .ordinal:hover { background: var(--wash); text-decoration: underline; }
+nav a[aria-current="page"], .ordinal[aria-pressed="true"] { background: var(--navy); color: white; }
+#sync-scroll[aria-pressed="true"] { background: var(--mint); }
+#sync-scroll, #details-toggle { display: none; }
+.preview-ready #sync-scroll, .topbar.is-scrolled #details-toggle, #details-toggle:focus { display: inline-grid; }
+.findings {
+  margin-top: .55rem;
+  padding: .3rem .6rem;
+  border-left: 3px solid #895417;
+  background: #fff2df;
+  color: #573400;
+  font-size: .84rem;
+}
+.findings summary { cursor: pointer; font-weight: 750; outline-offset: 0; }
+.findings ul { max-height: 16vh; margin: .4rem 0; padding: 0 0 0 1.4rem; overflow: auto; overflow-wrap: anywhere; }
+.findings li + li { margin-top: .35rem; }
+
+.panes { display: none; }
+.pairs { width: min(100%, 54rem); margin: auto; }
+.page-pair, #preview { scroll-margin-top: calc(var(--header-height) + .5rem); }
+.overlay-page, .page-group { display: flow-root; margin: 0; min-width: 0; }
+.overlay-page figcaption, .page-group > h2 {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 2;
+  min-height: var(--page-header-height);
+  margin: 0 0 .75rem;
+  padding: .45rem var(--pane-gutter);
+  border-bottom: 1px solid var(--line);
+  background: rgba(237, 243, 247, .96);
+  backdrop-filter: blur(6px);
+}
+.overlay-page figcaption { background: rgba(229, 237, 244, .96); font-weight: 750; }
+.overlay-page img {
+  display: block;
+  width: calc(100% - 2 * var(--pane-gutter));
+  height: auto;
+  margin: 0 var(--pane-gutter) .9rem;
+  border: 1px solid var(--line);
+  border-radius: .28rem;
+  background: var(--paper);
+}
+.page-group > h2 { font-size: 1.13rem; }
+.page-group > p { margin: 0 var(--pane-gutter) .9rem; }
+.reader-block {
+  margin: 0 var(--pane-gutter) .55rem;
+  padding: .65rem;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.reader-block:last-child { margin-bottom: .9rem; }
+.reader-block, .ordinal { scroll-margin-top: calc(var(--page-header-height) + .5rem); }
+.reader-block.selected { border-color: var(--focus); box-shadow: inset 0 0 0 2px var(--focus); }
+.block-label { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; }
+.ordinal { min-width: 2.25rem; font-family: ui-monospace, monospace; }
+.entry { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem; margin: .25rem 0 0; }
+.entry span:last-child { flex: 1 1 9rem; min-width: 0; }
+.badge { border-radius: .22rem; background: #e7edf4; color: #233b51; padding: .1rem .35rem; font: 700 .78rem/1.4 ui-monospace, monospace; }
+.heading { background: #e8defb; color: #3f1978; }
+.table { background: #d8f1ee; color: #0c514d; }
+.figure { background: #ffe4c9; color: #783700; }
+.link { background: #dceaff; color: #154672; }
+.list { background: #e8efc8; color: #344719; }
+.figure-alt { margin: .5rem 0 0; padding: .6rem; background: #fff4e7; border-left: 3px solid #ac5a0b; }
+.figure-alt .badge { margin-right: .3rem; }
+.grid { margin: .55rem 0 0; max-width: 100%; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .84rem; }
+caption { text-align: left; padding-bottom: .35rem; color: var(--muted); }
+th, td { border: 1px solid #a6bac8; padding: .28rem clamp(.18rem, .48vw, .5rem); text-align: left; vertical-align: top; }
+th { background: #eaf6f6; }
+td .entry, th .entry { display: block; margin-top: .12rem; }
+
+footer {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  padding: .5rem clamp(.75rem, 2vw, 1.75rem);
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--muted);
+  font-size: .78rem;
+  overflow-wrap: anywhere;
+}
+footer code { font-size: .76rem; }
+
+@media (min-width: 960px) {
+  body.split { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
+  .split main { display: flex; flex: 1; min-height: 0; }
+  .split .panes { display: grid; grid-template-columns: minmax(0, 52fr) minmax(0, 48fr); width: 100%; }
+  .split .pairs { display: none; }
+  .pane { position: relative; min-height: 0; overflow: auto; overscroll-behavior: contain; overflow-anchor: none; }
+  #overlay-panel { border-right: 1px solid var(--line); background: #e5edf4; }
+  .pane :is(.overlay-page figcaption, .page-group > h2) { top: 0; }
+  .pane > :last-child { min-height: 100%; }
+}
+
+@media (width < 960px) {
+  /* Reserve the expanded height so collapsing the sticky bar leaves the document in place. */
+  .preview-ready { overflow-anchor: none; }
+  .preview-ready .topbar-shell { height: 0; }
+  .preview-ready main { padding-top: var(--full-header-height); }
+  .reader-block, .ordinal { scroll-margin-top: calc(var(--header-height) + var(--page-header-height) + .5rem); }
+}
+
+@media (max-width: 480px) {
+  .topbar { padding-inline: .5rem; }
+  .control-row { gap: .28rem; }
+  .control-row button, nav a { padding-inline: .34rem; font-size: .76rem; }
+  .back-link { font-size: .75rem; }
+  .topbar .qa-brand { max-width: 33%; font-size: .76rem; }
+  .topbar .qa-brand img { max-width: 56px; max-height: 26px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topbar-details { transition: none; }
+}
+
+.qa-brand{display:inline-flex;align-items:center;gap:.55em;max-width:100%;min-width:0;
+ font-weight:750;line-height:1.2;vertical-align:middle}
+.qa-brand--badge{padding:.35em .75em;background:#fff;color:#0F2942;border-radius:8px;
+ box-shadow:0 1px 2px rgba(15,41,66,.14)}
+.qa-brand img{display:block;flex:none;width:auto;height:auto;max-width:96px;max-height:30px}
+.qa-brand span{min-width:0;overflow-wrap:anywhere}
+
+.topbar { background: #0F2942; color: white; }
+.topbar .metrics dt { color: #CBD5E1; }
+.topbar a:focus-visible, .topbar button:focus-visible { outline-color: #A7F3D0; }
+nav a[aria-current="page"] { background: #D7E5F4; color: #0F2942; }
+@media (max-width: 44rem) {
+  .control-row:has(.qa-brand--badge) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    padding-block: .35rem;
+  }
+  .control-row:has(.qa-brand--badge) nav { grid-area: 1 / 1 / 2 / 3; }
+  .control-row:has(.qa-brand--badge) .back-link { grid-area: 1 / 3; }
+  .topbar .qa-brand--badge { grid-area: 2 / 1; justify-self: start; margin-left: 0; max-width: 100%; }
+  .topbar .qa-brand--badge span { overflow: visible; white-space: normal; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#preview">Skip to preview</a>
+<div class="topbar-shell">
+  <header class="topbar">
+    <div class="topbar-details" id="preview-details">
+      <div class="details-clip"><div class="details-body">
+        <div class="heading-row"><h1>Macomb Community College HEERF</h1><span class="status pass">PASS</span></div>
+        <dl class="metrics"><div><dt>PDF/UA-1</dt><dd>0 errors</dd></div><div><dt>WCAG 2.2</dt><dd>0 errors</dd></div><div><dt>Visual Diff</dt><dd>0.0000%</dd></div>
+          <div><dt>Pages</dt><dd>3</dd></div></dl>
+<details class="findings"><summary>QA findings · Reading order / speech</summary><ul><li><strong>Reading order / speech · PASS</strong><div>Page 1 [P] long underscore run: PR/Award Number(s): P425F201903 P425J _________ P425K: _________ P425L _________ P425M: _________ P425N: ________</div><div>Page 1 [P] long underscore run: Total Amount of Funds Awarded: Section (a)(1) Institutional Portion: $17,834,183 Section (a)(2): ____________ Section (a)(3): ___________ Final Report? ☐</div></li></ul></details>
+      </div></div>
+    </div>
+    <div class="control-row">
+      <nav aria-label="Jump to page"><a href="#page-1" data-jump="1" aria-current="page">Page 1</a><a href="#page-2" data-jump="2">Page 2</a><a href="#page-3" data-jump="3">Page 3</a></nav>
+      <button id="sync-scroll" type="button" aria-label="Sync scroll" aria-pressed="true">Sync scroll: ON</button>
+      <button id="details-toggle" type="button" aria-controls="preview-details" aria-expanded="true">Hide ▴</button>
+      <div class="qa-brand qa-brand--badge" title="Northstar Civic Digital"><img src="data:image/png;base64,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" width="360" height="360" alt=""><span>Northstar Civic Digital</span></div><a class="back-link" href="../../index.html#samples">← Back to samples</a>
+    </div>
+  </header>
+</div>
+<main id="preview" tabindex="-1">
+  <div class="panes">
+    <div id="overlay-panel" class="pane" role="region" aria-label="Numbered page overlays" tabindex="0"></div>
+    <div id="reader-panel" class="pane" role="region" aria-label="Screen reader flow" tabindex="0"></div>
+  </div>
+  <div class="pairs">
+    <div class="page-pair" id="page-1">
+    <figure class="overlay-page" data-page="1">
+      <figcaption>Page 1 of 3</figcaption>
+      <img src="macomb_order_p1.png" width="1584" height="1224" decoding="async"
+           alt="PDF page 1 with numbered reading-order overlays">
+    </figure>
+    <section class="page-group" data-page="1"><h2>Page 1</h2>
+      <div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#1 · Show page 1 overlay">#1</button> <span class="badge heading">H1</span></div><div class="entry"><span>Quarterly Budget and Expenditure Reporting for HEERF I, II, and III (a)(1) Institutional Portion, (a)(2), and (a)(3), if applicable</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#2 · Show page 1 overlay">#2</button> <span class="badge body">P</span></div><div class="entry"><span>Institution Name: Macomb Community College Date of Report: 04/08/22 Covering Quarter Ending: 03/31/22</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#3 · Show page 1 overlay">#3</button> <span class="badge body">P</span></div><div class="entry"><span>PR/Award Number(s): P425F201903 P425J _________ P425K: _________ P425L _________ P425M: _________ P425N: ________</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#4 · Show page 1 overlay">#4</button> <span class="badge body">P</span></div><div class="entry"><span>Total Amount of Funds Awarded: Section (a)(1) Institutional Portion: $17,834,183 Section (a)(2): ____________ Section (a)(3): ___________ Final Report? ☐</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#5 · Show page 1 overlay">#5</button> <span class="badge table">Table 9x5</span></div><div class="grid"><table><caption class="visually-hidden">Table 9x5</caption><tbody><tr><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Category</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Amount in (a)(1) institutional dollars</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Amount in (a)(2) dollars, if applicable</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Amount in (a)(3) dollars, if applicable</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Explanatory Notes</span></div></th></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Providing additional emergency financial aid grants to students. 1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$31,000</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Providing reimbursements for tuition, housing, room and board, or other fee refunds.</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Providing tuition discounts.</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Covering the cost of providing additional technology hardware to students, such as laptops or tablets, or covering the added cost of technology fees.</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Providing or subsidizing the costs of high-speed internet to students or faculty to transition to an online environment.</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Subsidizing off-campus housing costs due to dormitory closures or decisions to limit housing to one student per room; subsidizing housing costs to reduce housing density; paying for hotels or other off-campus housing for students who need to be isolated; paying travel expenses for students who need to leave campus early due to coronavirus infections or campus interruptions.</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Subsidizing food service to reduce density in eating facilities, to provide pre-packaged meals, or to add hours to food service operations to accommodate social distancing.</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Costs related to operating additional class sections to enable social distancing, such as those for hiring more instructors and increasing campus hours of operations.</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr></tbody></table></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#6 · Show page 1 overlay">#6</button> <span class="badge list">L</span></div><div class="entry"><span class="badge list">LI</span><span>1 To support expenses related to the disruption of campus operations due to coronavirus consistent with applicable law. This includes eligible expenses under a student’s cost of attendance under CARES Act Section 18004(c), or any component of a student’s cost of attendance or for emergency costs that arise due to coronavirus, such as tuition, food, housing, health care (including mental health care), or child care, per Section 314(c) of the Coronavirus Response and Relief Supplemental Appropriations Act, 2021 (CRRSAA), and Section 2003 of the American Rescue Plan Act of 2021 (ARP).</span></div></div>
+    </section>
+  </div><div class="page-pair" id="page-2">
+    <figure class="overlay-page" data-page="2">
+      <figcaption>Page 2 of 3</figcaption>
+      <img src="macomb_order_p2.png" width="1584" height="1224" loading="lazy" decoding="async"
+           alt="PDF page 2 with numbered reading-order overlays">
+    </figure>
+    <section class="page-group" data-page="2"><h2>Page 2</h2>
+      <div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#1 · Show page 2 overlay">#1</button> <span class="badge table">Table 8x5</span></div><div class="grid"><table><caption class="visually-hidden">Table 8x5</caption><tbody><tr><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Category</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Amount in (a)(1) institutional dollars</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Amount in (a)(2) dollars, if applicable</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Amount in (a)(3) dollars, if applicable</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Explanatory Notes</span></div></th></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Campus safety and operations. 2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$81,971</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Purchasing, leasing, or renting additional instructional equipment and supplies (such as laboratory equipment or computers) to reduce the number of students sharing equipment or supplies during a class period and to provide time for disinfection between uses.</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$916,818</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Replacing lost revenue from academic sources. 3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$3,398,000</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Replacing lost revenue from auxiliary services sources (i.e., cancelled ancillary events; disruption of food service, dorms, childcare, or other facilities; cancellation of use of campus venues by other organizations, lost parking revenue, etc.). 3</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Purchasing faculty and staff training in online instruction; or paying additional funds to staff who are providing training in addition to their regular job responsibilities.</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$15,760</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Purchasing, leasing, or renting additional equipment or software to enable distance learning, or upgrading campus wi-fi access or extending open networks to parking lots or public spaces, etc.</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Other Uses of (a)(1) Institutional Portion funds. 4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$1,756,527</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>$24,728 IT Consulting –Security Project $50,000 – Desigo BAS Upgrade $533,527 Prox door expansion $11,581 Master system integrator air quality $753,036 – Prox Card Expansion $144,546 Plumbing &amp; Heating $1,727 Touchless drinking fountains $62,301 - HVAC</span></div></td></tr></tbody></table></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#2 · Show page 2 overlay">#2</button> <span class="badge list">L</span></div><div class="entry"><span class="badge list">LI</span><span>2 Including costs or expenses related to the disinfecting and cleaning of dorms and other campus facilities, purchases of personal protective equipment (PPE), purchases of cleaning supplies, adding personnel to increase the frequency of cleaning, the reconfiguration of facilities to promote social distancing, etc.</span></div><div class="entry"><span class="badge list">LI</span><span>3</span></div><div class="entry"><span class="badge body">LBody</span><span>Please see the Department’s</span></div><div class="entry"><span class="badge link">Link</span><span>HEERF Lost Revenue FAQs</span></div><div class="entry"><span class="badge body">LBody</span><span>(March 19, 2021) for more information regarding what may be appropriately included in an estimate of lost revenue.</span></div><div class="entry"><span class="badge list">LI</span><span>4 Please post additional documentation as appropriate and briefly explain in the “Explanatory Notes” section. Please note that funds for (a)(1) Institutional Portion may be used to defray expenses associated with coronavirus (including lost revenue, reimbursement for expenses already incurred, technology costs associated with a transition to distance education, faculty and staff trainings, and payroll).</span></div></div>
+    </section>
+  </div><div class="page-pair" id="page-3">
+    <figure class="overlay-page" data-page="3">
+      <figcaption>Page 3 of 3</figcaption>
+      <img src="macomb_order_p3.png" width="1584" height="1224" loading="lazy" decoding="async"
+           alt="PDF page 3 with numbered reading-order overlays">
+    </figure>
+    <section class="page-group" data-page="3"><h2>Page 3</h2>
+      <div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#1 · Show page 3 overlay">#1</button> <span class="badge table">Table 5x5</span></div><div class="grid"><table><caption class="visually-hidden">Table 5x5</caption><tbody><tr><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Category</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Amount in (a)(1) institutional dollars</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Amount in (a)(2) dollars, if applicable</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Amount in (a)(3) dollars, if applicable</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>Explanatory Notes</span></div></th></tr><tr><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>$19,000 PeriopSim Learning System $96,924– Network Switches $42,120 – Replacement laptops $971 – Video Conferencing 13,398 – Replacement printers $2,668 Bags/Food to Restock Food Pantry</span></div></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Other Uses of (a)(2) or (a)(3) funds, if applicable. 5</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Quarterly Expenditures for Each Program</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>$6,200,076</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><td><span class="badge table">TD</span><div class="entry"><span>Total of Quarterly Expenditures</span></div></td><td colspan="4"><span class="badge table">TD</span><div class="entry"><span>$6,200,076</span></div></td></tr></tbody></table></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#2 · Show page 3 overlay">#2</button> <span class="badge heading">H2</span></div><div class="entry"><span>Form Instructions</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#3 · Show page 3 overlay">#3</button> <span class="badge body">P</span></div><div class="entry"><span>Completing the Form: On each form, fill out the institution of higher education (IHE or institution) name, the date of the report, the appropriate quarter the report covers (September 30, December 31, March 31, June 30), the 11-digit PR/Award Number (number is found in Box 2 of your Grant Award Notification (GAN)) for each HEERF grant funding stream as applicable, the total amount of funds awarded by the Department (including reserve funds if awarded), and check the box if the report is a “final report.” Institutions that expended HEERF grant funds during the calendar quarter from January 1 – March 30, 2021 are required to post the quarterly report that involved the expenditure of HEERF II CRRSAA and HEERF I CARES Act funds. The Department did not previously affirmatively indicate this reporting requirement was in place for HEERF II CRRSAA funds. As such, institutions may have until the end of the second calendar quarter, June 30, 2021, to post these retroactive reports if they have not already done so. For the July 10, 2021 quarterly reporting deadline, institutions are encouraged, but not required to, submit the quarterly reports (this institutional reporting form and the student quarterly report) to the Department by emailing those reports as PDF attachments to</span></div><div class="entry"><span class="badge link">Link</span><span>HEERFreporting@ed.gov.</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#4 · Show page 3 overlay">#4</button> <span class="badge body">P</span></div><div class="entry"><span>In the chart, an institution must specify the amount of expended HEERF I, II, and IIII funds for each funding category: (a)(1) Institutional Portion; (a)(2), and (a)(3), if applicable. (a)(2) funds include Assistance Listing Numbers (ALNs) 84.425J (Historically Black Colleges and Universities (HBCUs)), 84.425K (Tribally Controlled Colleges and Universities (TCCUs)), 84.425L (Minority Serving Institutions (MSIs)), 84.425M (Strengthening Institutions Program (SIP)); (a)(3) funds are for ALN 84.425N (Fund for the Improvement of Postsecondary Education (FIPSE) Formula Grant) and 84.425S (SAIHE). Each category is deliberately broad and may not capture specific grant program requirements. Explanatory footnotes help clarify certain reporting categories. While some items in the chart are blocked out, please note that the blocking of such items is consistent with Department guidance and FAQs and is not definitive. Provide brief explanatory notes for how funds were expended, including the title and brief description of each project or activity in which funds were expended. Do not include personally identifiable information</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#5 · Show page 3 overlay">#5</button> <span class="badge list">L</span></div><div class="entry"><span class="badge list">LI</span><span>5 Please post additional documentation as appropriate and briefly explain in the “Explanatory Notes” section. Please note that funds for (a)(2) and (a)(3) may be used to defray expenses associated with coronavirus (including lost revenue, reimbursement for expenses already incurred, technology costs associated with a transition to distance education, faculty and staff trainings, and payroll).</span></div></div>
+    </section>
+  </div>
+
+  </div>
+</main>
+<footer><strong>Automated hard gates · PASS</strong>
+  <span>PDF SHA-256 <code>8cc4d1755904cb67f953138178e684ccc40785be18ab49e741f13a880caac731</code></span>
+</footer>
+<script>(() => {
+  const layout = matchMedia("(min-width: 960px)");
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const header = document.querySelector(".topbar");
+  const details = document.querySelector("#preview-details");
+  const detailsBody = details.querySelector(".details-body");
+  const detailsToggle = document.querySelector("#details-toggle");
+  const sync = document.querySelector("#sync-scroll");
+  const panes = [document.querySelector("#overlay-panel"), document.querySelector("#reader-panel")];
+  const pairs = [...document.querySelectorAll(".page-pair")];
+  const overlays = pairs.map(pair => pair.querySelector(".overlay-page"));
+  const streams = pairs.map(pair => pair.querySelector(".page-group"));
+  const groups = [overlays, streams];
+  const unmapped = document.querySelector(".page-group:not([data-page])");
+  const jumps = [...document.querySelectorAll("[data-jump]")];
+  const targets = new Map();
+  const scripted = new WeakMap();
+  const panePositions = new WeakMap();
+  let activePage = 0;
+  let activeSide = 1;
+  let animation = 0;
+  let previousTime = 0;
+  let scrolled = false;
+  let pinned = false;
+
+  function showCurrentJump() {
+    const jump = jumps[activePage];
+    const nav = jump.parentElement;
+    const link = jump.getBoundingClientRect();
+    const strip = nav.getBoundingClientRect();
+    if (link.left < strip.left) nav.scrollLeft += link.left - strip.left - 4;
+    if (link.right > strip.right) nav.scrollLeft += link.right - strip.right + 4;
+  }
+
+  function setCurrent(index) {
+    if (index === activePage) return;
+    jumps[activePage].removeAttribute("aria-current");
+    activePage = index;
+    jumps[index].setAttribute("aria-current", "page");
+    showCurrentJump();
+  }
+
+  function collapsedHeight() {
+    return header.getBoundingClientRect().height - details.getBoundingClientRect().height;
+  }
+
+  function measureHeader() {
+    const style = document.documentElement.style;
+    style.setProperty("--header-height", `${header.offsetHeight}px`);
+    style.setProperty("--full-header-height", `${collapsedHeight() + detailsBody.offsetHeight}px`);
+  }
+
+  function updateTopbar() {
+    const top = layout.matches ? Math.max(...panes.map(pane => pane.scrollTop)) : window.scrollY;
+    if (top > 40) scrolled = true;
+    if (top <= 8) scrolled = pinned = false;
+    const compact = scrolled && !pinned && !details.contains(document.activeElement);
+    header.classList.toggle("is-scrolled", scrolled);
+    header.classList.toggle("is-compact", compact);
+    const expanded = String(!compact);
+    if (detailsToggle.getAttribute("aria-expanded") === expanded) return;
+    detailsToggle.setAttribute("aria-expanded", expanded);
+    detailsToggle.textContent = compact ? "Details ▾" : "Hide ▴";
+    showCurrentJump();
+  }
+
+  function animate(time) {
+    animation = 0;
+    const step = 1 - Math.exp(-Math.max(16, time - previousTime) / 55);
+    previousTime = time;
+    for (const [pane, target] of targets) {
+      const end = Math.min(target, pane.scrollHeight - pane.clientHeight);
+      const delta = end - pane.scrollTop;
+      if (reducedMotion.matches || Math.abs(delta) <= 1) {
+        pane.scrollTop = end;
+        targets.delete(pane);
+      } else {
+        pane.scrollTop += delta * step;
+      }
+      scripted.set(pane, pane.scrollTop);
+    }
+    if (targets.size) animation = requestAnimationFrame(animate);
+  }
+
+  function move(pane, top) {
+    targets.set(pane, top);
+    if (!animation) {
+      previousTime = performance.now();
+      animation = requestAnimationFrame(animate);
+    }
+  }
+
+  function pagePosition(pane, pages) {
+    const top = pane.scrollTop;
+    let index = pages.findLastIndex(page => page.offsetTop <= top + 1);
+    index = Math.max(0, index);
+    const start = pages[index].offsetTop;
+    const end = pageEnd(pane, pages, index);
+    return {index, progress: Math.max(0, Math.min(1, (top - start) / Math.max(1, end - start)))};
+  }
+
+  function pageEnd(pane, pages, index) {
+    return pages[index + 1]?.offsetTop ?? pane.scrollHeight - pane.clientHeight;
+  }
+
+  // Both panels use the same page index and a fraction of that page's scroll range.
+  function synchronize(source, destination) {
+    const pane = panes[source];
+    const top = pane.scrollTop;
+    const limit = pane.scrollHeight - pane.clientHeight;
+    const previous = panePositions.get(pane);
+    panePositions.set(pane, top);
+    // Resizing can clamp the other pane to its new scroll limit.
+    if (top === scripted.get(pane) || (top === limit && previous > limit)) return;
+    scripted.delete(pane);
+    targets.delete(pane);
+    activeSide = source;
+    const {index, progress} = pagePosition(pane, groups[source]);
+    setCurrent(index);
+    if (sync.getAttribute("aria-pressed") === "true") {
+      const other = panes[destination];
+      const otherPages = groups[destination];
+      const start = otherPages[index].offsetTop;
+      move(other, start + progress * (pageEnd(other, otherPages, index) - start));
+    }
+  }
+
+  function goToPage(index, selection = false) {
+    setCurrent(index);
+    if (!layout.matches) {
+      if (selection) return;
+      const full = pinned || details.contains(document.activeElement);
+      const height = collapsedHeight() + (full ? detailsBody.offsetHeight : 0);
+      const top = index === 0 ? 0 : window.scrollY + pairs[index].getBoundingClientRect().top - height;
+      window.scrollTo({top, behavior: reducedMotion.matches ? "instant" : "smooth"});
+      return;
+    }
+    for (const [side, pane] of panes.entries()) {
+      const pages = groups[side];
+      if (!selection || (side === 0 && pagePosition(pane, pages).index !== index)) {
+        // An already queued scroll event must not cancel the newly requested jump.
+        scripted.set(pane, pane.scrollTop);
+        move(pane, pages[index].offsetTop);
+      }
+    }
+  }
+
+  function useLayout() {
+    targets.clear();
+    document.body.classList.toggle("split", layout.matches);
+    for (const [index, pair] of pairs.entries()) {
+      if (layout.matches) {
+        panes[0].append(overlays[index]);
+        panes[1].append(streams[index]);
+      } else {
+        pair.append(overlays[index], streams[index]);
+      }
+    }
+    if (unmapped) (layout.matches ? panes[1] : document.querySelector(".pairs")).append(unmapped);
+    if (layout.matches) {
+      for (const [side, pane] of panes.entries()) {
+        pane.scrollTop = groups[side][activePage].offsetTop;
+        scripted.set(pane, pane.scrollTop);
+        panePositions.set(pane, pane.scrollTop);
+      }
+    }
+    measureHeader();
+    if (!layout.matches && activePage > 0) goToPage(activePage);
+    updateTopbar();
+  }
+
+  panes.forEach((pane, side) => {
+    pane.addEventListener("scroll", () => {
+      synchronize(side, 1 - side);
+      updateTopbar();
+    }, {passive: true});
+    for (const input of ["wheel", "touchstart", "pointerdown", "keydown"]) {
+      pane.addEventListener(input, () => targets.delete(pane), {passive: true});
+    }
+  });
+  for (const [index, jump] of jumps.entries()) {
+    jump.addEventListener("click", event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      goToPage(index);
+    });
+  }
+  sync.addEventListener("click", () => {
+    const enabled = sync.getAttribute("aria-pressed") !== "true";
+    sync.setAttribute("aria-pressed", enabled);
+    sync.textContent = `Sync scroll: ${enabled ? "ON" : "OFF"}`;
+    targets.clear();
+    if (enabled && layout.matches) {
+      scripted.delete(panes[activeSide]);
+      synchronize(activeSide, 1 - activeSide);
+    }
+  });
+  detailsToggle.addEventListener("click", () => {
+    pinned = header.classList.contains("is-compact");
+    updateTopbar();
+  });
+  details.addEventListener("focusin", updateTopbar);
+  details.addEventListener("focusout", () => queueMicrotask(updateTopbar));
+  document.querySelector("#preview").addEventListener("click", event => {
+    const block = event.target.closest(".reader-block");
+    const control = block?.querySelector(".ordinal");
+    if (!control || (event.target !== control && !getSelection().isCollapsed)) return;
+    const selected = document.querySelector(".reader-block.selected");
+    selected?.classList.remove("selected");
+    selected?.querySelector(".ordinal").setAttribute("aria-pressed", "false");
+    block.classList.add("selected");
+    control.setAttribute("aria-pressed", "true");
+    activeSide = 1;
+    const group = block.closest(".page-group");
+    goToPage(Number(group.dataset.page) - 1, true);
+    if (block.getBoundingClientRect().top < group.firstElementChild.getBoundingClientRect().bottom) {
+      block.scrollIntoView({block: "start", behavior: "instant"});
+    }
+  });
+  const headerSize = new ResizeObserver(measureHeader);
+  for (const element of [header, detailsBody]) headerSize.observe(element);
+  window.addEventListener("scroll", () => {
+    if (layout.matches) return;
+    updateTopbar();
+    const index = pairs.findLastIndex(pair => pair.getBoundingClientRect().top <= header.offsetHeight + 1);
+    setCurrent(Math.max(0, index));
+  }, {passive: true});
+  layout.addEventListener("change", useLayout);
+  const initialPage = pairs.findIndex(pair => "#" + pair.id === location.hash);
+  if (initialPage >= 0) setCurrent(initialPage);
+  document.body.classList.add("preview-ready");
+  useLayout();
+})();
+</script>
+</body>
+</html>
