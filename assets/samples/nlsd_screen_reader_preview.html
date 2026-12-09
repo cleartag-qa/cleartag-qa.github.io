@@ -14,6 +14,9 @@
   --line: #bdcbd7;
   --focus: #006a55;
   --header-height: 12rem;
+  --full-header-height: 12rem;
+  --page-header-height: 2.75rem;
+  --pane-gutter: clamp(.75rem, 1.7vw, 1.5rem);
   color: var(--navy);
   background: var(--wash);
   font: 16px/1.5 system-ui, sans-serif;
@@ -29,22 +32,32 @@ button { font: inherit; }
   position: fixed;
   top: .5rem;
   left: .5rem;
-  z-index: 3;
+  z-index: 4;
   padding: .6rem 1rem;
   background: var(--paper);
 }
 .skip:not(:focus) { clip-path: inset(50%); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
 
-.topbar {
+.topbar-shell {
   position: sticky;
   top: 0;
-  z-index: 2;
-  padding: .8rem clamp(.75rem, 2vw, 1.75rem);
+  z-index: 3;
+}
+.topbar {
+  padding-inline: clamp(.75rem, 2vw, 1.75rem);
   border-bottom: 1px solid var(--line);
   background: var(--paper);
 }
-.heading-row, .metrics, .control-row, nav {
+.topbar-details {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 180ms ease;
+}
+.topbar.is-compact .topbar-details { grid-template-rows: 0fr; }
+.details-clip { min-height: 0; overflow: hidden; }
+.details-body { padding: .75rem .25rem .35rem; }
+.heading-row, .metrics {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -61,14 +74,26 @@ h1 { margin: 0; font-size: clamp(1.12rem, 2.5vw, 1.5rem); line-height: 1.2; over
 }
 .status.advisory { color: #653700; background: #ffebce; }
 .status.fail, .status.error { color: #791a2c; background: #fde8ed; }
-.back-link { margin-left: auto; font-size: .88rem; font-weight: 700; }
-.metrics { margin: .5rem 0; font-size: .84rem; }
+.back-link { margin-left: auto; font-size: .88rem; font-weight: 700; white-space: nowrap; }
+.metrics { margin: .5rem 0 0; font-size: .84rem; }
 .metrics div { display: flex; gap: .33rem; align-items: baseline; }
 .metrics dt { color: var(--muted); }
 .metrics dd { margin: 0; font-weight: 750; }
-.control-row { justify-content: space-between; }
-nav { max-height: min(18vh, 6.5rem); padding: .26rem; margin: -.26rem; overflow: auto; gap: .35rem; }
-nav a, #sync-scroll, .ordinal {
+.control-row { display: flex; align-items: center; gap: .45rem; min-height: 3.125rem; }
+nav {
+  display: flex;
+  min-width: 0;
+  gap: .35rem;
+  padding: .25rem;
+  margin-left: -.25rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.control-row > button { flex: none; }
+.control-row > :is(.qa-brand, .back-link) { margin-left: auto; }
+.topbar .qa-brand { flex: 0 1 auto; max-width: 40%; }
+.topbar .qa-brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+nav a, #sync-scroll, #details-toggle, .ordinal {
   display: inline-grid;
   place-items: center;
   min-height: 2rem;
@@ -80,12 +105,14 @@ nav a, #sync-scroll, .ordinal {
   font-size: .83rem;
   font-weight: 750;
   text-decoration: none;
+  white-space: nowrap;
   cursor: pointer;
 }
-nav a:hover, #sync-scroll:hover, .ordinal:hover { background: var(--wash); text-decoration: underline; }
+nav a:hover, #sync-scroll:hover, #details-toggle:hover, .ordinal:hover { background: var(--wash); text-decoration: underline; }
 nav a[aria-current="page"], .ordinal[aria-pressed="true"] { background: var(--navy); color: white; }
 #sync-scroll[aria-pressed="true"] { background: var(--mint); }
-#sync-scroll { display: none; }
+#sync-scroll, #details-toggle { display: none; }
+.preview-ready #sync-scroll, .topbar.is-scrolled #details-toggle, #details-toggle:focus { display: inline-grid; }
 .findings {
   margin-top: .55rem;
   padding: .3rem .6rem;
@@ -94,35 +121,47 @@ nav a[aria-current="page"], .ordinal[aria-pressed="true"] { background: var(--na
   color: #573400;
   font-size: .84rem;
 }
-.findings summary { cursor: pointer; font-weight: 750; }
+.findings summary { cursor: pointer; font-weight: 750; outline-offset: 0; }
 .findings ul { max-height: 16vh; margin: .4rem 0; padding: 0 0 0 1.4rem; overflow: auto; overflow-wrap: anywhere; }
 .findings li + li { margin-top: .35rem; }
 
 .panes { display: none; }
 .pairs { width: min(100%, 54rem); margin: auto; }
 .page-pair, #preview { scroll-margin-top: calc(var(--header-height) + .5rem); }
-.page-pair { padding: .75rem; }
-.overlay-page { margin: 0; }
-.overlay-page figcaption { margin-bottom: .55rem; font-weight: 750; }
+.overlay-page, .page-group { display: flow-root; margin: 0; min-width: 0; }
+.overlay-page figcaption, .page-group > h2 {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 2;
+  min-height: var(--page-header-height);
+  margin: 0 0 .75rem;
+  padding: .45rem var(--pane-gutter);
+  border-bottom: 1px solid var(--line);
+  background: rgba(237, 243, 247, .96);
+  backdrop-filter: blur(6px);
+}
+.overlay-page figcaption { background: rgba(229, 237, 244, .96); font-weight: 750; }
 .overlay-page img {
   display: block;
-  width: 100%;
-  max-width: 100%;
+  width: calc(100% - 2 * var(--pane-gutter));
   height: auto;
+  margin: 0 var(--pane-gutter) .9rem;
   border: 1px solid var(--line);
   border-radius: .28rem;
   background: var(--paper);
 }
-.page-group { padding: 1rem 0 0; min-width: 0; }
-h2 { margin: 0 0 .6rem; font-size: 1.13rem; }
+.page-group > h2 { font-size: 1.13rem; }
+.page-group > p { margin: 0 var(--pane-gutter) .9rem; }
 .reader-block {
-  margin-bottom: .55rem;
+  margin: 0 var(--pane-gutter) .55rem;
   padding: .65rem;
   border: 1px solid var(--line);
   border-radius: .4rem;
   background: var(--paper);
   overflow-wrap: anywhere;
 }
+.reader-block:last-child { margin-bottom: .9rem; }
+.reader-block, .ordinal { scroll-margin-top: calc(var(--page-header-height) + .5rem); }
 .reader-block.selected { border-color: var(--focus); box-shadow: inset 0 0 0 2px var(--focus); }
 .block-label { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; }
 .ordinal { min-width: 2.25rem; font-family: ui-monospace, monospace; }
@@ -162,30 +201,54 @@ footer code { font-size: .76rem; }
   .split main { display: flex; flex: 1; min-height: 0; }
   .split .panes { display: grid; grid-template-columns: minmax(0, 52fr) minmax(0, 48fr); width: 100%; }
   .split .pairs { display: none; }
-  .split #sync-scroll { display: inline-grid; }
   .pane { position: relative; min-height: 0; overflow: auto; overscroll-behavior: contain; overflow-anchor: none; }
   #overlay-panel { border-right: 1px solid var(--line); background: #e5edf4; }
-  .pane > :is(.overlay-page, .page-group) { padding: 1rem clamp(.75rem, 1.7vw, 1.5rem); }
+  .pane :is(.overlay-page figcaption, .page-group > h2) { top: 0; }
   .pane > :last-child { min-height: 100%; }
 }
 
-@media (max-width: 959px) {
-  .ordinal { scroll-margin-top: calc(var(--header-height) + .5rem); }
+@media (width < 960px) {
+  /* Reserve the expanded height so collapsing the sticky bar leaves the document in place. */
+  .preview-ready { overflow-anchor: none; }
+  .preview-ready .topbar-shell { height: 0; }
+  .preview-ready main { padding-top: var(--full-header-height); }
+  .reader-block, .ordinal { scroll-margin-top: calc(var(--header-height) + var(--page-header-height) + .5rem); }
+}
+
+@media (max-width: 480px) {
+  .topbar { padding-inline: .5rem; }
+  .control-row { gap: .28rem; }
+  .control-row button, nav a { padding-inline: .34rem; font-size: .76rem; }
+  .back-link { font-size: .75rem; }
+  .topbar .qa-brand { max-width: 33%; font-size: .76rem; }
+  .topbar .qa-brand img { max-width: 56px; max-height: 26px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topbar-details { transition: none; }
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#preview">Skip to preview</a>
-<header class="topbar">
-  <div class="heading-row"><h1>New Lenox School District 122 budget</h1><span class="status pass">PASS</span><a class="back-link" href="../../index.html">← Back to showcase</a></div>
-  <dl class="metrics"><div><dt>PDF/UA-1</dt><dd>0 errors</dd></div><div><dt>WCAG 2.2</dt><dd>0 errors</dd></div><div><dt>Visual Diff</dt><dd>0.0000%</dd></div>
-    <div><dt>Pages</dt><dd>1</dd></div></dl>
-  <div class="control-row">
-    <nav aria-label="Jump to page"><a href="#page-1" data-jump="1" aria-current="page">Page 1</a></nav>
-    <button id="sync-scroll" type="button" aria-label="Sync scroll" aria-pressed="true">Sync scroll: ON</button>
-  </div>
+<div class="topbar-shell">
+  <header class="topbar">
+    <div class="topbar-details" id="preview-details">
+      <div class="details-clip"><div class="details-body">
+        <div class="heading-row"><h1>New Lenox School District 122 budget</h1><span class="status pass">PASS</span></div>
+        <dl class="metrics"><div><dt>PDF/UA-1</dt><dd>0 errors</dd></div><div><dt>WCAG 2.2</dt><dd>0 errors</dd></div><div><dt>Visual Diff</dt><dd>0.0000%</dd></div>
+          <div><dt>Pages</dt><dd>1</dd></div></dl>
 
-</header>
+      </div></div>
+    </div>
+    <div class="control-row">
+      <nav aria-label="Jump to page"><a href="#page-1" data-jump="1" aria-current="page">Page 1</a></nav>
+      <button id="sync-scroll" type="button" aria-label="Sync scroll" aria-pressed="true">Sync scroll: ON</button>
+      <button id="details-toggle" type="button" aria-controls="preview-details" aria-expanded="true">Hide ▴</button>
+      <a class="back-link" href="../../index.html">← Back to samples</a>
+    </div>
+  </header>
+</div>
 <main id="preview" tabindex="-1">
   <div class="panes">
     <div id="overlay-panel" class="pane" role="region" aria-label="Numbered page overlays" tabindex="0"></div>
@@ -212,6 +275,9 @@ footer code { font-size: .76rem; }
   const layout = matchMedia("(min-width: 960px)");
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const header = document.querySelector(".topbar");
+  const details = document.querySelector("#preview-details");
+  const detailsBody = details.querySelector(".details-body");
+  const detailsToggle = document.querySelector("#details-toggle");
   const sync = document.querySelector("#sync-scroll");
   const panes = [document.querySelector("#overlay-panel"), document.querySelector("#reader-panel")];
   const pairs = [...document.querySelectorAll(".page-pair")];
@@ -222,16 +288,53 @@ footer code { font-size: .76rem; }
   const jumps = [...document.querySelectorAll("[data-jump]")];
   const targets = new Map();
   const scripted = new WeakMap();
+  const panePositions = new WeakMap();
   let activePage = 0;
   let activeSide = 1;
   let animation = 0;
   let previousTime = 0;
+  let scrolled = false;
+  let pinned = false;
+
+  function showCurrentJump() {
+    const jump = jumps[activePage];
+    const nav = jump.parentElement;
+    const link = jump.getBoundingClientRect();
+    const strip = nav.getBoundingClientRect();
+    if (link.left < strip.left) nav.scrollLeft += link.left - strip.left - 4;
+    if (link.right > strip.right) nav.scrollLeft += link.right - strip.right + 4;
+  }
 
   function setCurrent(index) {
     if (index === activePage) return;
     jumps[activePage].removeAttribute("aria-current");
     activePage = index;
     jumps[index].setAttribute("aria-current", "page");
+    showCurrentJump();
+  }
+
+  function collapsedHeight() {
+    return header.getBoundingClientRect().height - details.getBoundingClientRect().height;
+  }
+
+  function measureHeader() {
+    const style = document.documentElement.style;
+    style.setProperty("--header-height", `${header.offsetHeight}px`);
+    style.setProperty("--full-header-height", `${collapsedHeight() + detailsBody.offsetHeight}px`);
+  }
+
+  function updateTopbar() {
+    const top = layout.matches ? Math.max(...panes.map(pane => pane.scrollTop)) : window.scrollY;
+    if (top > 40) scrolled = true;
+    if (top <= 8) scrolled = pinned = false;
+    const compact = scrolled && !pinned && !details.contains(document.activeElement);
+    header.classList.toggle("is-scrolled", scrolled);
+    header.classList.toggle("is-compact", compact);
+    const expanded = String(!compact);
+    if (detailsToggle.getAttribute("aria-expanded") === expanded) return;
+    detailsToggle.setAttribute("aria-expanded", expanded);
+    detailsToggle.textContent = compact ? "Details ▾" : "Hide ▴";
+    showCurrentJump();
   }
 
   function animate(time) {
@@ -276,7 +379,13 @@ footer code { font-size: .76rem; }
   // Both panels use the same page index and a fraction of that page's scroll range.
   function synchronize(source, destination) {
     const pane = panes[source];
-    if (pane.scrollTop === scripted.get(pane)) return;
+    const top = pane.scrollTop;
+    const limit = pane.scrollHeight - pane.clientHeight;
+    const previous = panePositions.get(pane);
+    panePositions.set(pane, top);
+    // Resizing can clamp the other pane to its new scroll limit.
+    if (top === scripted.get(pane) || (top === limit && previous > limit)) return;
+    scripted.delete(pane);
     targets.delete(pane);
     activeSide = source;
     const {index, progress} = pagePosition(pane, groups[source]);
@@ -292,14 +401,18 @@ footer code { font-size: .76rem; }
   function goToPage(index, selection = false) {
     setCurrent(index);
     if (!layout.matches) {
-      pairs[index].scrollIntoView({
-        block: "start", behavior: reducedMotion.matches ? "instant" : "smooth"
-      });
+      if (selection) return;
+      const full = pinned || details.contains(document.activeElement);
+      const height = collapsedHeight() + (full ? detailsBody.offsetHeight : 0);
+      const top = index === 0 ? 0 : window.scrollY + pairs[index].getBoundingClientRect().top - height;
+      window.scrollTo({top, behavior: reducedMotion.matches ? "instant" : "smooth"});
       return;
     }
     for (const [side, pane] of panes.entries()) {
       const pages = groups[side];
       if (!selection || (side === 0 && pagePosition(pane, pages).index !== index)) {
+        // An already queued scroll event must not cancel the newly requested jump.
+        scripted.set(pane, pane.scrollTop);
         move(pane, pages[index].offsetTop);
       }
     }
@@ -321,14 +434,19 @@ footer code { font-size: .76rem; }
       for (const [side, pane] of panes.entries()) {
         pane.scrollTop = groups[side][activePage].offsetTop;
         scripted.set(pane, pane.scrollTop);
+        panePositions.set(pane, pane.scrollTop);
       }
-    } else if (activePage > 0) {
-      pairs[activePage].scrollIntoView({block: "start"});
     }
+    measureHeader();
+    if (!layout.matches && activePage > 0) goToPage(activePage);
+    updateTopbar();
   }
 
   panes.forEach((pane, side) => {
-    pane.addEventListener("scroll", () => synchronize(side, 1 - side), {passive: true});
+    pane.addEventListener("scroll", () => {
+      synchronize(side, 1 - side);
+      updateTopbar();
+    }, {passive: true});
     for (const input of ["wheel", "touchstart", "pointerdown", "keydown"]) {
       pane.addEventListener(input, () => targets.delete(pane), {passive: true});
     }
@@ -345,11 +463,17 @@ footer code { font-size: .76rem; }
     sync.setAttribute("aria-pressed", enabled);
     sync.textContent = `Sync scroll: ${enabled ? "ON" : "OFF"}`;
     targets.clear();
-    if (enabled) {
+    if (enabled && layout.matches) {
       scripted.delete(panes[activeSide]);
       synchronize(activeSide, 1 - activeSide);
     }
   });
+  detailsToggle.addEventListener("click", () => {
+    pinned = header.classList.contains("is-compact");
+    updateTopbar();
+  });
+  details.addEventListener("focusin", updateTopbar);
+  details.addEventListener("focusout", () => queueMicrotask(updateTopbar));
   document.querySelector("#preview").addEventListener("click", event => {
     const block = event.target.closest(".reader-block");
     const control = block?.querySelector(".ordinal");
@@ -360,19 +484,24 @@ footer code { font-size: .76rem; }
     block.classList.add("selected");
     control.setAttribute("aria-pressed", "true");
     activeSide = 1;
-    goToPage(Number(block.closest("[data-page]").dataset.page) - 1, true);
+    const group = block.closest(".page-group");
+    goToPage(Number(group.dataset.page) - 1, true);
+    if (block.getBoundingClientRect().top < group.firstElementChild.getBoundingClientRect().bottom) {
+      block.scrollIntoView({block: "start", behavior: "instant"});
+    }
   });
-  new ResizeObserver(() => {
-    document.documentElement.style.setProperty("--header-height", `${header.offsetHeight}px`);
-  }).observe(header);
+  const headerSize = new ResizeObserver(measureHeader);
+  for (const element of [header, detailsBody]) headerSize.observe(element);
   window.addEventListener("scroll", () => {
     if (layout.matches) return;
-    const index = pairs.findLastIndex(pair => pair.getBoundingClientRect().top <= header.offsetHeight + 9);
+    updateTopbar();
+    const index = pairs.findLastIndex(pair => pair.getBoundingClientRect().top <= header.offsetHeight + 1);
     setCurrent(Math.max(0, index));
   }, {passive: true});
   layout.addEventListener("change", useLayout);
   const initialPage = pairs.findIndex(pair => "#" + pair.id === location.hash);
   if (initialPage >= 0) setCurrent(initialPage);
+  document.body.classList.add("preview-ready");
   useLayout();
 })();
 </script>
