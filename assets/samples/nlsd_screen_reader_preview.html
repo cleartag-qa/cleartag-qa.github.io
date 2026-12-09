@@ -45,6 +45,8 @@ button { font: inherit; }
   z-index: 3;
 }
 .topbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
   padding-inline: clamp(.75rem, 2vw, 1.75rem);
   border-bottom: 1px solid var(--line);
   background: var(--paper);
@@ -74,7 +76,7 @@ h1 { margin: 0; font-size: clamp(1.12rem, 2.5vw, 1.5rem); line-height: 1.2; over
 }
 .status.advisory { color: #653700; background: #ffebce; }
 .status.fail, .status.error { color: #791a2c; background: #fde8ed; }
-.back-link { margin-left: auto; font-size: .88rem; font-weight: 700; white-space: nowrap; }
+.back-link { font-size: .88rem; font-weight: 700; white-space: nowrap; }
 .metrics { margin: .5rem 0 0; font-size: .84rem; }
 .metrics div { display: flex; gap: .33rem; align-items: baseline; }
 .metrics dt { color: var(--muted); }
@@ -90,9 +92,38 @@ nav {
   scrollbar-width: none;
 }
 .control-row > button { flex: none; }
-.control-row > :is(.qa-brand, .back-link) { margin-left: auto; }
-.topbar .qa-brand { flex: 0 1 auto; max-width: 40%; }
-.topbar .qa-brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.topbar-aside {
+  display: flex;
+  flex-flow: row-reverse wrap;
+  align-items: center;
+  gap: .45rem .75rem;
+  padding-bottom: .5rem;
+}
+.topbar-aside:empty { display: none; }
+
+@media (width > 44rem) {
+  .topbar { grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem; }
+  .topbar-details { grid-area: 1 / 1; }
+  .control-row { grid-area: 2 / 1; }
+  .topbar-aside {
+    grid-area: 1 / 2 / span 2;
+    flex-flow: column nowrap;
+    align-items: flex-end;
+    justify-content: flex-start;
+    gap: .45rem;
+    max-width: min(40vw, 28rem);
+    padding: .75rem 0 0;
+  }
+  .topbar.is-compact .topbar-aside {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: .75rem;
+    padding-top: 0;
+  }
+  .topbar.is-compact .topbar-aside .back-link { order: -1; }
+  .topbar-aside .qa-brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
 nav a, #sync-scroll, #details-toggle, .ordinal {
   display: inline-grid;
   place-items: center;
@@ -220,8 +251,8 @@ footer code { font-size: .76rem; }
   .control-row { gap: .28rem; }
   .control-row button, nav a { padding-inline: .34rem; font-size: .76rem; }
   .back-link { font-size: .75rem; }
-  .topbar .qa-brand { max-width: 33%; font-size: .76rem; }
-  .topbar .qa-brand img { max-width: 56px; max-height: 26px; }
+  .topbar-aside .qa-brand { font-size: .76rem; }
+  .topbar-aside .qa-brand img { max-width: 56px; max-height: 26px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -245,8 +276,8 @@ footer code { font-size: .76rem; }
       <nav aria-label="Jump to page"><a href="#page-1" data-jump="1" aria-current="page">Page 1</a></nav>
       <button id="sync-scroll" type="button" aria-label="Sync scroll" aria-pressed="true">Sync scroll: ON</button>
       <button id="details-toggle" type="button" aria-controls="preview-details" aria-expanded="true">Hide ▴</button>
-      <a class="back-link" href="../../index.html">← Back to samples</a>
     </div>
+    <div class="topbar-aside"><a class="back-link" href="../../#samples">← Back to samples</a></div>
   </header>
 </div>
 <main id="preview" tabindex="-1">
