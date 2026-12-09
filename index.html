@@ -31,8 +31,8 @@
           <p class="hero-copy">Ship accessible budgets, financial reports and catalogs under your agency’s brand. Test your two hardest pages and verify the results before booking a pilot.</p>
           <div class="actions">
             <a class="button primary" href="#request-test">Request Free 2-Page Test</a>
-            <a class="button on-dark" href="#samples">Inspect Verified Samples</a>
-            <a class="button on-dark" href="assets/ClearTag_QA_WhiteLabel_Rate_Card.pdf" target="_blank" rel="noopener">Rate Card (PDF)</a>
+            <a class="button hero-samples" href="#samples">Samples</a>
+            <a class="button hero-pricing" href="#rates">Pricing</a>
           </div>
         </div>
         <div class="gate-panel">
@@ -45,6 +45,13 @@
           <p><strong>5 PM ET intake · 9 AM ET overnight SLA</strong><br>For agreed overnight batches</p>
         </div>
       </div>
+      <a class="scroll-cue" id="scroll-cue" href="#how-it-works" aria-label="Scroll to How It Works">
+        <span class="scroll-cue-label" aria-hidden="true">Scroll</span>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+             stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m5 5 5 5 5-5M5 10l5 5 5-5"/>
+        </svg>
+      </a>
     </section>
 
     <section class="process" aria-labelledby="how-it-works">
@@ -282,6 +289,66 @@
     </div>
   </footer>
   <script>
+    (() => {
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      const cue = document.getElementById("scroll-cue");
+      const chevron = cue.querySelector("svg");
+      const syncCue = () => cue.classList.toggle("is-hidden", window.scrollY > 80);
+      let stopMotion = () => {};
+
+      const updateMotion = () => {
+        stopMotion();
+        stopMotion = () => {};
+        if (reducedMotion.matches || typeof chevron.animate !== "function") return;
+
+        syncCue();
+        window.addEventListener("scroll", syncCue, { passive: true });
+        const intro = chevron.animate([{ opacity: 0 }, { opacity: 0.42 }], {
+          duration: 420, easing: "ease-out"
+        });
+        const breathing = chevron.animate([
+          { transform: "translateY(0)", opacity: 0.42 },
+          { transform: "translateY(6px)", opacity: 0.95 },
+          { transform: "translateY(0)", opacity: 0.42 }
+        ], { delay: 420, duration: 2400, iterations: Infinity, easing: "ease-in-out" });
+
+        const reveals = new Set();
+        let observer;
+        if ("IntersectionObserver" in window) {
+          observer = new IntersectionObserver((entries) => {
+            if (reducedMotion.matches) return;
+            let delay = 0;
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              observer.unobserve(entry.target);
+              const reveal = entry.target.animate([
+                { transform: "translateY(12px)", opacity: 0 },
+                { transform: "translateY(0)", opacity: 1 }
+              ], { delay, duration: 520, easing: "cubic-bezier(0.22, 1, 0.36, 1)", fill: "backwards" });
+              reveals.add(reveal);
+              reveal.onfinish = () => reveals.delete(reveal);
+              delay += 70;
+            }
+          }, { rootMargin: "0px 0px 24px 0px" });
+          for (const card of document.querySelectorAll(".step-grid li, .sample, .rates table")) {
+            if (card.getBoundingClientRect().top >= window.innerHeight) observer.observe(card);
+          }
+        }
+
+        stopMotion = () => {
+          window.removeEventListener("scroll", syncCue);
+          cue.classList.remove("is-hidden");
+          intro.cancel();
+          breathing.cancel();
+          observer?.disconnect();
+          for (const reveal of reveals) reveal.cancel();
+        };
+      };
+
+      reducedMotion.addEventListener("change", updateMotion);
+      updateMotion();
+    })();
+
     (() => {
       const get = (id) => document.getElementById(id);
       const email = get("contact-email").textContent.trim();
