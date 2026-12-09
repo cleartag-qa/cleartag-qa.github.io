@@ -35,8 +35,8 @@ Every paid pilot and ongoing batch ships as an offline, client-ready ZIP with ze
 | Offer | Rate (USD) | Scope / Turnaround |
 | --- | --- | --- |
 | **Free 2-Page Stress Test** (`START HERE`) | **$0** | 2 hardest pages (tables & charts welcome) · 24h |
-| **Pilot Pack S** (`ALL-INCLUSIVE`) | **$150 flat** (`$10/page`) | Up to 15 pages · Any complexity · 24–48h |
-| **Pilot Pack M** (`BEST VALUE`) | **$295 flat** (`~$8.43/page · save 16%`) | Up to 35 pages · Any complexity · 48h |
+| **Pilot Pack S** (`ALL-INCLUSIVE`) | **$150 flat** (`$10/page`) | Up to 15 pages · Any complexity · 24–48h · [Book on Contra](https://contra.com/s/sAOBvEoA-pdfua-1-remediation-pilot-pack-s-up-to-15-pages) |
+| **Pilot Pack M** (`BEST VALUE`) | **$295 flat** (`~$8.43/page · save 16%`) | Up to 35 pages · Any complexity · 48h · [Book on Contra](https://contra.com/s/kWPEcclg-pdfua-1-remediation-pilot-pack-m-up-to-35-pages) |
 | **Standard Pages** (`WHOLESALE`) | **$5/page** | Text-first layouts · 50+ pages ongoing |
 | **Complex Tables / Charts** (`WHOLESALE`) | **$10–$12/page** | Dense tables, multi-column & charts · 25+ pages ongoing |
 
@@ -53,3 +53,5 @@ Download any PDF from `assets/` and verify independently using:
 - **Principal:** Owen — Harborline Desk (Hong Kong, UTC+8 overnight turnaround)
 - **Intake:** harborline.desk@gmail.com
 - **Escrow / Portfolio (Contra Escrow only):** https://contra.com/owen_harborline_desk_3mhc63gm
+  - **Pilot Pack S ($150 flat, ≤15p):** https://contra.com/s/sAOBvEoA-pdfua-1-remediation-pilot-pack-s-up-to-15-pages
+  - **Pilot Pack M ($295 flat, ≤35p):** https://contra.com/s/kWPEcclg-pdfua-1-remediation-pilot-pack-m-up-to-35-pages

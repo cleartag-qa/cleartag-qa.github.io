@@ -200,6 +200,14 @@ tbody th { font-weight: 650; }
 .price-offer, .price-scope { font-weight: 700; }
 .price-rate { font-size: clamp(1rem, 2vw, 1.32rem); line-height: 1.15; }
 .price-detail { display: block; margin-top: 0.25rem; color: var(--slate); font-size: 0.86rem; }
+.price-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  max-width: 100%;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
 .price-badge {
   display: inline-block;
   margin-top: 0.4rem;
@@ -225,7 +233,9 @@ tr:not(.price-wholesale) + .price-wholesale > * { border-top: 2px solid #607489;
 .scope { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(1.75rem, 6vw, 5rem); align-items: start; }
 .scope-copy { padding-top: .65rem; }
 .scope-copy a { overflow-wrap: anywhere; }
-.scope .contra { margin-block: 1rem 1.5rem; }
+.contra-actions { margin-block: 1rem 1.5rem; }
+.contra-pilots { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: 0.55rem; }
+.contra-pilots .button { flex: 1 1 12rem; }
 .direct-contact { border-block: 1px solid var(--line); padding-block: .9rem; }
 .email-row { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem .6rem; }
 .email-row a { font-weight: 675; }
