@@ -163,7 +163,13 @@ tbody th { font-weight: 650; }
 .field textarea { resize: vertical; }
 .intake .submit { width: 100%; }
 #email-copy-note { margin-top: .4rem; }
-.confirmation { margin-bottom: 1rem; padding: .7rem .8rem; background: var(--mint); color: #144f3b; border-left: 3px solid #137055; font-weight: 650; }
+.confirmation { margin-top: 1rem; padding: .7rem .8rem; background: var(--mint); color: #144f3b; border-left: 3px solid #137055; font-weight: 650; }
+#intake-status:not(:empty) { margin-top: .65rem; }
+.request-options { margin-top: 1rem; padding: .9rem; background: #edf6f3; border: 1px solid #607489; border-radius: .35rem; }
+.request-options .actions { margin-top: .65rem; }
+.request-options p:not(:empty) { margin-top: .4rem; }
+.request-options textarea { width: 100%; min-height: 9rem; margin-top: .45rem; font: inherit; }
+.copy-buffer { position: fixed; inset: 0 auto auto 0; width: 1px; height: 1px; opacity: 0; }
 .email-fallback { margin-top: 1rem; padding-top: .75rem; border-top: 1px solid var(--line); }
 .site-footer { font-size: 0.94rem; }
 .site-footer a { overflow-wrap: anywhere; }

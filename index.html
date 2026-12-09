@@ -32,7 +32,7 @@
           <div class="actions">
             <a class="button primary" href="#request-test">Request Free 2-Page Test</a>
             <a class="button on-dark" href="#samples">Inspect Verified Samples</a>
-            <a class="button on-dark" href="assets/ClearTag_QA_WhiteLabel_Rate_Card.pdf" download>Rate Card (PDF)</a>
+            <a class="button on-dark" href="assets/ClearTag_QA_WhiteLabel_Rate_Card.pdf" target="_blank" rel="noopener">Rate Card (PDF)</a>
           </div>
         </div>
         <div class="gate-panel">
@@ -89,9 +89,9 @@
     <p class="sample-status fine"><strong>veraPDF</strong> · PDF/UA-1 and WCAG 2.2 machine profiles passed.</p>
     <div class="sample-actions">
       <a class="button solid sample-open" href="assets/samples/sac_screen_reader_preview.html"
-         aria-label="Split-Screen Preview for Sacramento County budget">Split-Screen Preview <span aria-hidden="true">↗</span></a>
-      <a class="button" href="assets/samples/saccounty_budget_3p_remediated.pdf" download aria-label="Download PDF for Sacramento County budget">Download PDF</a>
-      <a class="text-link" href="assets/samples/saccounty_budget_3p_qa_signoff.html" aria-label="QA Sign-Off for Sacramento County budget">QA Sign-Off</a>
+         target="_blank" rel="noopener" aria-label="Split-Screen Preview for Sacramento County budget">Split-Screen Preview <span aria-hidden="true">↗</span></a>
+      <a class="button" href="assets/samples/saccounty_budget_3p_remediated.pdf" target="_blank" rel="noopener" aria-label="Download PDF for Sacramento County budget">Download PDF</a>
+      <a class="text-link" href="assets/samples/saccounty_budget_3p_qa_signoff.html" target="_blank" rel="noopener" aria-label="QA Sign-Off for Sacramento County budget">QA Sign-Off</a>
     </div>
   </div>
 </article>
@@ -111,9 +111,9 @@
     <p class="sample-status fine"><strong>veraPDF</strong> · PDF/UA-1 and WCAG 2.2 machine profiles passed.</p>
     <div class="sample-actions">
       <a class="button solid sample-open" href="assets/samples/macomb_screen_reader_preview.html"
-         aria-label="Split-Screen Preview for Macomb Community College HEERF">Split-Screen Preview <span aria-hidden="true">↗</span></a>
-      <a class="button" href="assets/samples/macomb_heerf_3p_remediated.pdf" download aria-label="Download PDF for Macomb Community College HEERF">Download PDF</a>
-      <a class="text-link" href="assets/samples/macomb_heerf_3p_qa_signoff.html" aria-label="QA Sign-Off for Macomb Community College HEERF">QA Sign-Off</a>
+         target="_blank" rel="noopener" aria-label="Split-Screen Preview for Macomb Community College HEERF">Split-Screen Preview <span aria-hidden="true">↗</span></a>
+      <a class="button" href="assets/samples/macomb_heerf_3p_remediated.pdf" target="_blank" rel="noopener" aria-label="Download PDF for Macomb Community College HEERF">Download PDF</a>
+      <a class="text-link" href="assets/samples/macomb_heerf_3p_qa_signoff.html" target="_blank" rel="noopener" aria-label="QA Sign-Off for Macomb Community College HEERF">QA Sign-Off</a>
     </div>
   </div>
 </article>
@@ -133,9 +133,9 @@
     <p class="sample-status fine"><strong>veraPDF</strong> · PDF/UA-1 and WCAG 2.2 machine profiles passed.</p>
     <div class="sample-actions">
       <a class="button solid sample-open" href="assets/samples/nlsd_screen_reader_preview.html"
-         aria-label="Split-Screen Preview for New Lenox School District 122 budget">Split-Screen Preview <span aria-hidden="true">↗</span></a>
-      <a class="button" href="assets/samples/nlsd122_budget_1p_remediated.pdf" download aria-label="Download PDF for New Lenox School District 122 budget">Download PDF</a>
-      <a class="text-link" href="assets/samples/nlsd122_budget_1p_qa_signoff.html" aria-label="QA Sign-Off for New Lenox School District 122 budget">QA Sign-Off</a>
+         target="_blank" rel="noopener" aria-label="Split-Screen Preview for New Lenox School District 122 budget">Split-Screen Preview <span aria-hidden="true">↗</span></a>
+      <a class="button" href="assets/samples/nlsd122_budget_1p_remediated.pdf" target="_blank" rel="noopener" aria-label="Download PDF for New Lenox School District 122 budget">Download PDF</a>
+      <a class="text-link" href="assets/samples/nlsd122_budget_1p_qa_signoff.html" target="_blank" rel="noopener" aria-label="QA Sign-Off for New Lenox School District 122 budget">QA Sign-Off</a>
     </div>
   </div>
 </article>
@@ -147,7 +147,7 @@
         <div>
           <h2 id="rates">Wholesale pricing</h2>
           <p>Paid pilots include the remediated PDF, split-screen reader preview and a one-page QA Sign-Off for your agency to share.</p>
-          <a class="button solid" href="assets/ClearTag_QA_WhiteLabel_Rate_Card.pdf" download>Download 1-Page Rate Card (PDF)</a>
+          <a class="button solid" href="assets/ClearTag_QA_WhiteLabel_Rate_Card.pdf" target="_blank" rel="noopener">Download 1-Page Rate Card (PDF)</a>
         </div>
         <div>
           <table aria-label="Wholesale offers and rates" aria-describedby="batch-terms">
@@ -173,7 +173,7 @@
         <div class="direct-contact">
           <div class="email-row">
             <a id="contact-email" href="mailto:harborline.desk@gmail.com">harborline.desk@gmail.com</a>
-            <button id="copy-email" class="button" type="button" hidden>Copy email</button>
+            <button id="copy-email" class="button" type="button">Copy email</button>
           </div>
           <span id="copy-feedback" class="fine" role="status"></span>
           <p class="fine"><strong>Principal</strong> · Owen — Harborline Desk · Hong Kong (UTC+8)</p>
@@ -186,36 +186,49 @@
       </div>
       <div class="intake">
         <h2 id="intake-title">Free 2-Page Stress Test</h2>
-        <form id="test-form" action="https://formsubmit.co/harborline.desk@gmail.com" method="POST">
-          <p class="confirmation" id="confirmation" role="status" hidden>Request received — a confirmation copy has been sent to your email. Expect your 2-page PDF/UA test pack within 24 hours.</p>
-          <input type="hidden" name="_subject" value="ClearTag QA — Free 2-Page PDF/UA Stress Test Request">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_autoresponse" value="Thank you for requesting a free 2-page PDF/UA stress test from ClearTag QA (Harborline Desk). We have received your request and will return your verified remediated pages and QA package within 24 hours. Reply to harborline.desk@gmail.com with any additional files or notes.">
-          <input type="hidden" name="_next" value="https://cleartag-qa.github.io/?submitted=1#request-test">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <form id="test-form" data-endpoint="" method="POST">
+          <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="field">
             <label for="agency-name">Agency / Name</label>
-            <input id="agency-name" name="agency_name" type="text" required>
+            <input id="agency-name" name="agency_name" type="text" maxlength="160" required>
           </div>
           <div class="field">
             <label for="work-email">Work Email</label>
-            <input id="work-email" name="email" type="email" autocomplete="email" required>
+            <input id="work-email" name="email" type="email" autocomplete="email" maxlength="254" required>
           </div>
           <div class="field">
             <label for="pdf-url">Public PDF URL</label>
-            <input id="pdf-url" name="pdf_url" type="url" placeholder="https://example.gov/budget.pdf" required>
+            <input id="pdf-url" name="pdf_url" type="url" pattern="https?://.+" maxlength="2048"
+                   placeholder="https://example.gov/budget.pdf" required>
           </div>
           <div class="field">
             <label for="pages-to-test">Pages to Test</label>
-            <input id="pages-to-test" name="pages_to_test" type="text" placeholder="e.g. Pages 1–2 (tables or charts)" required>
+            <input id="pages-to-test" name="pages_to_test" type="text" maxlength="160"
+                   placeholder="e.g. Pages 1–2 (tables or charts)" required>
           </div>
           <div class="field">
             <label for="notes">Notes <span class="fine">(optional)</span></label>
-            <textarea id="notes" name="notes" rows="3"></textarea>
+            <textarea id="notes" name="notes" rows="3" maxlength="2000"></textarea>
           </div>
-          <button type="submit" class="button solid submit" aria-describedby="email-copy-note">Request Free 2-Page Test <span aria-hidden="true">→</span></button>
-          <p id="email-copy-note" class="fine">You will receive an email copy automatically.</p>
+          <button type="submit" class="button solid submit" aria-describedby="email-copy-note" disabled>Request Free 2-Page Test <span aria-hidden="true">→</span></button>
+          <p id="email-copy-note" class="fine">Prepare your request to send by email.</p>
         </form>
+        <div role="status">
+          <p id="confirmation" class="confirmation" hidden>Request received — a confirmation copy has been sent to your email. Expect your 2-page PDF/UA test pack within 24 hours.</p>
+          <p id="intake-status"></p>
+        </div>
+        <section class="request-options" id="request-options" aria-labelledby="request-options-title" hidden>
+          <h3 id="request-options-title" tabindex="-1">Send your request by email</h3>
+          <p class="fine">Review the prefilled message and send it from your email account.</p>
+          <div class="actions">
+            <a id="request-gmail" class="button solid" target="_blank" rel="noopener">Open in Gmail</a>
+            <a id="request-mailto" class="button">Open Mail App</a>
+            <button id="copy-request" class="button" type="button">Copy Request</button>
+          </div>
+          <p id="request-copy-status" class="fine" role="status"></p>
+          <textarea id="request-text" aria-label="Request text" readonly hidden></textarea>
+        </section>
+        <noscript><p>Use the contact email to send your agency name, work email, PDF URL, and pages to test.</p></noscript>
         <p class="email-fallback fine"><a id="private-email" href="mailto:harborline.desk@gmail.com?subject=Free%202-Page%20PDF%2FUA%20Stress%20Test">Need to attach a private PDF? Open pre-filled email →</a></p>
       </div>
     </section>
@@ -235,42 +248,132 @@
   </footer>
   <script>
     (() => {
-      const email = document.querySelector("#contact-email");
-      const copy = document.querySelector("#copy-email");
-      const feedback = document.querySelector("#copy-feedback");
-      if (navigator.clipboard) {
-        copy.hidden = false;
-        copy.addEventListener("click", async () => {
-          try {
-            await navigator.clipboard.writeText(email.textContent);
-            feedback.textContent = "Copied";
-          } catch {
-            feedback.textContent = "Copy the email address from the link above.";
-          }
-        });
-      }
-
-      const form = document.querySelector("#test-form");
-      const fallback = document.querySelector("#private-email");
+      const get = (id) => document.getElementById(id);
+      const email = get("contact-email").textContent.trim();
+      const form = get("test-form");
+      const submit = form.querySelector("[type=submit]");
+      const options = get("request-options");
+      const confirmation = get("confirmation");
+      const status = get("intake-status");
+      const requestText = get("request-text");
+      const subject = "ClearTag QA — Free 2-Page PDF/UA Stress Test Request";
       const fields = [
         ["agency_name", "Agency / Name"], ["email", "Work Email"],
         ["pdf_url", "Public PDF URL"], ["pages_to_test", "Pages to Test"], ["notes", "Notes"]
       ];
+      const mailto = (body) => "mailto:" + email + "?subject=" + encodeURIComponent(subject)
+        + "&body=" + encodeURIComponent(body);
+      const requestBody = (data) => [
+        "Hello Owen,", "", "I’d like a free 2-page PDF/UA stress test.", "",
+        ...fields.map(([name, label]) => label + ": " + data.get(name).trim())
+      ].join("\r\n");
+
+      const copyText = async (text) => {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch {
+          const prior = document.activeElement;
+          const temporary = document.createElement("textarea");
+          temporary.value = text;
+          temporary.className = "copy-buffer";
+          document.body.append(temporary);
+          temporary.select();
+          try {
+            return document.execCommand("copy");
+          } catch {
+            return false;
+          } finally {
+            temporary.remove();
+            prior.focus();
+          }
+        }
+      };
+      get("copy-email").addEventListener("click", async () => {
+        get("copy-feedback").textContent = await copyText(email) ? "Email address copied."
+          : "Select the email address above to copy it.";
+      });
+
+      const updateRequestLinks = (body) => {
+        const gmail = new URL("https://mail.google.com/mail/");
+        gmail.search = new URLSearchParams({ view: "cm", fs: "1", to: email, su: subject, body });
+        get("request-gmail").href = gmail.href;
+        get("request-mailto").href = mailto(body);
+        requestText.value = ["To: " + email, "Subject: " + subject, "", body].join("\r\n");
+      };
+      const showOptions = (body) => {
+        updateRequestLinks(body);
+        requestText.hidden = true;
+        get("request-copy-status").textContent = "";
+        options.hidden = false;
+        get("request-options-title").focus();
+      };
+      get("copy-request").addEventListener("click", async () => {
+        const copied = await copyText(requestText.value);
+        requestText.hidden = copied;
+        get("request-copy-status").textContent = copied ? "Request copied."
+          : "Select and copy the request below.";
+        if (!copied) {
+          requestText.focus();
+          requestText.select();
+        }
+      });
+
+      const privateEmail = get("private-email");
       const updateEmail = () => {
-        const data = new FormData(form);
-        const lines = fields.map(([name, label]) => label + ": " + data.get(name).trim());
-        const body = ["Hello Owen,", "", "I’d like a free 2-page PDF/UA stress test.", "", ...lines,
-          "", "I’ll attach my PDF to this email."].join("\r\n");
-        fallback.href = email.href + "?subject=" + encodeURIComponent(data.get("_subject"))
-          + "&body=" + encodeURIComponent(body);
+        const body = requestBody(new FormData(form));
+        privateEmail.href = mailto(body + "\r\n\r\nI’ll attach my PDF to this email.");
+        if (!options.hidden) updateRequestLinks(body);
       };
       form.addEventListener("input", updateEmail);
-      form.addEventListener("change", updateEmail);
-      fallback.addEventListener("click", updateEmail);
+      privateEmail.addEventListener("click", updateEmail);
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (submit.disabled) return;
+        const data = new FormData(form);
+        const body = requestBody(data);
+        const endpoint = form.dataset.endpoint;
+        confirmation.hidden = true;
+        status.textContent = "";
+        if (data.get("_honey").trim()) return;
+        if (!endpoint) {
+          showOptions(body);
+          return;
+        }
+
+        options.hidden = true;
+        submit.disabled = true;
+        status.textContent = "Sending your request…";
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 20000);
+        try {
+          // A URL-encoded POST stays CORS-safelisted across Google's response redirect.
+          const response = await fetch(endpoint, {
+            method: "POST", body: new URLSearchParams(data), credentials: "omit", signal: controller.signal
+          });
+          if (!response.ok) throw new Error("Unsuccessful response");
+          const result = await response.json();
+          if (result.received === true && result.ok === false) {
+            status.textContent = "Request received. The confirmation email could not be sent.";
+            form.reset();
+            updateEmail();
+            return;
+          }
+          if (result.ok !== true) throw new Error("Request not accepted");
+          status.textContent = "";
+          confirmation.hidden = false;
+          form.reset();
+          updateEmail();
+        } catch {
+          status.textContent = "We couldn’t confirm online delivery. You can send your request using the options below.";
+          showOptions(body);
+        } finally {
+          clearTimeout(timeout);
+          submit.disabled = false;
+        }
+      });
       updateEmail();
-      if (new URLSearchParams(location.search).get("submitted") === "1") {
-        document.querySelector("#confirmation").hidden = false;
-      }
+      submit.disabled = false;
     })();
   </script>
 </body>
