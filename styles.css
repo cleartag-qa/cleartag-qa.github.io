@@ -130,8 +130,36 @@ th, td { padding: 0.6rem clamp(0.45rem, 1.3vw, 0.95rem); text-align: left; verti
 thead { background: var(--navy); color: var(--paper); }
 thead th { border-color: #879cae; }
 tbody th { font-weight: 650; }
-.rates td:nth-child(2) { font-weight: 650; }
-#batch-terms { margin-top: 0.6rem; }
+.rates table { table-layout: fixed; line-height: 1.35; font-variant-numeric: tabular-nums; }
+.rates thead th:nth-child(1) { width: 33%; }
+.rates thead th:nth-child(2) { width: 31%; }
+.rates tbody :is(th, td) { padding-block: clamp(0.7rem, 1.6vw, 1rem); }
+.price-offer, .price-rate, .price-scope { display: block; color: var(--navy); }
+.price-offer, .price-scope { font-weight: 700; }
+.price-rate { font-size: clamp(1rem, 2vw, 1.32rem); line-height: 1.15; }
+.price-detail { display: block; margin-top: 0.25rem; color: var(--slate); font-size: 0.86rem; }
+.price-badge {
+  display: inline-block;
+  margin-top: 0.4rem;
+  padding: 0.2em 0.65em;
+  border-radius: 1rem;
+  background: #e2e8f0;
+  color: #1e293b;
+  font-size: 0.66rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+}
+.price-start th { border-left: 3px solid #137055; }
+.price-start .price-badge { background: #dcfce7; color: #14532d; }
+.price-start .price-rate { color: #14532d; }
+.price-pilot .price-badge { background: #e0f2fe; color: #0c4a6e; }
+.price-value { background: #fffbeb; }
+.price-value th { border-left: 3px solid #b45309; }
+.price-value .price-badge { background: #fef3c7; color: #78350f; }
+.price-value :is(.price-rate, td:nth-child(2) .price-detail) { color: #78350f; font-weight: 750; }
+:is(.price-start, .price-value) .price-rate { font-size: clamp(1.15rem, 2.4vw, 1.6rem); }
+tr:not(.price-wholesale) + .price-wholesale > * { border-top: 2px solid #607489; }
+#batch-terms { margin-top: 0.85rem; }
 .scope { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(1.75rem, 6vw, 5rem); align-items: start; }
 .scope-copy { padding-top: .65rem; }
 .scope-copy a { overflow-wrap: anywhere; }
@@ -202,4 +230,6 @@ tbody th { font-weight: 650; }
   .sample-preview img { height: 10rem; }
   nav ul { column-gap: 0.85rem; }
   .rates table, .report table { font-size: 0.9rem; }
+  .rates thead th:nth-child(2) { width: 29%; }
+  .price-badge { padding-inline: 0.45em; font-size: 0.625rem; letter-spacing: 0.015em; }
 }
