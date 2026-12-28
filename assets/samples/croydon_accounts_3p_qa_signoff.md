@@ -8,9 +8,9 @@
 
 **Target Standard**: UK Public Sector Bodies Accessibility Regulations (PSBAR 2018) · WCAG 2.2 AA & ISO 14289-1 (PDF/UA-1)
 
-**Date Completed**: `2026-12-28 03:46 UTC`
+**Date Completed**: `2026-12-28 08:09 UTC`
 
-**Remediated SHA-256**: `26287dccf69040423e696e1ae9e74fbc047b3a68dee62644002b9348aea27f63`
+**Remediated SHA-256**: `373c4ac4b4990e4e85d890a941d2d5e7724ce155e030478a87ef82c96956430a`
 
 ## 1. Automated Validation Summary (Before vs. After)
 

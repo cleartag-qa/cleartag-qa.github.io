@@ -8,9 +8,9 @@
 
 **Target Standard**: DOJ ADA Title II (28 CFR Part 35) · WCAG 2.2 AA & ISO 14289-1 (PDF/UA-1)
 
-**Date Completed**: `2026-12-28 03:46 UTC`
+**Date Completed**: `2026-12-28 08:09 UTC`
 
-**Remediated SHA-256**: `f53c1da945d0190901b0798513374bf8c227daff4ffa4b866538682b0ad9653d`
+**Remediated SHA-256**: `59ef0899101e0f121171630e49cf33d75bf7063b390314bb49add0b11835e501`
 
 ## 1. Automated Validation Summary (Before vs. After)
 

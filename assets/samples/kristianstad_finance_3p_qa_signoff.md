@@ -8,9 +8,9 @@
 
 **Target Standard**: EU EN 301 549 (Ch. 10) / DOS-lagen · WCAG 2.2 AA & ISO 14289-1 (PDF/UA-1)
 
-**Date Completed**: `2026-12-28 03:46 UTC`
+**Date Completed**: `2026-12-28 08:09 UTC`
 
-**Remediated SHA-256**: `9d3d20ae385903ed870ac9d625749d7e589390e0bfb3df5e21cb9446d60b65fd`
+**Remediated SHA-256**: `c53d024ac5029b6979429eb750861962d434227485ab8be208491ad51d284f8c`
 
 ## 1. Automated Validation Summary (Before vs. After)
 
