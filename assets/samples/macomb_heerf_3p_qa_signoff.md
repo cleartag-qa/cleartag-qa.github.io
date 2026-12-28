@@ -2,15 +2,15 @@
 
 **Document Title**: `Macomb Community College HEERF`
 
-**File Name**: `02_macomb_college_table_3p.pdf`
+**File Name**: `macomb_heerf_3p_remediated.pdf`
 
 **Pages Remediated**: `3`
 
 **Target Standard**: DOJ ADA Title II (28 CFR Part 35) · WCAG 2.2 AA & ISO 14289-1 (PDF/UA-1)
 
-**Date Completed**: `2026-12-28 08:09 UTC`
+**Date Completed**: `2026-12-28 16:23 UTC`
 
-**Remediated SHA-256**: `02228f17bb486c38711e097a49f55ee0144624598cc0a37f16e8d16f0c256f69`
+**Remediated SHA-256**: `14a6df235fe5b137a300c62c03363d3b9c05ce2fb1f063626b9b5dd7f658dfa1`
 
 ## 1. Automated Validation Summary (Before vs. After)
 
@@ -36,7 +36,7 @@
 
 ## 3. Human & Screen-Reader Spot-Check Log (Matterhorn Manual Checks)
 
-- **Logical Reading Flow Audit**: Compare the structure stream against each page layout — `Local review PASS · 3/3 pages · 2026-12-28`
+- **Logical Reading Flow Audit**: Compare the structure stream against each page layout — `Model review PASS · 3/3 pages · 2026-12-28`
 - **Complex Table Header Announcement**: Check header announcement in Adobe Acrobat Reader with VoiceOver — `Live VoiceOver check not performed`
 - **Alternative Text Accuracy**: Compare Alt text against each visual figure — `No figures`
 

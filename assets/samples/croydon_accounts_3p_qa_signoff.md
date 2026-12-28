@@ -2,15 +2,15 @@
 
 **Document Title**: `London Borough of Croydon • Statement of Accounts 2025/26`
 
-**File Name**: `uk_croydon_accounts_3p.pdf`
+**File Name**: `croydon_accounts_3p_remediated.pdf`
 
 **Pages Remediated**: `3`
 
 **Target Standard**: UK Public Sector Bodies Accessibility Regulations (PSBAR 2018) · WCAG 2.2 AA & ISO 14289-1 (PDF/UA-1)
 
-**Date Completed**: `2026-12-28 08:09 UTC`
+**Date Completed**: `2026-12-28 16:23 UTC`
 
-**Remediated SHA-256**: `373c4ac4b4990e4e85d890a941d2d5e7724ce155e030478a87ef82c96956430a`
+**Remediated SHA-256**: `98c8be82482ad4471831d46e5630bbe4bc0f4550b0d62fda4960ebc9e6e905af`
 
 ## 1. Automated Validation Summary (Before vs. After)
 
@@ -36,9 +36,9 @@
 
 ## 3. Human & Screen-Reader Spot-Check Log (Matterhorn Manual Checks)
 
-- **Logical Reading Flow Audit**: Compare the structure stream against each page layout — `Local review PASS · 3/3 pages · 2026-12-28`
+- **Logical Reading Flow Audit**: Compare the structure stream against each page layout — `Model review PASS · 3/3 pages · 2026-12-28`
 - **Complex Table Header Announcement**: Check header announcement in Adobe Acrobat Reader with VoiceOver — `Live VoiceOver check not performed`
-- **Alternative Text Accuracy**: Compare Alt text against each visual figure — `Local review PASS · 3/3 pages · 2026-12-28`
+- **Alternative Text Accuracy**: Compare Alt text against each visual figure — `Model review PASS · 3/3 pages · 2026-12-28`
 
 ## 4. Scope & Technical Disclaimer
 

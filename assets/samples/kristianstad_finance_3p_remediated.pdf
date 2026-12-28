@@ -2230,7 +2230,7 @@ endobj
 << /K [ 452 0 R 631 0 R ] /P 133 0 R /Pg 10 0 R /S /Sect /Type /StructElem >>
 endobj
 253 0 obj
-<< /K [ 564 0 R 565 0 R 566 0 R 567 0 R 568 0 R 569 0 R 570 0 R 571 0 R 572 0 R ] /P 133 0 R /Pg 11 0 R /S /Sect /Type /StructElem >>
+<< /K [ 564 0 R 565 0 R 656 0 R 567 0 R 657 0 R 658 0 R 659 0 R 660 0 R 661 0 R ] /P 133 0 R /Pg 11 0 R /S /Sect /Type /StructElem >>
 endobj
 254 0 obj
 << /K [ 1 ] /P 251 0 R /Pg 9 0 R /S /H1 /Type /StructElem >>
@@ -3163,34 +3163,34 @@ endobj
 << /A << /Headers [ (T3_R1_C5) (T3_R28_C6) (T3_R32_C1) ] /O /Table >> /K [ 173 ] /P 243 0 R /Pg 10 0 R /S /TD /Type /StructElem >>
 endobj
 564 0 obj
-<< /A << /O /Layout /Placement /Block >> /Alt (En svartklädd sagogestalt med färgglada fjädrar håller upp en öppen rosa bok framför bibliotekets bokhyllor.) /K [ 1 ] /P 253 0 R /Pg 11 0 R /S /Figure /Type /StructElem >>
+<< /A << /BBox [ 42.519714 372.075562 552.75592 772.100769 ] /O /Layout /Placement /Block >> /Alt (En svartklädd sagogestalt med färgglada fjädrar håller upp en öppen rosa bok framför bibliotekets bokhyllor.) /K [ 1 ] /P 253 0 R /Pg 11 0 R /S /Figure /Type /StructElem >>
 endobj
 565 0 obj
 << /K [ 2 3 ] /P 253 0 R /Pg 11 0 R /S /H1 /Type /StructElem >>
 endobj
 566 0 obj
-<< /ActualText (Årsredovisningen är upprättad i enlighet med Lag \(2018:597\) om kommunal bokföring och redovisning samt rekommendationer från Rådet för kommunal redovisning \(RKR\).) /K [ 4 5 6 7 8 9 10 ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+<< /ActualText (Årsredovisningen är upprättad i enlighet med Lag \(2018:597\) om kommunal bokföring och redovisning samt rekommendationer från Rådet för kommunal redovisning \(RKR\).) /K [ 4 5 6 7 8 9 10 ] /P 656 0 R /Pg 11 0 R /S /Span /Type /StructElem >>
 endobj
 567 0 obj
 << /K [ 11 ] /P 253 0 R /Pg 11 0 R /S /H2 /Type /StructElem >>
 endobj
 568 0 obj
-<< /ActualText (Årsredovisningen ska innehålla en sammanställd redovisning som även innefattar den kommunala verksamhet som till exempel bedrivs i bolagsform. De kommunala bolagen använder sig av årsredovisningslagen, Redovisningsrådets rekommendationer samt Bokföringsnämndens allmänna råd. Vid avvikelse i redovisningsprinciper mellan kommun och kommunala bolag är kommunens redovisningsprinciper vägledande för den sammanställda redovisningen.) /K [ 12 13 14 15 16 17 18 19 20 21 22 23 24 25 ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+<< /ActualText (Årsredovisningen ska innehålla en sammanställd redovisning som även innefattar den kommunala verksamhet som till exempel bedrivs i bolagsform. De kommunala bolagen använder sig av årsredovisningslagen, Redovisningsrådets rekommendationer samt Bokföringsnämndens allmänna råd. Vid avvikelse i redovisningsprinciper mellan kommun och kommunala bolag är kommunens redovisningsprinciper vägledande för den sammanställda redovisningen.) /K [ 12 13 14 15 16 17 18 19 20 21 22 23 24 25 ] /P 657 0 R /Pg 11 0 R /S /Span /Type /StructElem >>
 endobj
 569 0 obj
-<< /ActualText (Den sammanställda redovisningen utgår från RKR R16. Redovisningen har upprättats enligt förvärvsmetoden med proportionell konsolidering. Förvärvsmetoden innebär att eget kapital i det förvärvade bolaget elimineras vid förvärvstidpunkten, i redovisningen ingår endast kapital som intjänats efter förvärvet. Med proportionell konsolidering menas att i redovisningen ingår endast så stor del av företagets resultat- och balansräkning som svarar mot kommunens ägarandel.) /K [ 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+<< /ActualText (Den sammanställda redovisningen utgår från RKR R16. Redovisningen har upprättats enligt förvärvsmetoden med proportionell konsolidering. Förvärvsmetoden innebär att eget kapital i det förvärvade bolaget elimineras vid förvärvstidpunkten, i redovisningen ingår endast kapital som intjänats efter förvärvet. Med proportionell konsolidering menas att i redovisningen ingår endast så stor del av företagets resultat- och balansräkning som svarar mot kommunens ägarandel.) /K [ 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 ] /P 658 0 R /Pg 11 0 R /S /Span /Type /StructElem >>
 endobj
 570 0 obj
-<< /ActualText (Huvudregeln är att den sammanställda redovisningen omfattar bolag där kommunen har en ägarandel på minst 20 procent. Krinova AB har dock undantagits, med hänvisning till att bolagets omsättning uppgår till mindre än 5 procent av kommunens skatteintäkter och generella statsbidrag. Eliminering av koncerninterna mellanhavanden har gjorts enligt väsentlighetsprincipen.) /K [ 43 44 45 46 47 48 49 50 51 52 53 54 ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+<< /ActualText (Huvudregeln är att den sammanställda redovisningen omfattar bolag där kommunen har en ägarandel på minst 20 procent. Krinova AB har dock undantagits, med hänvisning till att bolagets omsättning uppgår till mindre än 5 procent av kommunens skatteintäkter och generella statsbidrag. Eliminering av koncerninterna mellanhavanden har gjorts enligt väsentlighetsprincipen.) /K [ 43 44 45 46 47 48 49 50 51 52 53 54 ] /P 659 0 R /Pg 11 0 R /S /Span /Type /StructElem >>
 endobj
 571 0 obj
-<< /ActualText (Justering av ingående eget kapital sker vid konsolideringen i de fall där det egna kapitalet skiljer sig åt mellan de preliminära årsredovisningarna i bolagen och de årsredovisningar som slutligen fastställdes för föregående räkenskapsår.) /K [ 55 56 57 58 59 60 61 62 ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+<< /ActualText (Justering av ingående eget kapital sker vid konsolideringen i de fall där det egna kapitalet skiljer sig åt mellan de preliminära årsredovisningarna i bolagen och de årsredovisningar som slutligen fastställdes för föregående räkenskapsår.) /K [ 55 56 57 58 59 60 61 62 ] /P 660 0 R /Pg 11 0 R /S /Span /Type /StructElem >>
 endobj
 572 0 obj
-<< /ActualText (I den sammanställda redovisningen tas 20,6 procent av de obeskattade reserverna upp som uppskjuten skatteskuld i form av en avsättning. Resterande 79,4 procent förs till eget kapital.) /K [ 63 64 65 66 67 68 ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+<< /ActualText (I den sammanställda redovisningen tas 20,6 procent av de obeskattade reserverna upp som uppskjuten skatteskuld i form av en avsättning. Resterande 79,4 procent förs till eget kapital.) /K [ 63 64 65 66 67 68 ] /P 661 0 R /Pg 11 0 R /S /Span /Type /StructElem >>
 endobj
 573 0 obj
-<< /Ascent 934 /CapHeight 686 /CharSet (/space/percent/ampersand/parenleft/parenright/comma/hyphen/zero/one/two/three/four/five/six/seven/eight/nine/colon/question/A/B/C/D/E/F/G/H/I/J/K/L/M/N/O/P/R/S/T/U/V/X/Y/a/b/c/d/e/f/g/h/i/j/k/l/m/n/o/p/r/s/t/u/v/y/endash/Adieresis/Aring/Odieresis/adieresis/aring/odieresis) /Descent -250 /Flags 32 /FontBBox [ -199 -250 1014 934 ] /FontFamily (ITC Franklin Gothic Std Book) /FontFile3 656 0 R /FontName /GFNFTL+ITCFranklinGothicStd-Demi /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 148 /Type /FontDescriptor /XHeight 508 >>
+<< /Ascent 934 /CapHeight 686 /CharSet (/space/percent/ampersand/parenleft/parenright/comma/hyphen/zero/one/two/three/four/five/six/seven/eight/nine/colon/question/A/B/C/D/E/F/G/H/I/J/K/L/M/N/O/P/R/S/T/U/V/X/Y/a/b/c/d/e/f/g/h/i/j/k/l/m/n/o/p/r/s/t/u/v/y/endash/Adieresis/Aring/Odieresis/adieresis/aring/odieresis) /Descent -250 /Flags 32 /FontBBox [ -199 -250 1014 934 ] /FontFamily (ITC Franklin Gothic Std Book) /FontFile3 662 0 R /FontName /GFNFTL+ITCFranklinGothicStd-Demi /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 148 /Type /FontDescriptor /XHeight 508 >>
 endobj
 574 0 obj
 << /Filter /FlateDecode /Length 543 >>
@@ -3200,7 +3200,7 @@ H‰\”ÝŠ£@…ï}Š¾œ¹Œvuõ$1r±?lvÀh'+lTŒ¹ÈÛoO˜…$~ÆªêeZv‡¾›Mú}šc˜Í¹ëÛ)Ü†ûÔs
 endstream
 endobj
 575 0 obj
-<< /Ascent 954 /CapHeight 667 /Descent -331 /Flags 32 /FontBBox [ -192 -331 1024 954 ] /FontFamily (Franklin Gothic Book) /FontFile2 657 0 R /FontName /GFNFTL+FranklinGothic-Book /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 76 /Type /FontDescriptor /XHeight 493 >>
+<< /Ascent 954 /CapHeight 667 /Descent -331 /Flags 32 /FontBBox [ -192 -331 1024 954 ] /FontFamily (Franklin Gothic Book) /FontFile2 663 0 R /FontName /GFNFTL+FranklinGothic-Book /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 76 /Type /FontDescriptor /XHeight 493 >>
 endobj
 576 0 obj
 << /Filter /FlateDecode /Length 556 >>
@@ -3213,7 +3213,7 @@ fè8C‡::;8;:;8;:;8;:;8;:;8+»+º+s9ÊEŽ2G‘£ÌQä(stÉawEwewEwewEwewEwewEwewEwewEwewE
 endstream
 endobj
 577 0 obj
-<< /Ascent 1047 /CapHeight 667 /Descent -299 /Flags 34 /FontBBox [ -1110 -299 1373 1047 ] /FontFamily (Cambria) /FontFile2 658 0 R /FontName /GFNFTL+Cambria-Bold /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 140 /Type /FontDescriptor /XHeight 484 >>
+<< /Ascent 1047 /CapHeight 667 /Descent -299 /Flags 34 /FontBBox [ -1110 -299 1373 1047 ] /FontFamily (Cambria) /FontFile2 664 0 R /FontName /GFNFTL+Cambria-Bold /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 140 /Type /FontDescriptor /XHeight 484 >>
 endobj
 578 0 obj
 << /Filter /FlateDecode /Length 542 >>
@@ -3224,7 +3224,7 @@ k*®©°fÏ5ñ†ƒöy¢päâ—Á|çæ>Mñ(/Ÿåãôv}øúÂŒÃhâ.ü’¿ ©!Ô
 endstream
 endobj
 579 0 obj
-<< /Ascent 3117 /CapHeight 667 /Descent -2463 /Flags 34 /FontBBox [ -1475 -2463 2868 3117 ] /FontFamily (Cambria) /FontFile2 659 0 R /FontName /GFNFTL+Cambria /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 84 /Type /FontDescriptor /XHeight 467 >>
+<< /Ascent 3117 /CapHeight 667 /Descent -2463 /Flags 34 /FontBBox [ -1475 -2463 2868 3117 ] /FontFamily (Cambria) /FontFile2 665 0 R /FontName /GFNFTL+Cambria /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 84 /Type /FontDescriptor /XHeight 467 >>
 endobj
 580 0 obj
 << /Filter /FlateDecode /Length 606 >>
@@ -3240,7 +3240,7 @@ H‰\ÔÍŠâ@à}ž¢–Ý‹&jÝºWA;Fp1?Œ3“Ò	Œ1Ä¸ðí§NNÓ#t{$•{?Î¢òâ°;tíèòïÃ­>ÆÑÛ®âýöêè
 endstream
 endobj
 581 0 obj
-<< /Ascent 1047 /CapHeight 667 /Descent -279 /Flags 98 /FontBBox [ -1105 -279 1222 1047 ] /FontFamily (Cambria) /FontFile2 660 0 R /FontName /GFNFTL+Cambria-Italic /FontStretch /Normal /FontWeight 400 /ItalicAngle -13 /StemV 84 /Type /FontDescriptor /XHeight 467 >>
+<< /Ascent 1047 /CapHeight 667 /Descent -279 /Flags 98 /FontBBox [ -1105 -279 1222 1047 ] /FontFamily (Cambria) /FontFile2 666 0 R /FontName /GFNFTL+Cambria-Italic /FontStretch /Normal /FontWeight 400 /ItalicAngle -13 /StemV 84 /Type /FontDescriptor /XHeight 467 >>
 endobj
 582 0 obj
 << /Filter /FlateDecode /Length 488 >>
@@ -3250,7 +3250,7 @@ _¶ãFB‘Ò@¤\ì6»@ÀI‘@¹ÈÛ¯?¾ª+-RÂAÏœ±<éîP†~6éÏ0¶G?›s?tÁßÆ{h½9ùK?$Ynº¾?¿–ÿ
 endstream
 endobj
 583 0 obj
-[ 661 0 R ]
+[ 667 0 R ]
 endobj
 584 0 obj
 << /Filter /FlateDecode /Length 353 >>
@@ -3261,7 +3261,7 @@ H‰\Ò]kƒ0à{E.×‹âG[c@[¼ØsûÖ;aÆí…ÿ~iÞÒ
 endstream
 endobj
 585 0 obj
-[ 662 0 R ]
+[ 668 0 R ]
 endobj
 586 0 obj
 << /Filter /FlateDecode /Length 540 >>
@@ -3276,7 +3276,7 @@ HBZA* i¨„´…ì&ªCÒ²V±æXƒäÒËŽµ-´‡ªHyÕPí 	í!ü„£G¹†˜DŽ¿9þ
 endstream
 endobj
 587 0 obj
-<< /Ascent 934 /CapHeight 686 /CharSet (/space/percent/ampersand/parenleft/parenright/comma/hyphen/zero/one/two/three/four/five/six/seven/eight/nine/colon/question/A/B/C/D/E/F/G/H/I/J/K/L/M/N/O/P/R/S/T/U/V/X/Y/a/b/c/d/e/f/g/h/i/j/k/l/m/n/o/p/r/s/t/u/v/y/endash/Adieresis/Aring/Odieresis/adieresis/aring/odieresis) /Descent -250 /Flags 32 /FontBBox [ -199 -250 1014 934 ] /FontFamily (ITC Franklin Gothic Std Book) /FontFile3 663 0 R /FontName /GFNFTL+ITCFranklinGothicStd-Demi /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 148 /Type /FontDescriptor /XHeight 508 >>
+<< /Ascent 934 /CapHeight 686 /CharSet (/space/percent/ampersand/parenleft/parenright/comma/hyphen/zero/one/two/three/four/five/six/seven/eight/nine/colon/question/A/B/C/D/E/F/G/H/I/J/K/L/M/N/O/P/R/S/T/U/V/X/Y/a/b/c/d/e/f/g/h/i/j/k/l/m/n/o/p/r/s/t/u/v/y/endash/Adieresis/Aring/Odieresis/adieresis/aring/odieresis) /Descent -250 /Flags 32 /FontBBox [ -199 -250 1014 934 ] /FontFamily (ITC Franklin Gothic Std Book) /FontFile3 669 0 R /FontName /GFNFTL+ITCFranklinGothicStd-Demi /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 148 /Type /FontDescriptor /XHeight 508 >>
 endobj
 588 0 obj
 << /Filter /FlateDecode /Length 543 >>
@@ -3286,7 +3286,7 @@ H‰\”ÝŠ£@…ï}Š¾œ¹Œvuõ$1r±?lvÀh'+lTŒ¹ÈÛoO˜…$~ÆªêeZv‡¾›Mú}šc˜Í¹ëÛ)Ü†ûÔs
 endstream
 endobj
 589 0 obj
-<< /Ascent 954 /CapHeight 667 /Descent -331 /Flags 32 /FontBBox [ -192 -331 1024 954 ] /FontFamily (Franklin Gothic Book) /FontFile2 664 0 R /FontName /GFNFTL+FranklinGothic-Book /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 76 /Type /FontDescriptor /XHeight 493 >>
+<< /Ascent 954 /CapHeight 667 /Descent -331 /Flags 32 /FontBBox [ -192 -331 1024 954 ] /FontFamily (Franklin Gothic Book) /FontFile2 670 0 R /FontName /GFNFTL+FranklinGothic-Book /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 76 /Type /FontDescriptor /XHeight 493 >>
 endobj
 590 0 obj
 << /Filter /FlateDecode /Length 556 >>
@@ -3299,7 +3299,7 @@ fè8C‡::;8;:;8;:;8;:;8;:;8+»+º+s9ÊEŽ2G‘£ÌQä(stÉawEwewEwewEwewEwewEwewEwewEwewE
 endstream
 endobj
 591 0 obj
-<< /Ascent 1047 /CapHeight 667 /Descent -299 /Flags 34 /FontBBox [ -1110 -299 1373 1047 ] /FontFamily (Cambria) /FontFile2 665 0 R /FontName /GFNFTL+Cambria-Bold /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 140 /Type /FontDescriptor /XHeight 484 >>
+<< /Ascent 1047 /CapHeight 667 /Descent -299 /Flags 34 /FontBBox [ -1110 -299 1373 1047 ] /FontFamily (Cambria) /FontFile2 671 0 R /FontName /GFNFTL+Cambria-Bold /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 140 /Type /FontDescriptor /XHeight 484 >>
 endobj
 592 0 obj
 << /Filter /FlateDecode /Length 542 >>
@@ -3310,7 +3310,7 @@ k*®©°fÏ5ñ†ƒöy¢päâ—Á|çæ>Mñ(/Ÿåãôv}øúÂŒÃhâ.ü’¿ ©!Ô
 endstream
 endobj
 593 0 obj
-<< /Ascent 3117 /CapHeight 667 /Descent -2463 /Flags 34 /FontBBox [ -1475 -2463 2868 3117 ] /FontFamily (Cambria) /FontFile2 666 0 R /FontName /GFNFTL+Cambria /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 84 /Type /FontDescriptor /XHeight 467 >>
+<< /Ascent 3117 /CapHeight 667 /Descent -2463 /Flags 34 /FontBBox [ -1475 -2463 2868 3117 ] /FontFamily (Cambria) /FontFile2 672 0 R /FontName /GFNFTL+Cambria /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 84 /Type /FontDescriptor /XHeight 467 >>
 endobj
 594 0 obj
 << /Filter /FlateDecode /Length 606 >>
@@ -3326,7 +3326,7 @@ H‰\ÔÍŠâ@à}ž¢–Ý‹&jÝºWA;Fp1?Œ3“Ò	Œ1Ä¸ðí§NNÓ#t{$•{?Î¢òâ°;tíèòïÃ­>ÆÑÛ®âýöêè
 endstream
 endobj
 595 0 obj
-<< /Ascent 934 /CapHeight 686 /CharSet (/space/percent/ampersand/parenleft/parenright/comma/hyphen/zero/one/two/three/four/five/six/seven/eight/nine/colon/question/A/B/C/D/E/F/G/H/I/J/K/L/M/N/O/P/R/S/T/U/V/X/Y/a/b/c/d/e/f/g/h/i/j/k/l/m/n/o/p/r/s/t/u/v/y/endash/Adieresis/Aring/Odieresis/adieresis/aring/odieresis) /Descent -250 /Flags 32 /FontBBox [ -199 -250 1014 934 ] /FontFamily (ITC Franklin Gothic Std Book) /FontFile3 667 0 R /FontName /GFNFTL+ITCFranklinGothicStd-Demi /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 148 /Type /FontDescriptor /XHeight 508 >>
+<< /Ascent 934 /CapHeight 686 /CharSet (/space/percent/ampersand/parenleft/parenright/comma/hyphen/zero/one/two/three/four/five/six/seven/eight/nine/colon/question/A/B/C/D/E/F/G/H/I/J/K/L/M/N/O/P/R/S/T/U/V/X/Y/a/b/c/d/e/f/g/h/i/j/k/l/m/n/o/p/r/s/t/u/v/y/endash/Adieresis/Aring/Odieresis/adieresis/aring/odieresis) /Descent -250 /Flags 32 /FontBBox [ -199 -250 1014 934 ] /FontFamily (ITC Franklin Gothic Std Book) /FontFile3 673 0 R /FontName /GFNFTL+ITCFranklinGothicStd-Demi /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 148 /Type /FontDescriptor /XHeight 508 >>
 endobj
 596 0 obj
 << /Filter /FlateDecode /Length 543 >>
@@ -3336,7 +3336,7 @@ H‰\”ÝŠ£@…ï}Š¾œ¹Œvuõ$1r±?lvÀh'+lTŒ¹ÈÛoO˜…$~ÆªêeZv‡¾›Mú}šc˜Í¹ëÛ)Ü†ûÔs
 endstream
 endobj
 597 0 obj
-<< /Ascent 954 /CapHeight 667 /Descent -331 /Flags 32 /FontBBox [ -192 -331 1024 954 ] /FontFamily (Franklin Gothic Book) /FontFile2 668 0 R /FontName /GFNFTL+FranklinGothic-Book /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 76 /Type /FontDescriptor /XHeight 493 >>
+<< /Ascent 954 /CapHeight 667 /Descent -331 /Flags 32 /FontBBox [ -192 -331 1024 954 ] /FontFamily (Franklin Gothic Book) /FontFile2 674 0 R /FontName /GFNFTL+FranklinGothic-Book /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 76 /Type /FontDescriptor /XHeight 493 >>
 endobj
 598 0 obj
 << /Filter /FlateDecode /Length 556 >>
@@ -3349,7 +3349,7 @@ fè8C‡::;8;:;8;:;8;:;8;:;8+»+º+s9ÊEŽ2G‘£ÌQä(stÉawEwewEwewEwewEwewEwewEwewEwewE
 endstream
 endobj
 599 0 obj
-<< /Ascent 3117 /CapHeight 667 /Descent -2463 /Flags 34 /FontBBox [ -1475 -2463 2868 3117 ] /FontFamily (Cambria) /FontFile2 669 0 R /FontName /GFNFTL+Cambria /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 84 /Type /FontDescriptor /XHeight 467 >>
+<< /Ascent 3117 /CapHeight 667 /Descent -2463 /Flags 34 /FontBBox [ -1475 -2463 2868 3117 ] /FontFamily (Cambria) /FontFile2 675 0 R /FontName /GFNFTL+Cambria /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 84 /Type /FontDescriptor /XHeight 467 >>
 endobj
 600 0 obj
 << /Filter /FlateDecode /Length 606 >>
@@ -3537,6 +3537,24 @@ endobj
 << /A << /Headers [ (T3_R1_C2) (T3_R9_C1) ] /O /Table >> /K [ ] /P 250 0 R /Pg 10 0 R /S /TD /Type /StructElem >>
 endobj
 656 0 obj
+<< /K [ 566 0 R ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+endobj
+657 0 obj
+<< /K [ 568 0 R ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+endobj
+658 0 obj
+<< /K [ 569 0 R ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+endobj
+659 0 obj
+<< /K [ 570 0 R ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+endobj
+660 0 obj
+<< /K [ 571 0 R ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+endobj
+661 0 obj
+<< /K [ 572 0 R ] /P 253 0 R /Pg 11 0 R /S /P /Type /StructElem >>
+endobj
+662 0 obj
 << /Filter /FlateDecode /Subtype /Type1C /Length 5422 >>
 stream
 H‰tT{TgŸ!É$ „q@&:PÑ"oÑŠÖP(/ Rž† RQ±»žƒRÝµ]ÑnQ‘vQA*¡(„W‡Ø´âŸ§ö´Ûº=vïà‡gwB»»ìÙ3gî|ßû¾¿{qLh…á8î²)dkä²°­A!:u^vŽ6/4_Ÿ¥M‹Õ§{krµ!–SàÜ|!·À–BÛÑ‘×‡^¯A=ÜuèŸï|QŽ	pülC{P~A©N›™¥Wú¬ZéÁÓ ¿YºBé¡ôóññÛ˜žŸªQÆ–ê5¹…Ê°¼´|]A¾N­×¤{)7æä(·X”•[4…]±…É¥üwTÊ_ÃRj•j¥N“©å­è4éJ½N®ÉUë²•ù¼Mž™§ÖkóóÔ9Ê­¥šušFô›#žíeÉÉ;$ÖòOé¯L×d`Î?cÖ8f‡c6˜Ã\í±åB, Çí±X!–€aùÖˆaÍÖ…aÃ6Šaw1ì=¾ˆX=Æ?Å¯[‰­–X­µ:e5*pt^Ó„·D¤¨…`‰`¢žx&.÷I%Á’ÉÉ?­çY'XÿÑºÑú;…ÍA›§s‚çtÏ™²õµÝf[eÛga×l÷Zš,mµÇeV²M2½¬OöÚAæpØaR¾DþgùM2€<D>˜+˜9W=w„ò§n;V9Å9}ã_ÙÅýÐ…ótQ— RÈULGÏTpPh|*‚R"–ËÌ'â"yöë'8#e9!ËMŠ.KAT9%C%"¯ûö§oò/i„w¦…ÔŸí):Ê-üøq8(^ux²©¹bÒÈl#¤îœÃt hAN5Ì°ÿ_–4ÎÔKÃ“çÏS/Yª^¾|¹ÁïG–œâèñÿò¥à¼äHr.ógùqXÀ‚Œl%/@-×B5ÕŸl04êRR2Š2÷0ÚÆìsõ4ÙŠªxcaá¦t&³k´üšâÑðãu–ÌIl½òá°¢öÌ‘£gX°WìÞS¹O‘SZUSÌš†·ªï!×SóÊw«´™Ë^Í›8×Û1EƒµGÂ#<Ibë3ÔÙê—»&Êææ«(]vZYš"FuÑÜ{á/Ÿ³R”†Ü‹§ÿV‚_F ‘Ó”’ªò¦‘grŽìÀ‰àÆçâFƒGxÜGæ¿š°‚Wmã5ï#Çä<hä–†<6 ‹æs°ïwð¤Á[^ å5/W‚~|°|(ä‹|&‰µÈ_ÔG¼„ ¾³?A2Xá•°W £Bd{ÁJ,=±l¸\ã°vÀjtí§ a"y„¬Û áH…â‚Ðf€ÆQÄ±sO©žº¬„cì±íG"¶Ó;*T¥0ªr}ZŒ"Nßzu?[Þq¨»‹ÿ=¬ú…‘ž¨gæó9ÈGÖÃyRûwÑŒJG2Î2´…3#‰XµÞ#kÅN‰Ez÷.Èùí«Ü0, ÐâÌ‰±Ös·óHï¥þ'ôh~Ÿê2ÓªŠ«
@@ -3562,7 +3580,7 @@ H
 ¨<=AQáù´ÙS&4{wå0 )ã´º
 endstream
 endobj
-657 0 obj
+663 0 obj
 << /Filter /FlateDecode /Length1 23923 /Length 16034 >>
 stream
 H‰„V	@SGþþ—PÃ¥Š/	/¢  Š¢R¤¨XE¼A­¹-ÖV­Åb‘*èj·­gµž/öð^­õ¶^m=ZŽêVÛ­[¤[w«âÛ?‰çÖvg23ÿ53ßüóÿóR<yjšb6TH8$<Îbå6<£Ð\ôÁÂŠþ ±Ü¥CÆ´bÑ©vÍ29»(§ÐÉ7ñ4kr
@@ -3629,7 +3647,7 @@ S/h34XFðë…u˜ûìƒUc}°HbnŒs=Üfú1äÖMCã~sÖmÔßÝž½itŸÇïz¾¢ì[ÂX¦¯:È5IØgå
 S•©„Â9!ëogAI}¼ªc’Œy&Lä™¤Æ’Ç!L•Û&š©‚š¥—RjÉÒT¡3U0Ý“*œî¡Å‹+¶¡ÞhN¡2M÷øÿ.À }?_q
 endstream
 endobj
-658 0 obj
+664 0 obj
 << /Filter /FlateDecode /Length1 57696 /Length 26088 >>
 stream
 H‰Ô–yxWÇ¿ç=÷÷»ñŠÜX³ ï{¯ÄR©%b‰5%BmEÒ$h%[lAÄ®ji5vET©Z‹*µLÍh­™0M‰%"†ÔR$snnªžyæ™ÿç½Ï9ïù-ç¹ß³ü>Ï›6~Bª Q}¢›Áõü¬ZL\RlJ§Ø„t@´jºÅML3]áZa€92eT’Ëö^¸÷•8eäº:?œüoÝ/Nˆ/Ü5k0æ˜Jj5Z9\ùc©ÎtRÚd—è?MLŽ‹•q÷† ›<•ý")vrŠ+žç®:sllRB›K¤róËÓ”äÔ´²l¬òýñ”ñ	ùùJ×´äjGAp£lj¡Ük]oñ#E©fÓ,n’,,5Ë5he¡°Œ¨X="¢Mj­Ï-R"b­ÙâŒ	±Á“×h€óßÔŽ©M€(ŸPCYj¤ù5Ýé¨ˆüþ•£•$þ÷ãš)ÅmÙJFË0¹]ì”-µÊš»æ%wˆqKÜÐ ÇËT™&'È‰r’œ,§Èt9U\…r¿Ü#ˆÙµv†n¨•á®NÚ6x¢*ª¡ºR]µàoøÀµQu5›l¡yÊf2X|9ÈÄ\daæcbc	–â,Ã‡XŽX‰Uøc5>A6Ö`­V]ZÙ\éw  M„hF2Öc6`6bva¾Ä^ìÇ·8Ž8…‹¸„<\ÆOøîãþ‰š·<,»Ëš¯æ¦ÕF±l+Cd;±Wœ’{ÑÃä×r§<(¿’‘ò„<*OÉ“Z¤üFFÉ¾ò[äàª¸+Šå!yŒžÊ}ò¸x!^Š›jçý`Ç ŒÀ5MÓ,âx(î‰ûr·<2L“[d¨x*ž‰-b‡æ£UÅù™:ë0ÐÍÑ]†P¼j…ˆ$ŒÁqPgÄ÷â’8/òÅEqE¥Ú•sDÕ£­UR»?C&«›!ÊÅr“<gÉ¢êàÑ©îY¿5~ÏŒšF]£›a4CaÆtc¿qÚ¸hä÷GF©éi:Ìúf33Ølkv4ÃÌæ8s©¹Ò<`^±“½ºÝËî°×·7±Ù#íÃí™öUöíÍÁ›£š£¦Ã×a89;Â±Ž„zZ=ÏzvÿTÿGÐÜ<jxä6˜˜8©‰×¶ˆßûsKYYù]tj7±QÝ·t™©´/•ŸÊ–ùä¯´£n©ßF†·aáFT…öF†qÐøÎÈ3®ŒÇªœª)íMÍ 3Äl¯´7SÌ4s™¹±B{­WÚ#ìÑö9öe¯´WUÚ}~ÚcñåÚMÿÿ;þe¯i?Û`b`L`šÒÞ;Ç+Ç|¥]”ýZöØ¹€2g_ºë·só*üŸewû¦úþ·‚,8Üíåì¯Ç¸<%T{V²²0(ô)Ì.ô¸¡W®šW	)8\°OÍ[ãÌ½“U°¼`Œ²úï.Þ\¼âö§·hÑçEÛ‹¶mn~éô\U9	]:âwvì)€ÕÝZCõ~Ö0kv%vºuïÊ;ÝoUY]åd•\Z¦+Ù£¡G¼G®Çm›fs·5³ÛÂlñ€m¶3fËpŽl™¶,õ>äÊ·ýüÛúly®öÊ>çl¶Vîk‘Ó¶Ë¯Y*Ãö£MÝsÛ½rûîÿ=·¤¢†¢Žì ¸¤ù*Ú„È(ñB·d[qF1i§ªß™b¯<¡ÕV„È—Óe_ñRn•ÛdŽ¸«øb¨J±—Ó¯¡â_sEÀŠ¡ì˜¥x8 œƒ0XîÂ0Å'E’‘ŽÙ(V”\¯8¹Q‘r‹¢Ø.ÅÉ=å¤<®X©H),Š•yŠ–—)’»qUÑò¾“—x)H1¬6ÃŸ¢¶á|†ÆØ7±øMñša7Zá Zã Úà+„à‚±Oê0Ú)ZµÇ×è€£èˆoÐ	ÇÐ'Ñ§Ñ@8¾Ã[8ƒø#zâOè…³ø½‘‹HœCþŒ(\@œG_ü€þøúáGüBbò1T}W¼ƒ+Nú"x×‹BÄáâq#Q„Ü²¤Y&`4Jð>þ±øRðãðãñRñix‚IøSQŠi˜®Še¦Ð0CÜ¡ÔŽÚÓCê@¨#u¢_(”:SzLO¨+…Q7êNOé-
@@ -3704,7 +3722,7 @@ X™£UÚT?]Ö—	¥„ÛcåòŒE8Ø»Gùt$Ï{ë—"ybóÞ]\7Òlóá7Ê‘[Fùõ,¯e'÷òš1Ä×³“ØãëÆsól2Ë»²
 ,Áópæà<e˜Sð,œ„i(Áœ€]ƒ°þõ ÿË‘ÿ_Wý#À B5]ü
 endstream
 endobj
-659 0 obj
+665 0 obj
 << /Filter /FlateDecode /Length1 93056 /Length 39812 >>
 stream
 H‰Ô–yTUGÆ¿¾ý ä!Uârï¨EÜ‚û¾DQ»B4
@@ -3830,7 +3848,7 @@ lo™}Ôgf}»x¦œ¨X,íêáY¬gOÉÚâlù¼…/iÉ)øÄ'«ŠK¥/ Syöô[ú>¼×kbÎÝe)7äôÖ)Òå^85PAï
 ÂJd‚ò:ÞÃ»x'poãŽâ-¼‰#x¯â¼„pÓxOážÄãxñ(Á&°?Ä0ŽÝØ…;°;p;FqnÆvlÃM¸_ÅFàsèÃlœñÄüç%ôÿó§  gïG¸
 endstream
 endobj
-660 0 obj
+666 0 obj
 << /Filter /FlateDecode /Length1 54790 /Length 24699 >>
 stream
 H‰Ô–yTGÆ¿êz÷>l‡¸€¨t¿'¸Dâ¾ánDÅEÑÔ$"¨¨ ¸âŽ¸5ŠÑˆq÷-ãJÆãèŒ11š€"FgŒ£˜z@ŒgÎœùªOU×]úôWU}§&LŠfA"´oX£¦(k?ª926*~à©ä‡€hTu99Á,W´¬Qñ£cËlïÛ€kÈè±I£N¤{wü› íÛ‰‰ŠÎK›½áÌk9F9ÊòGlVƒß˜Ø„Är;há=6nd”VÔà°ú'e×ŒJŒ/‹ç¾Pƒ9.*6fwò÷IÀ75 r›˜P’tUé»\ßŸSž¹ O@Z"D&.´–š)÷ú²»x†Q¢X³i’da]³ü­¤,ÃËW0Ó„ ^X8°8PDY×ŠåØèŒÉãî|›Ú1µ	Î,Õª(KÍ4_°¦;å‘?šP9ZéLâ·²'¥¸'ÛÈ,wŠ2P«¨¹j^r·ÈwÅmr²œ"e’œ*§Éd9]Î3Å-‘/Èƒò¨(’maQkgXá‚
@@ -3933,13 +3951,13 @@ i(ä±(éaõã¹égÔaüFŒ	jŠø+cƒCü_÷)†yßFÌÐ}F=éÃA’L"¤O}+ËXWŽÉ2 ûü|áâC>ËíUÈ#ÛX¿Å
 ]vWk‚+ß5Î%»r\Y®t—Í•â²ºÌ.£ïEW}Y#SRê¨®±ZÅ`U+eŽºAQnPJuŠ¹¾yI?c4!ª[5*†-ƒLJÍÒæ%ƒ,CËîÍ:N˜¥®¥÷MG¶â­[´DÙ˜Ý¤”jb{vÕ)¥•¬¼jÇÇ®p4¬ùˆï+öYJá,R0«E™7S/sUUöoD.E4ODb•¢wUÒ•JŒñê.ô›µÁÖ7T+BÍ²:ÅÛP§äÔ7·(™yÕuÊ)xÓë›•Ä¼ê0 ð!…ø
 endstream
 endobj
-661 0 obj
-<< /BaseFont /GFNFTL+Cambria-Bold /CIDSystemInfo 670 0 R /CIDToGIDMap /Identity /DW 1000 /FontDescriptor 671 0 R /Subtype /CIDFontType2 /Type /Font /W [ 3 [ 220 ] 9 [ 551 ] 14 [ 682 ] 22 [ 513 ] 131 [ 535 591 ] 134 [ 597 531 326 520 597 314 ] 141 [ 592 308 890 604 569 597 ] 148 [ 461 459 365 597 531 ] 161 [ 535 ] 164 [ 535 ] 218 [ 569 ] 976 [ 326 ] ] >>
+667 0 obj
+<< /BaseFont /GFNFTL+Cambria-Bold /CIDSystemInfo 676 0 R /CIDToGIDMap /Identity /DW 1000 /FontDescriptor 677 0 R /Subtype /CIDFontType2 /Type /Font /W [ 3 [ 220 ] 9 [ 551 ] 14 [ 682 ] 22 [ 513 ] 131 [ 535 591 ] 134 [ 597 531 326 520 597 314 ] 141 [ 592 308 890 604 569 597 ] 148 [ 461 459 365 597 531 ] 161 [ 535 ] 164 [ 535 ] 218 [ 569 ] 976 [ 326 ] ] >>
 endobj
-662 0 obj
-<< /BaseFont /GFNFTL+Cambria /CIDSystemInfo 672 0 R /CIDToGIDMap /Identity /DW 1000 /FontDescriptor 673 0 R /Subtype /CIDFontType2 /Type /Font /W [ 3 [ 220 623 611 ] 7 [ 662 575 537 611 687 324 ] 14 [ 629 537 815 681 653 568 ] 21 [ 621 496 593 648 604 ] 34 [ 623 ] 37 [ 623 ] 89 [ 653 ] 131 [ 488 547 441 555 488 303 494 552 278 266 524 271 832 558 531 556 ] 148 [ 414 430 338 552 504 774 483 504 ] 161 [ 488 ] 164 [ 488 ] 218 [ 531 ] 481 [ 205 ] 483 [ 264 205 ] 486 [ 332 ] 514 [ 500 ] 523 524 382 882 891 554 936 [ 890 ] 949 [ 554 ] 976 [ 303 ] ] >>
+668 0 obj
+<< /BaseFont /GFNFTL+Cambria /CIDSystemInfo 678 0 R /CIDToGIDMap /Identity /DW 1000 /FontDescriptor 679 0 R /Subtype /CIDFontType2 /Type /Font /W [ 3 [ 220 623 611 ] 7 [ 662 575 537 611 687 324 ] 14 [ 629 537 815 681 653 568 ] 21 [ 621 496 593 648 604 ] 34 [ 623 ] 37 [ 623 ] 89 [ 653 ] 131 [ 488 547 441 555 488 303 494 552 278 266 524 271 832 558 531 556 ] 148 [ 414 430 338 552 504 774 483 504 ] 161 [ 488 ] 164 [ 488 ] 218 [ 531 ] 481 [ 205 ] 483 [ 264 205 ] 486 [ 332 ] 514 [ 500 ] 523 524 382 882 891 554 936 [ 890 ] 949 [ 554 ] 976 [ 303 ] ] >>
 endobj
-663 0 obj
+669 0 obj
 << /Filter /FlateDecode /Subtype /Type1C /Length 5422 >>
 stream
 H‰tT{TgŸ!É$ „q@&:PÑ"oÑŠÖP(/ Rž† RQ±»žƒRÝµ]ÑnQ‘vQA*¡(„W‡Ø´âŸ§ö´Ûº=vïà‡gwB»»ìÙ3gî|ßû¾¿{qLh…á8î²)dkä²°­A!:u^vŽ6/4_Ÿ¥M‹Õ§{krµ!–SàÜ|!·À–BÛÑ‘×‡^¯A=ÜuèŸï|QŽ	pülC{P~A©N›™¥Wú¬ZéÁÓ ¿YºBé¡ôóññÛ˜žŸªQÆ–ê5¹…Ê°¼´|]A¾N­×¤{)7æä(·X”•[4…]±…É¥üwTÊ_ÃRj•j¥N“©å­è4éJ½N®ÉUë²•ù¼Mž™§ÖkóóÔ9Ê­¥šušFô›#žíeÉÉ;$ÖòOé¯L×d`Î?cÖ8f‡c6˜Ã\í±åB, Çí±X!–€aùÖˆaÍÖ…aÃ6Šaw1ì=¾ˆX=Æ?Å¯[‰­–X­µ:e5*pt^Ó„·D¤¨…`‰`¢žx&.÷I%Á’ÉÉ?­çY'XÿÑºÑú;…ÍA›§s‚çtÏ™²õµÝf[eÛga×l÷Zš,mµÇeV²M2½¬OöÚAæpØaR¾DþgùM2€<D>˜+˜9W=w„ò§n;V9Å9}ã_ÙÅýÐ…ótQ— RÈULGÏTpPh|*‚R"–ËÌ'â"yöë'8#e9!ËMŠ.KAT9%C%"¯ûö§oò/i„w¦…ÔŸí):Ê-üøq8(^ux²©¹bÒÈl#¤îœÃt hAN5Ì°ÿ_–4ÎÔKÃ“çÏS/Yª^¾|¹ÁïG–œâèñÿò¥à¼äHr.ógùqXÀ‚Œl%/@-×B5ÕŸl04êRR2Š2÷0ÚÆìsõ4ÙŠªxcaá¦t&³k´üšâÑðãu–ÌIl½òá°¢öÌ‘£gX°WìÞS¹O‘SZUSÌš†·ªï!×SóÊw«´™Ë^Í›8×Û1EƒµGÂ#<Ibë3ÔÙê—»&Êææ«(]vZYš"FuÑÜ{á/Ÿ³R”†Ü‹§ÿV‚_F ‘Ó”’ªò¦‘grŽìÀ‰àÆçâFƒGxÜGæ¿š°‚Wmã5ï#Çä<hä–†<6 ‹æs°ïwð¤Á[^ å5/W‚~|°|(ä‹|&‰µÈ_ÔG¼„ ¾³?A2Xá•°W £Bd{ÁJ,=±l¸\ã°vÀjtí§ a"y„¬Û áH…â‚Ðf€ÆQÄ±sO©žº¬„cì±íG"¶Ó;*T¥0ªr}ZŒ"Nßzu?[Þq¨»‹ÿ=¬ú…‘ž¨gæó9ÈGÖÃyRûwÑŒJG2Î2´…3#‰XµÞ#kÅN‰Ez÷.Èùí«Ü0, ÐâÌ‰±Ös·óHï¥þ'ôh~Ÿê2ÓªŠ«
@@ -3965,7 +3983,7 @@ H
 ¨<=AQáù´ÙS&4{wå0 )ã´º
 endstream
 endobj
-664 0 obj
+670 0 obj
 << /Filter /FlateDecode /Length1 23923 /Length 16034 >>
 stream
 H‰„V	@SGþþ—PÃ¥Š/	/¢  Š¢R¤¨XE¼A­¹-ÖV­Åb‘*èj·­gµž/öð^­õ¶^m=ZŽêVÛ­[¤[w«âÛ?‰çÖvg23ÿ53ßüóÿóR<yjšb6TH8$<Îbå6<£Ð\ôÁÂŠþ ±Ü¥CÆ´bÑ©vÍ29»(§ÐÉ7ñ4kr
@@ -4032,7 +4050,7 @@ S/h34XFðë…u˜ûìƒUc}°HbnŒs=Üfú1äÖMCã~sÖmÔßÝž½itŸÇïz¾¢ì[ÂX¦¯:È5IØgå
 S•©„Â9!ëogAI}¼ªc’Œy&Lä™¤Æ’Ç!L•Û&š©‚š¥—RjÉÒT¡3U0Ý“*œî¡Å‹+¶¡ÞhN¡2M÷øÿ.À }?_q
 endstream
 endobj
-665 0 obj
+671 0 obj
 << /Filter /FlateDecode /Length1 57696 /Length 26088 >>
 stream
 H‰Ô–yxWÇ¿ç=÷÷»ñŠÜX³ ï{¯ÄR©%b‰5%BmEÒ$h%[lAÄ®ji5vET©Z‹*µLÍh­™0M‰%"†ÔR$snnªžyæ™ÿç½Ï9ïù-ç¹ß³ü>Ï›6~Bª Q}¢›Áõü¬ZL\RlJ§Ø„t@´jºÅML3]áZa€92eT’Ëö^¸÷•8eäº:?œüoÝ/Nˆ/Ü5k0æ˜Jj5Z9\ùc©ÎtRÚd—è?MLŽ‹•q÷† ›<•ý")vrŠ+žç®:sllRB›K¤róËÓ”äÔ´²l¬òýñ”ñ	ùùJ×´äjGAp£lj¡Ük]oñ#E©fÓ,n’,,5Ë5he¡°Œ¨X="¢Mj­Ï-R"b­ÙâŒ	±Á“×h€óßÔŽ©M€(ŸPCYj¤ù5Ýé¨ˆüþ•£•$þ÷ãš)ÅmÙJFË0¹]ì”-µÊš»æ%wˆqKÜÐ ÇËT™&'È‰r’œ,§Èt9U\…r¿Ü#ˆÙµv†n¨•á®NÚ6x¢*ª¡ºR]µàoøÀµQu5›l¡yÊf2X|9ÈÄ\daæcbc	–â,Ã‡XŽX‰Uøc5>A6Ö`­V]ZÙ\éw  M„hF2Öc6`6bva¾Ä^ìÇ·8Ž8…‹¸„<\ÆOøîãþ‰š·<,»Ëš¯æ¦ÕF±l+Cd;±Wœ’{ÑÃä×r§<(¿’‘ò„<*OÉ“Z¤üFFÉ¾ò[äàª¸+Šå!yŒžÊ}ò¸x!^Š›jçý`Ç ŒÀ5MÓ,âx(î‰ûr·<2L“[d¨x*ž‰-b‡æ£UÅù™:ë0ÐÍÑ]†P¼j…ˆ$ŒÁqPgÄ÷â’8/òÅEqE¥Ú•sDÕ£­UR»?C&«›!ÊÅr“<gÉ¢êàÑ©îY¿5~ÏŒšF]£›a4CaÆtc¿qÚ¸hä÷GF©éi:Ìúf33Ølkv4ÃÌæ8s©¹Ò<`^±“½ºÝËî°×·7±Ù#íÃí™öUöíÍÁ›£š£¦Ã×a89;Â±Ž„zZ=ÏzvÿTÿGÐÜ<jxä6˜˜8©‰×¶ˆßûsKYYù]tj7±QÝ·t™©´/•ŸÊ–ùä¯´£n©ßF†·aáFT…öF†qÐøÎÈ3®ŒÇªœª)íMÍ 3Äl¯´7SÌ4s™¹±B{­WÚ#ìÑö9öe¯´WUÚ}~ÚcñåÚMÿÿ;þe¯i?Û`b`L`šÒÞ;Ç+Ç|¥]”ýZöØ¹€2g_ºë·só*üŸewû¦úþ·‚,8Üíåì¯Ç¸<%T{V²²0(ô)Ì.ô¸¡W®šW	)8\°OÍ[ãÌ½“U°¼`Œ²úï.Þ\¼âö§·hÑçEÛ‹¶mn~éô\U9	]:âwvì)€ÕÝZCõ~Ö0kv%vºuïÊ;ÝoUY]åd•\Z¦+Ù£¡G¼G®Çm›fs·5³ÛÂlñ€m¶3fËpŽl™¶,õ>äÊ·ýüÛúly®öÊ>çl¶Vîk‘Ó¶Ë¯Y*Ãö£MÝsÛ½rûîÿ=·¤¢†¢Žì ¸¤ù*Ú„È(ñB·d[qF1i§ªß™b¯<¡ÕV„È—Óe_ñRn•ÛdŽ¸«øb¨J±—Ó¯¡â_sEÀŠ¡ì˜¥x8 œƒ0XîÂ0Å'E’‘ŽÙ(V”\¯8¹Q‘r‹¢Ø.ÅÉ=å¤<®X©H),Š•yŠ–—)’»qUÑò¾“—x)H1¬6ÃŸ¢¶á|†ÆØ7±øMñša7Zá Zã Úà+„à‚±Oê0Ú)ZµÇ×è€£èˆoÐ	ÇÐ'Ñ§Ñ@8¾Ã[8ƒø#zâOè…³ø½‘‹HœCþŒ(\@œG_ü€þøúáGüBbò1T}W¼ƒ+Nú"x×‹BÄáâq#Q„Ü²¤Y&`4Jð>þ±øRðãðãñRñix‚IøSQŠi˜®Še¦Ð0CÜ¡ÔŽÚÓCê@¨#u¢_(”:SzLO¨+…Q7êNOé-
@@ -4107,7 +4125,7 @@ X™£UÚT?]Ö—	¥„ÛcåòŒE8Ø»Gùt$Ï{ë—"ybóÞ]\7Òlóá7Ê‘[Fùõ,¯e'÷òš1Ä×³“ØãëÆsól2Ë»²
 ,Áópæà<e˜Sð,œ„i(Áœ€]ƒ°þõ ÿË‘ÿ_Wý#À B5]ü
 endstream
 endobj
-666 0 obj
+672 0 obj
 << /Filter /FlateDecode /Length1 93056 /Length 39812 >>
 stream
 H‰Ô–yTUGÆ¿¾ý ä!Uârï¨EÜ‚û¾DQ»B4
@@ -4233,7 +4251,7 @@ lo™}Ôgf}»x¦œ¨X,íêáY¬gOÉÚâlù¼…/iÉ)øÄ'«ŠK¥/ Syöô[ú>¼×kbÎÝe)7äôÖ)Òå^85PAï
 ÂJd‚ò:ÞÃ»x'poãŽâ-¼‰#x¯â¼„pÓxOážÄãxñ(Á&°?Ä0ŽÝØ…;°;p;FqnÆvlÃM¸_ÅFàsèÃlœñÄüç%ôÿó§  gïG¸
 endstream
 endobj
-667 0 obj
+673 0 obj
 << /Filter /FlateDecode /Subtype /Type1C /Length 5422 >>
 stream
 H‰tT{TgŸ!É$ „q@&:PÑ"oÑŠÖP(/ Rž† RQ±»žƒRÝµ]ÑnQ‘vQA*¡(„W‡Ø´âŸ§ö´Ûº=vïà‡gwB»»ìÙ3gî|ßû¾¿{qLh…á8î²)dkä²°­A!:u^vŽ6/4_Ÿ¥M‹Õ§{krµ!–SàÜ|!·À–BÛÑ‘×‡^¯A=ÜuèŸï|QŽ	pülC{P~A©N›™¥Wú¬ZéÁÓ ¿YºBé¡ôóññÛ˜žŸªQÆ–ê5¹…Ê°¼´|]A¾N­×¤{)7æä(·X”•[4…]±…É¥üwTÊ_ÃRj•j¥N“©å­è4éJ½N®ÉUë²•ù¼Mž™§ÖkóóÔ9Ê­¥šušFô›#žíeÉÉ;$ÖòOé¯L×d`Î?cÖ8f‡c6˜Ã\í±åB, Çí±X!–€aùÖˆaÍÖ…aÃ6Šaw1ì=¾ˆX=Æ?Å¯[‰­–X­µ:e5*pt^Ó„·D¤¨…`‰`¢žx&.÷I%Á’ÉÉ?­çY'XÿÑºÑú;…ÍA›§s‚çtÏ™²õµÝf[eÛga×l÷Zš,mµÇeV²M2½¬OöÚAæpØaR¾DþgùM2€<D>˜+˜9W=w„ò§n;V9Å9}ã_ÙÅýÐ…ótQ— RÈULGÏTpPh|*‚R"–ËÌ'â"yöë'8#e9!ËMŠ.KAT9%C%"¯ûö§oò/i„w¦…ÔŸí):Ê-üøq8(^ux²©¹bÒÈl#¤îœÃt hAN5Ì°ÿ_–4ÎÔKÃ“çÏS/Yª^¾|¹ÁïG–œâèñÿò¥à¼äHr.ógùqXÀ‚Œl%/@-×B5ÕŸl04êRR2Š2÷0ÚÆìsõ4ÙŠªxcaá¦t&³k´üšâÑðãu–ÌIl½òá°¢öÌ‘£gX°WìÞS¹O‘SZUSÌš†·ªï!×SóÊw«´™Ë^Í›8×Û1EƒµGÂ#<Ibë3ÔÙê—»&Êææ«(]vZYš"FuÑÜ{á/Ÿ³R”†Ü‹§ÿV‚_F ‘Ó”’ªò¦‘grŽìÀ‰àÆçâFƒGxÜGæ¿š°‚Wmã5ï#Çä<hä–†<6 ‹æs°ïwð¤Á[^ å5/W‚~|°|(ä‹|&‰µÈ_ÔG¼„ ¾³?A2Xá•°W £Bd{ÁJ,=±l¸\ã°vÀjtí§ a"y„¬Û áH…â‚Ðf€ÆQÄ±sO©žº¬„cì±íG"¶Ó;*T¥0ªr}ZŒ"Nßzu?[Þq¨»‹ÿ=¬ú…‘ž¨gæó9ÈGÖÃyRûwÑŒJG2Î2´…3#‰XµÞ#kÅN‰Ez÷.Èùí«Ü0, ÐâÌ‰±Ös·óHï¥þ'ôh~Ÿê2ÓªŠ«
@@ -4259,7 +4277,7 @@ H
 ¨<=AQáù´ÙS&4{wå0 )ã´º
 endstream
 endobj
-668 0 obj
+674 0 obj
 << /Filter /FlateDecode /Length1 23923 /Length 16034 >>
 stream
 H‰„V	@SGþþ—PÃ¥Š/	/¢  Š¢R¤¨XE¼A­¹-ÖV­Åb‘*èj·­gµž/öð^­õ¶^m=ZŽêVÛ­[¤[w«âÛ?‰çÖvg23ÿ53ßüóÿóR<yjšb6TH8$<Îbå6<£Ð\ôÁÂŠþ ±Ü¥CÆ´bÑ©vÍ29»(§ÐÉ7ñ4kr
@@ -4326,7 +4344,7 @@ S/h34XFðë…u˜ûìƒUc}°HbnŒs=Üfú1äÖMCã~sÖmÔßÝž½itŸÇïz¾¢ì[ÂX¦¯:È5IØgå
 S•©„Â9!ëogAI}¼ªc’Œy&Lä™¤Æ’Ç!L•Û&š©‚š¥—RjÉÒT¡3U0Ý“*œî¡Å‹+¶¡ÞhN¡2M÷øÿ.À }?_q
 endstream
 endobj
-669 0 obj
+675 0 obj
 << /Filter /FlateDecode /Length1 93056 /Length 39812 >>
 stream
 H‰Ô–yTUGÆ¿¾ý ä!Uârï¨EÜ‚û¾DQ»B4
@@ -4452,19 +4470,19 @@ lo™}Ôgf}»x¦œ¨X,íêáY¬gOÉÚâlù¼…/iÉ)øÄ'«ŠK¥/ Syöô[ú>¼×kbÎÝe)7äôÖ)Òå^85PAï
 ÂJd‚ò:ÞÃ»x'poãŽâ-¼‰#x¯â¼„pÓxOážÄãxñ(Á&°?Ä0ŽÝØ…;°;p;FqnÆvlÃM¸_ÅFàsèÃlœñÄüç%ôÿó§  gïG¸
 endstream
 endobj
-670 0 obj
+676 0 obj
 << /Ordering (Identity) /Registry (Adobe) /Supplement 0 >>
 endobj
-671 0 obj
-<< /Ascent 1047 /CapHeight 667 /Descent -299 /Flags 6 /FontBBox [ -1110 -299 1373 1047 ] /FontFamily (Cambria) /FontFile2 674 0 R /FontName /GFNFTL+Cambria-Bold /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 140 /Type /FontDescriptor /XHeight 484 >>
+677 0 obj
+<< /Ascent 1047 /CapHeight 667 /Descent -299 /Flags 6 /FontBBox [ -1110 -299 1373 1047 ] /FontFamily (Cambria) /FontFile2 680 0 R /FontName /GFNFTL+Cambria-Bold /FontStretch /Normal /FontWeight 700 /ItalicAngle 0 /StemV 140 /Type /FontDescriptor /XHeight 484 >>
 endobj
-672 0 obj
+678 0 obj
 << /Ordering (Identity) /Registry (Adobe) /Supplement 0 >>
 endobj
-673 0 obj
-<< /Ascent 3117 /CapHeight 667 /Descent -2463 /Flags 6 /FontBBox [ -1475 -2463 2868 3117 ] /FontFamily (Cambria) /FontFile2 675 0 R /FontName /GFNFTL+Cambria /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 84 /Type /FontDescriptor /XHeight 467 >>
+679 0 obj
+<< /Ascent 3117 /CapHeight 667 /Descent -2463 /Flags 6 /FontBBox [ -1475 -2463 2868 3117 ] /FontFamily (Cambria) /FontFile2 681 0 R /FontName /GFNFTL+Cambria /FontStretch /Normal /FontWeight 400 /ItalicAngle 0 /StemV 84 /Type /FontDescriptor /XHeight 467 >>
 endobj
-674 0 obj
+680 0 obj
 << /Filter /FlateDecode /Length1 41806 /Length 15323 >>
 stream
 H‰ŒWkl×>wöi{mÆ/XJï0¬ë²¶×Bì­wga½…ú±–fMf½k²¶BJ)D$
@@ -4520,7 +4538,7 @@ F±8Ü¥­hµ 0
 [à_ú¿…ÿuÕ? =Õf+
 endstream
 endobj
-675 0 obj
+681 0 obj
 << /Filter /FlateDecode /Length1 82386 /Length 31357 >>
 stream
 H‰ìVpWÿ¾ÝÛ$„\H€ƒÅvÏ%–ö€°xD gî.%œ@~{Û=¸À	E
@@ -4634,7 +4652,7 @@ lÆS^ÆEõèw£ÊŠ(-Òâ(¥î‰®´b—ë)×°"—Óçrºl®¸|—’ç"\ý_8Õþü~6fì'Ç:s´!¹šs´wÈ^çHÏÕ
 endstream
 endobj
 xref
-0 676
+0 682
 0000000000 65535 f 
 0000000015 00000 n 
 0000000245 00000 n 
@@ -5200,118 +5218,124 @@ xref
 0000440193 00000 n 
 0000440341 00000 n 
 0000440489 00000 n 
-0000440726 00000 n 
-0000440807 00000 n 
-0000441079 00000 n 
-0000441159 00000 n 
-0000441722 00000 n 
-0000442330 00000 n 
-0000442824 00000 n 
-0000443177 00000 n 
-0000443469 00000 n 
-0000444064 00000 n 
-0000444681 00000 n 
-0000444977 00000 n 
-0000445607 00000 n 
-0000445887 00000 n 
-0000446503 00000 n 
-0000446779 00000 n 
-0000447459 00000 n 
-0000447742 00000 n 
-0000448304 00000 n 
-0000448333 00000 n 
-0000448760 00000 n 
-0000448789 00000 n 
-0000449403 00000 n 
-0000449998 00000 n 
-0000450615 00000 n 
-0000450911 00000 n 
-0000451541 00000 n 
-0000451821 00000 n 
-0000452437 00000 n 
-0000452713 00000 n 
-0000453393 00000 n 
-0000453988 00000 n 
-0000454605 00000 n 
-0000454901 00000 n 
-0000455531 00000 n 
-0000455807 00000 n 
-0000456487 00000 n 
-0000457340 00000 n 
-0000457570 00000 n 
-0000457701 00000 n 
-0000457832 00000 n 
-0000457938 00000 n 
-0000458068 00000 n 
-0000458198 00000 n 
-0000458618 00000 n 
-0000458749 00000 n 
-0000458880 00000 n 
-0000459023 00000 n 
-0000459166 00000 n 
-0000459309 00000 n 
-0000459452 00000 n 
-0000459595 00000 n 
-0000459671 00000 n 
-0000459814 00000 n 
-0000459957 00000 n 
-0000460100 00000 n 
-0000460243 00000 n 
-0000460386 00000 n 
-0000460529 00000 n 
-0000460672 00000 n 
-0000460815 00000 n 
-0000460958 00000 n 
-0000461101 00000 n 
-0000461244 00000 n 
-0000461374 00000 n 
-0000461504 00000 n 
-0000461636 00000 n 
-0000462013 00000 n 
-0000462145 00000 n 
-0000462277 00000 n 
-0000462421 00000 n 
-0000462565 00000 n 
-0000462709 00000 n 
-0000462853 00000 n 
-0000462997 00000 n 
-0000463141 00000 n 
-0000463218 00000 n 
-0000463362 00000 n 
-0000463506 00000 n 
-0000463650 00000 n 
-0000463794 00000 n 
-0000463938 00000 n 
-0000464082 00000 n 
-0000464226 00000 n 
-0000464370 00000 n 
-0000464514 00000 n 
-0000464658 00000 n 
-0000464802 00000 n 
-0000464933 00000 n 
-0000465064 00000 n 
-0000465195 00000 n 
-0000465326 00000 n 
-0000470840 00000 n 
-0000486965 00000 n 
-0000513144 00000 n 
-0000553047 00000 n 
-0000577837 00000 n 
-0000578210 00000 n 
-0000578779 00000 n 
-0000584293 00000 n 
-0000600418 00000 n 
-0000626597 00000 n 
-0000666500 00000 n 
-0000672014 00000 n 
-0000688139 00000 n 
-0000728042 00000 n 
-0000728118 00000 n 
-0000728397 00000 n 
-0000728473 00000 n 
-0000728748 00000 n 
-0000744162 00000 n 
-trailer << /Info 2 0 R /Root 1 0 R /Size 676 /ID [<22fac9fe03bcc0d7dd908bf6f3aaca66><22fac9fe03bcc0d7dd908bf6f3aaca66>] >>
+0000440778 00000 n 
+0000440859 00000 n 
+0000441134 00000 n 
+0000441214 00000 n 
+0000441780 00000 n 
+0000442391 00000 n 
+0000442888 00000 n 
+0000443244 00000 n 
+0000443539 00000 n 
+0000444134 00000 n 
+0000444751 00000 n 
+0000445047 00000 n 
+0000445677 00000 n 
+0000445957 00000 n 
+0000446573 00000 n 
+0000446849 00000 n 
+0000447529 00000 n 
+0000447812 00000 n 
+0000448374 00000 n 
+0000448403 00000 n 
+0000448830 00000 n 
+0000448859 00000 n 
+0000449473 00000 n 
+0000450068 00000 n 
+0000450685 00000 n 
+0000450981 00000 n 
+0000451611 00000 n 
+0000451891 00000 n 
+0000452507 00000 n 
+0000452783 00000 n 
+0000453463 00000 n 
+0000454058 00000 n 
+0000454675 00000 n 
+0000454971 00000 n 
+0000455601 00000 n 
+0000455877 00000 n 
+0000456557 00000 n 
+0000457410 00000 n 
+0000457640 00000 n 
+0000457771 00000 n 
+0000457902 00000 n 
+0000458008 00000 n 
+0000458138 00000 n 
+0000458268 00000 n 
+0000458688 00000 n 
+0000458819 00000 n 
+0000458950 00000 n 
+0000459093 00000 n 
+0000459236 00000 n 
+0000459379 00000 n 
+0000459522 00000 n 
+0000459665 00000 n 
+0000459741 00000 n 
+0000459884 00000 n 
+0000460027 00000 n 
+0000460170 00000 n 
+0000460313 00000 n 
+0000460456 00000 n 
+0000460599 00000 n 
+0000460742 00000 n 
+0000460885 00000 n 
+0000461028 00000 n 
+0000461171 00000 n 
+0000461314 00000 n 
+0000461444 00000 n 
+0000461574 00000 n 
+0000461706 00000 n 
+0000462083 00000 n 
+0000462215 00000 n 
+0000462347 00000 n 
+0000462491 00000 n 
+0000462635 00000 n 
+0000462779 00000 n 
+0000462923 00000 n 
+0000463067 00000 n 
+0000463211 00000 n 
+0000463288 00000 n 
+0000463432 00000 n 
+0000463576 00000 n 
+0000463720 00000 n 
+0000463864 00000 n 
+0000464008 00000 n 
+0000464152 00000 n 
+0000464296 00000 n 
+0000464440 00000 n 
+0000464584 00000 n 
+0000464728 00000 n 
+0000464872 00000 n 
+0000465003 00000 n 
+0000465134 00000 n 
+0000465265 00000 n 
+0000465396 00000 n 
+0000465480 00000 n 
+0000465564 00000 n 
+0000465648 00000 n 
+0000465732 00000 n 
+0000465816 00000 n 
+0000465900 00000 n 
+0000471414 00000 n 
+0000487539 00000 n 
+0000513718 00000 n 
+0000553621 00000 n 
+0000578411 00000 n 
+0000578784 00000 n 
+0000579353 00000 n 
+0000584867 00000 n 
+0000600992 00000 n 
+0000627171 00000 n 
+0000667074 00000 n 
+0000672588 00000 n 
+0000688713 00000 n 
+0000728616 00000 n 
+0000728692 00000 n 
+0000728971 00000 n 
+0000729047 00000 n 
+0000729322 00000 n 
+0000744736 00000 n 
+trailer << /Info 2 0 R /Root 1 0 R /Size 682 /ID [<63e921cc84c7deb2a4643850a86f7cb7><63e921cc84c7deb2a4643850a86f7cb7>] >>
 startxref
-775610
+776184
 %%EOF

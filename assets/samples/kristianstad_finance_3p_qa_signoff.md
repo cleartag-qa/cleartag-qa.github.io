@@ -2,15 +2,15 @@
 
 **Document Title**: `Kristianstads kommun • Årsredovisning 2025 – räkenskaper och noter`
 
-**File Name**: `se_kristianstad_finance_3p.pdf`
+**File Name**: `kristianstad_finance_3p_remediated.pdf`
 
 **Pages Remediated**: `3`
 
 **Target Standard**: EU EN 301 549 (Ch. 10) / DOS-lagen · WCAG 2.2 AA & ISO 14289-1 (PDF/UA-1)
 
-**Date Completed**: `2026-12-28 08:09 UTC`
+**Date Completed**: `2026-12-28 16:23 UTC`
 
-**Remediated SHA-256**: `c53d024ac5029b6979429eb750861962d434227485ab8be208491ad51d284f8c`
+**Remediated SHA-256**: `4274aaa6c038d9518a271bdbeffb0880bf6e1e077b56fb46889c96a4a3f09ff5`
 
 ## 1. Automated Validation Summary (Before vs. After)
 
@@ -36,9 +36,9 @@
 
 ## 3. Human & Screen-Reader Spot-Check Log (Matterhorn Manual Checks)
 
-- **Logical Reading Flow Audit**: Compare the structure stream against each page layout — `Local review PASS · 3/3 pages · 2026-12-28`
+- **Logical Reading Flow Audit**: Compare the structure stream against each page layout — `Model review PASS · 3/3 pages · 2026-12-28`
 - **Complex Table Header Announcement**: Check header announcement in Adobe Acrobat Reader with VoiceOver — `Live VoiceOver check not performed`
-- **Alternative Text Accuracy**: Compare Alt text against each visual figure — `Local review PASS · 3/3 pages · 2026-12-28`
+- **Alternative Text Accuracy**: Compare Alt text against each visual figure — `Model review PASS · 3/3 pages · 2026-12-28`
 
 ## 4. Scope & Technical Disclaimer
 

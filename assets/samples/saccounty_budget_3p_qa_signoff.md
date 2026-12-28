@@ -2,15 +2,15 @@
 
 **Document Title**: `Sacramento County budget`
 
-**File Name**: `01_saccounty_budget_3p.pdf`
+**File Name**: `saccounty_budget_3p_remediated.pdf`
 
 **Pages Remediated**: `3`
 
 **Target Standard**: DOJ ADA Title II (28 CFR Part 35) · WCAG 2.2 AA & ISO 14289-1 (PDF/UA-1)
 
-**Date Completed**: `2026-12-28 08:09 UTC`
+**Date Completed**: `2026-12-28 16:23 UTC`
 
-**Remediated SHA-256**: `59ef0899101e0f121171630e49cf33d75bf7063b390314bb49add0b11835e501`
+**Remediated SHA-256**: `7dff569e0097933b1a1021e5e857d6c70bce290f4269f080f27ab472563622fb`
 
 ## 1. Automated Validation Summary (Before vs. After)
 
@@ -36,9 +36,9 @@
 
 ## 3. Human & Screen-Reader Spot-Check Log (Matterhorn Manual Checks)
 
-- **Logical Reading Flow Audit**: Compare the structure stream against each page layout — `Local review PASS · 3/3 pages · 2026-12-28`
+- **Logical Reading Flow Audit**: Compare the structure stream against each page layout — `Model review PASS · 3/3 pages · 2026-12-28`
 - **Complex Table Header Announcement**: Check header announcement in Adobe Acrobat Reader with VoiceOver — `No tables`
-- **Alternative Text Accuracy**: Compare Alt text against each visual figure — `Local review PASS · 3/3 pages · 2026-12-28`
+- **Alternative Text Accuracy**: Compare Alt text against each visual figure — `Model review PASS · 3/3 pages · 2026-12-28`
 
 ## 4. Scope & Technical Disclaimer
 
