@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="sv-SE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kristianstads kommun • Årsredovisning 2025 – räkenskaper och noter · Screen reader preview</title>
+<style>:root {
+  color-scheme: light;
+  --navy: #10293e;
+  --muted: #435469;
+  --paper: #fff;
+  --wash: #edf3f7;
+  --mint: #cff4e3;
+  --line: #bdcbd7;
+  --focus: #006a55;
+  --header-height: 12rem;
+  --full-header-height: 12rem;
+  --page-header-height: 2.75rem;
+  --pane-gutter: clamp(.75rem, 1.7vw, 1.5rem);
+  color: var(--navy);
+  background: var(--wash);
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: .2em; }
+button { font: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.pane:focus-visible { outline-offset: -4px; }
+.skip {
+  position: fixed;
+  top: .5rem;
+  left: .5rem;
+  z-index: 4;
+  padding: .6rem 1rem;
+  background: var(--paper);
+}
+.skip:not(:focus) { clip-path: inset(50%); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+
+.topbar-shell {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+.topbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding-inline: clamp(.75rem, 2vw, 1.75rem);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-details {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 180ms ease;
+}
+.topbar.is-compact .topbar-details { grid-template-rows: 0fr; }
+.details-clip { min-height: 0; overflow: hidden; }
+.details-body { padding: .75rem .25rem .35rem; }
+.heading-row, .metrics {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .35rem .8rem;
+}
+h1 { margin: 0; font-size: clamp(1.12rem, 2.5vw, 1.5rem); line-height: 1.2; overflow-wrap: anywhere; }
+.status {
+  padding: .16rem .54rem;
+  border-radius: .25rem;
+  color: #114c38;
+  background: var(--mint);
+  font-size: .78rem;
+  font-weight: 750;
+}
+.status.advisory { color: #653700; background: #ffebce; }
+.status.fail, .status.error { color: #791a2c; background: #fde8ed; }
+.back-link { font-size: .88rem; font-weight: 700; white-space: nowrap; }
+.metrics { margin: .5rem 0 0; font-size: .84rem; }
+.metrics div { display: flex; gap: .33rem; align-items: baseline; }
+.metrics dt { color: var(--muted); }
+.metrics dd { margin: 0; font-weight: 750; }
+.control-row { display: flex; align-items: center; gap: .45rem; min-height: 3.125rem; }
+nav {
+  display: flex;
+  min-width: 0;
+  gap: .35rem;
+  padding: .25rem;
+  margin-left: -.25rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.control-row > button { flex: none; }
+.topbar-aside {
+  display: flex;
+  flex-flow: row-reverse wrap;
+  align-items: center;
+  gap: .45rem .75rem;
+  padding-bottom: .5rem;
+}
+.topbar-aside:empty { display: none; }
+
+@media (width > 44rem) {
+  .topbar { grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem; }
+  .topbar-details { grid-area: 1 / 1; }
+  .control-row { grid-area: 2 / 1; }
+  .topbar-aside {
+    grid-area: 1 / 2 / span 2;
+    flex-flow: column nowrap;
+    align-items: flex-end;
+    justify-content: flex-start;
+    gap: .45rem;
+    max-width: min(40vw, 28rem);
+    padding: .75rem 0 0;
+  }
+  .topbar.is-compact .topbar-aside {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: .75rem;
+    padding-top: 0;
+  }
+  .topbar.is-compact .topbar-aside .back-link { order: -1; }
+  .topbar-aside .qa-brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
+nav a, #sync-scroll, #details-toggle, .ordinal {
+  display: inline-grid;
+  place-items: center;
+  min-height: 2rem;
+  padding: .2rem .56rem;
+  border: 1px solid #6a7e8e;
+  border-radius: .34rem;
+  background: var(--paper);
+  color: var(--navy);
+  font-size: .83rem;
+  font-weight: 750;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+nav a:hover, #sync-scroll:hover, #details-toggle:hover, .ordinal:hover { background: var(--wash); text-decoration: underline; }
+nav a[aria-current="page"], .ordinal[aria-pressed="true"] { background: var(--navy); color: white; }
+#sync-scroll[aria-pressed="true"] { background: var(--mint); }
+#sync-scroll, #details-toggle { display: none; }
+.preview-ready #sync-scroll, .topbar.is-scrolled #details-toggle, #details-toggle:focus { display: inline-grid; }
+.findings {
+  margin-top: .55rem;
+  padding: .3rem .6rem;
+  border-left: 3px solid #895417;
+  background: #fff2df;
+  color: #573400;
+  font-size: .84rem;
+}
+.findings summary { cursor: pointer; font-weight: 750; outline-offset: 0; }
+.findings ul { max-height: 16vh; margin: .4rem 0; padding: 0 0 0 1.4rem; overflow: auto; overflow-wrap: anywhere; }
+.findings li + li { margin-top: .35rem; }
+
+.panes { display: none; }
+.pairs { width: min(100%, 54rem); margin: auto; }
+.page-pair, #preview { scroll-margin-top: calc(var(--header-height) + .5rem); }
+.overlay-page, .page-group { display: flow-root; margin: 0; min-width: 0; }
+.overlay-page figcaption, .page-group > h2 {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 2;
+  min-height: var(--page-header-height);
+  margin: 0 0 .75rem;
+  padding: .45rem var(--pane-gutter);
+  border-bottom: 1px solid var(--line);
+  background: rgba(237, 243, 247, .96);
+  backdrop-filter: blur(6px);
+}
+.overlay-page figcaption { background: rgba(229, 237, 244, .96); font-weight: 750; }
+.overlay-page img {
+  display: block;
+  width: calc(100% - 2 * var(--pane-gutter));
+  height: auto;
+  margin: 0 var(--pane-gutter) .9rem;
+  border: 1px solid var(--line);
+  border-radius: .28rem;
+  background: var(--paper);
+}
+.page-group > h2 { font-size: 1.13rem; }
+.page-group > p { margin: 0 var(--pane-gutter) .9rem; }
+.reader-block {
+  margin: 0 var(--pane-gutter) .55rem;
+  padding: .65rem;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.reader-block:last-child { margin-bottom: .9rem; }
+.reader-block, .ordinal { scroll-margin-top: calc(var(--page-header-height) + .5rem); }
+.reader-block.selected { border-color: var(--focus); box-shadow: inset 0 0 0 2px var(--focus); }
+.block-label { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; }
+.ordinal { min-width: 2.25rem; font-family: ui-monospace, monospace; }
+.entry { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem; margin: .25rem 0 0; }
+.entry span:last-child { flex: 1 1 9rem; min-width: 0; }
+.badge { border-radius: .22rem; background: #e7edf4; color: #233b51; padding: .1rem .35rem; font: 700 .78rem/1.4 ui-monospace, monospace; }
+.heading { background: #e8defb; color: #3f1978; }
+.table { background: #d8f1ee; color: #0c514d; }
+.figure { background: #ffe4c9; color: #783700; }
+.link { background: #dceaff; color: #154672; }
+.list { background: #e8efc8; color: #344719; }
+.figure-alt { margin: .5rem 0 0; padding: .6rem; background: #fff4e7; border-left: 3px solid #ac5a0b; }
+.figure-alt .badge { margin-right: .3rem; }
+.grid { margin: .55rem 0 0; max-width: 100%; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .84rem; }
+caption { text-align: left; padding-bottom: .35rem; color: var(--muted); }
+th, td { border: 1px solid #a6bac8; padding: .28rem clamp(.18rem, .48vw, .5rem); text-align: left; vertical-align: top; }
+th { background: #eaf6f6; }
+td .entry, th .entry { display: block; margin-top: .12rem; }
+
+footer {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  padding: .5rem clamp(.75rem, 2vw, 1.75rem);
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--muted);
+  font-size: .78rem;
+  overflow-wrap: anywhere;
+}
+footer code { font-size: .76rem; }
+
+@media (min-width: 960px) {
+  body.split { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
+  .split main { display: flex; flex: 1; min-height: 0; }
+  .split .panes { display: grid; grid-template-columns: minmax(0, 52fr) minmax(0, 48fr); width: 100%; }
+  .split .pairs { display: none; }
+  .pane { position: relative; min-height: 0; overflow: auto; overscroll-behavior: contain; overflow-anchor: none; }
+  #overlay-panel { border-right: 1px solid var(--line); background: #e5edf4; }
+  .pane :is(.overlay-page figcaption, .page-group > h2) { top: 0; }
+  .pane > :last-child { min-height: 100%; }
+}
+
+@media (width < 960px) {
+  /* Reserve the expanded height so collapsing the sticky bar leaves the document in place. */
+  .preview-ready { overflow-anchor: none; }
+  .preview-ready .topbar-shell { height: 0; }
+  .preview-ready main { padding-top: var(--full-header-height); }
+  .reader-block, .ordinal { scroll-margin-top: calc(var(--header-height) + var(--page-header-height) + .5rem); }
+}
+
+@media (max-width: 480px) {
+  .topbar { padding-inline: .5rem; }
+  .control-row { gap: .28rem; }
+  .control-row button, nav a { padding-inline: .34rem; font-size: .76rem; }
+  .back-link { font-size: .75rem; }
+  .topbar-aside .qa-brand { font-size: .76rem; }
+  .topbar-aside .qa-brand img { max-width: 56px; max-height: 26px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topbar-details { transition: none; }
+}
+
+.qa-brand{display:inline-flex;align-items:center;gap:.55em;max-width:100%;min-width:0;
+ font-weight:750;line-height:1.2;vertical-align:middle}
+.qa-brand--badge{padding:.35em .75em;background:#fff;color:#0F2942;border-radius:8px;
+ box-shadow:0 1px 2px rgba(15,41,66,.14)}
+.qa-brand img{display:block;flex:none;width:auto;height:auto;max-width:96px;max-height:30px}
+.qa-brand span{min-width:0;overflow-wrap:anywhere}
+
+.topbar { background: #0F2942; color: white; }
+.topbar .metrics dt { color: #CBD5E1; }
+.topbar a:focus-visible, .topbar button:focus-visible { outline-color: #A7F3D0; }
+nav a[aria-current="page"] { background: #D7E5F4; color: #0F2942; }
+</style>
+</head>
+<body>
+<a class="skip" href="#preview">Skip to preview</a>
+<div class="topbar-shell">
+  <header lang="en" class="topbar">
+    <div class="topbar-details" id="preview-details">
+      <div class="details-clip"><div class="details-body">
+        <div class="heading-row"><h1>Kristianstads kommun • Årsredovisning 2025 – räkenskaper och noter</h1><span class="status advisory">ADVISORY</span></div>
+        <dl class="metrics"><div><dt>PDF/UA-1</dt><dd>0 errors</dd></div><div><dt>WCAG 2.2</dt><dd>0 errors</dd></div><div><dt>Visual Diff</dt><dd>0.0000%</dd></div>
+          <div><dt>Pages</dt><dd>3</dd></div></dl>
+<details class="findings"><summary>QA findings · Contrast</summary><ul><li><strong>Contrast · ADVISORY</strong><div>3 rendered spans below the contrast threshold.</div></li></ul></details>
+      </div></div>
+    </div>
+    <div class="control-row">
+      <nav aria-label="Jump to page"><a href="#page-1" data-jump="1" aria-current="page">Page 1</a><a href="#page-2" data-jump="2">Page 2</a><a href="#page-3" data-jump="3">Page 3</a></nav>
+      <button id="sync-scroll" type="button" aria-label="Sync scroll" aria-pressed="true">Sync scroll: ON</button>
+      <button id="details-toggle" type="button" aria-controls="preview-details" aria-expanded="true">Hide ▴</button>
+    </div>
+    <div class="topbar-aside"><div class="qa-brand" title="Accessibility QA"><span>Accessibility QA</span></div><a class="back-link" href="../../#samples">← Back to samples</a></div>
+  </header>
+</div>
+<main id="preview" tabindex="-1">
+  <div class="panes">
+    <div id="overlay-panel" class="pane" role="region" aria-label="Numbered page overlays" tabindex="0"></div>
+    <div id="reader-panel" class="pane" role="region" aria-label="Screen reader flow" tabindex="0"></div>
+  </div>
+  <div class="pairs">
+    <div class="page-pair" id="page-1">
+    <figure class="overlay-page" data-page="1">
+      <figcaption>Page 1 of 3</figcaption>
+      <img src="kristianstad_order_p1.png" width="1191" height="1684" decoding="async"
+           alt="PDF page 1 with numbered reading-order overlays">
+    </figure>
+    <section class="page-group" data-page="1"><h2>Page 1</h2>
+      <div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#1 · Show page 1 overlay">#1</button> <span class="badge heading">H1</span></div><div class="entry"><span>RESULTATRÄKNING (ALLA BELOPP I MNKR)</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#2 · Show page 1 overlay">#2</button> <span class="badge table">Table 14x6</span></div><div class="grid"><table><caption class="visually-hidden">Table 14x6</caption><tbody><tr><td rowspan="2"><span class="badge table">TD</span></td><th scope="col" rowspan="2"><span class="badge table">TH</span><div class="entry"><span>NOT</span></div></th><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>KOMMUNEN</span></div></th><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>KONCERNEN</span></div></th></tr><tr><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Verksamhetens intäkter</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>3,11</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 788,4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 544,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3 515,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3 173,2</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Verksamhetens kostnader</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–7 649,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–7 533,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–8 778,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–8 646,3</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Avskrivningar</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–427,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–391,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–817,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–701,9</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>VERKSAMHETENS NETTOKOSTNAD</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>–6 289,4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–6 380,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–6 080,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–6 175,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Skatteintäkter</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4 646,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4 485,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4 646,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4 485,3</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Generella statsbidrag och utjämning</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 967,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 999,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 967,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 999,8</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>VERKSAMHETENS RESULTAT</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>324,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>104,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>533,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>310,1</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Finansiella intäkter</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>102,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>120,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>64,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>84,1</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Finansiella kostnader</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–150,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–174,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–268,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–294,2</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>RESULTAT EFTER FINANSIELLA POSTER</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>276,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>51,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>329,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>100,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Extraordinära poster</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>10</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>ÅRETS RESULTAT</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>276,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>51,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>329,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>100,0</span></div></td></tr></tbody></table></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#3 · Show page 1 overlay">#3</button> <span class="badge heading">H1</span></div><div class="entry"><span>BALANSRÄKNING (ALLA BELOPP I MNKR)</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#4 · Show page 1 overlay">#4</button> <span class="badge table">Table 38x6</span></div><div class="grid"><table><caption class="visually-hidden">Table 38x6</caption><tbody><tr><td><span class="badge table">TD</span></td><th scope="col" rowspan="2"><span class="badge table">TH</span><div class="entry"><span>NOT</span></div></th><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>KOMMUNEN</span></div></th><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>KONCERNEN</span></div></th></tr><tr><th scope="col"><span class="badge table">TH</span><div class="entry"><span>TILLGÅNGAR</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th></tr><tr><th scope="row" colspan="6"><span class="badge table">TH</span><div class="entry"><span>ANLÄGGNINGSTILLGÅNGAR</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Immateriella anläggningstillgångar</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>12</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3,4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3,4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,7</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Materiella anläggningstillgångar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>9 941,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>9 665,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>17 898,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>17 029,3</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>– Mark, byggnader och tekniska anläggningar</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>13</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>9 331,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>9 090,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>15 449,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>14 825,1</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>– Maskiner och inventarier</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>14</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>609,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>575,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2 319,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2 204,2</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Finansiella anläggningstillgångar</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>15</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 503,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 403,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>129,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>167,5</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Summa anläggningstillgångar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>11 448,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>11 069,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>17 902,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>17 197,4</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>BIDRAG TILL INFRASTRUKTUR</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>16</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td></tr><tr><th scope="row" colspan="6"><span class="badge table">TH</span><div class="entry"><span>OMSÄTTNINGSTILLGÅNGAR</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Förråd, lager och exploateringsfastigheter</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>17</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>224,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>215,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>270,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>308,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Kortfristiga fordringar</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>18</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>644,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>655,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>883,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>778,4</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Kassa och bank</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>19</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>584,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>508,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>590,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>512,2</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Summa omsättningstillgångar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>1 452,4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 379,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 743,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 598,7</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Summa tillgångar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>12 900,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>12 449,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>19 646,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>18 796,1</span></div></td></tr><tr><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>EGET KAPITAL, AVSÄTTNINGAR OCH SKULDER</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Eget kapital</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>20</span></div></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Eget kapital vid årets början</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>5336,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>5 310,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>6 180,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>6 106,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>- varav resultatreserv</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>- varav resultatutjämningsreserv</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>367,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>367,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>367,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>367,6</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Årets resultat</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>276,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>51,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>329,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>100,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Justering av eget kapital</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>5,4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Eget kapital vid årets slut</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>5 612,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>5 336,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>6 515,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>6 180,9</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>- varav resultatreserv</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>50,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>50,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>- varav resultatutjämningsreserv</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>367,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>367,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>367,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>367,6</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Minoritetsintresse</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>21</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2,8</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Avsättningar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>116,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>99,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>457,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>426,8</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Avsättningar för pensioner och liknande förpliktelser</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>22</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>106,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>96,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>112,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>102,3</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Andra avsättningar</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>23</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>9,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>345,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>324,5</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Skulder</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>7 171,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>7 013,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>12 672,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>12 185,5</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Långfristiga skulder</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>24</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>5 632,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>5 484,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>11 117,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>10 599,1</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Kortfristiga skulder</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>25</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 538,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 528,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 555,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 586,4</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>SUMMA EGET KAPITAL, AVSÄTTNINGAR OCH SKULDER</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>12 900,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>12 449,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>19 646,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>18 796,1</span></div></td></tr><tr><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>PANTER OCH ANSVARSFÖRBINDELSER</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Ansvarsförbindelser</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>7 193,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>6 921,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 245,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 309,8</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Pensionsförpliktelser som inte har tagits upp bland skulder eller avsättningar</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>22</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 220,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 281,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 220,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 281,5</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Övriga ansvarsförbindelser</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>26</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>5 972,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>5 639,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>25,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>28,3</span></div></td></tr></tbody></table></div></div>
+    </section>
+  </div><div class="page-pair" id="page-2">
+    <figure class="overlay-page" data-page="2">
+      <figcaption>Page 2 of 3</figcaption>
+      <img src="kristianstad_order_p2.png" width="1191" height="1684" loading="lazy" decoding="async"
+           alt="PDF page 2 with numbered reading-order overlays">
+    </figure>
+    <section class="page-group" data-page="2"><h2>Page 2</h2>
+      <div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#1 · Show page 2 overlay">#1</button> <span class="badge heading">H1</span></div><div class="entry"><span>KASSAFLÖDESANALYS (ALLA BELOPP I MNKR)</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#2 · Show page 2 overlay">#2</button> <span class="badge table">Table 32x6</span></div><div class="grid"><table><caption class="visually-hidden">Table 32x6</caption><tbody><tr><td><span class="badge table">TD</span></td><th scope="col" rowspan="2"><span class="badge table">TH</span><div class="entry"><span>NOT</span></div></th><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>KOMMUNEN</span></div></th><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>KONCERNEN</span></div></th></tr><tr><th scope="col"><span class="badge table">TH</span><div class="entry"><span>DEN LÖPANDE VERKSAMHETEN</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Årets resultat</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>276,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>51,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>329,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>100,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Justering för ej likviditetspåverkande poster</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>28</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>458,4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>380,4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>863,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>713,3</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Övriga likviditetspåverkande poster</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>29</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–5,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–5,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–5,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–5,1</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Poster som redovisas i en annan sektion</span></div></th><td><span class="badge table">TD</span><div class="entry"><span>30</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–1,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–2,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–14,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–8,9</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Medel från verksamheten före förändring av rörelsekapital</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>728,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>423,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 173,9</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>799,3</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Ökning/minskning periodiserade anläggningsavgifter</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>3,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>4,7</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Ökning/minskning kortfristiga fordringar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>11,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>577,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–104,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>140,5</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Ökning/minskning förråd och varulager</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>–8,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–38,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>37,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–38,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Ökning/minskning kortfristiga skulder</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>14,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–794,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–26,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–345,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Kassaflöde från den löpande verksamheten</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>749,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>172,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 083,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>561,4</span></div></td></tr><tr><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>INVESTERINGSVERKSAMHETEN</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Investering i immateriella anläggningstillgångar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Investering i materiella anläggningstillgångar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>–776,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–1 120,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–1 720,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–2 010,7</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Försäljning av materiella anläggningstillgångar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>62,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>3,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>166,4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>15,5</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Investering i kommunkoncernföretag</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Försäljning av kommunkoncernföretag</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>0,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Investering i finansiella anläggningstillgångar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>–135,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–83,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–135,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–119,2</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Försäljning av finansiella anläggningstillgångar</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>35,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>35,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>173,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>35,7</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Kassaflöde från investeringsverksamheten</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>–813,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–1 163,8</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–1 516,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–2 078,6</span></div></td></tr><tr><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>FINANSIERINGSVERKSAMHETEN</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Nyupptagna lån</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>125,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>550,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>610,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1250,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Amortering av låneskuld</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>–8,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–6,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–13,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–53,7</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Förändring av övriga långfristiga skulder</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>41,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>13,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>28,7</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>13,3</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Amortering av skulder för finansiell leasing</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>–13,4</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>138,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–9,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>2,2</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Kassaflöde från finansieringsverksamheten</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>144,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>695,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>515,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>1 211,8</span></div></td></tr><tr><th scope="col" colspan="2"><span class="badge table">TH</span><div class="entry"><span>BIDRAG TILL INFRASTRUKTUR</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2025</span></div></th><th scope="col"><span class="badge table">TH</span><div class="entry"><span>2024</span></div></th></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Utbetalning av bidrag till statlig infrastruktur</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>–4,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–2,6</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–4,5</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–2,6</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>ÅRETS KASSAFLÖDE</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>76,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–298,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>78,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>–308,0</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Likvida medel vid årets början</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>508,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>806,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>512,2</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>820,2</span></div></td></tr><tr><th scope="row"><span class="badge table">TH</span><div class="entry"><span>Likvida medel vid årets slut</span></div></th><td><span class="badge table">TD</span></td><td><span class="badge table">TD</span><div class="entry"><span>584,1</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>508,0</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>590,3</span></div></td><td><span class="badge table">TD</span><div class="entry"><span>512,2</span></div></td></tr></tbody></table></div></div>
+    </section>
+  </div><div class="page-pair" id="page-3">
+    <figure class="overlay-page" data-page="3">
+      <figcaption>Page 3 of 3</figcaption>
+      <img src="kristianstad_order_p3.png" width="1191" height="1684" loading="lazy" decoding="async"
+           alt="PDF page 3 with numbered reading-order overlays">
+    </figure>
+    <section class="page-group" data-page="3"><h2>Page 3</h2>
+      <div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#1 · Show page 3 overlay">#1</button> <span class="badge figure">Figure</span></div><figure class="figure-alt"><figcaption><strong>Alt text</strong> En svartklädd sagogestalt med färgglada fjädrar håller upp en öppen rosa bok framför bibliotekets bokhyllor.</figcaption></figure></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#2 · Show page 3 overlay">#2</button> <span class="badge heading">H1</span></div><div class="entry"><span>NOT 1: Upplysningar om redovisningsprinciper</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#3 · Show page 3 overlay">#3</button> <span class="badge body">P</span></div><div class="entry"><span>Årsredovisningen är upprättad i enlighet med Lag (2018:597) om kommunal bokföring och redovisning samt rekommendationer från Rådet för kommunal redovisning (RKR).</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#4 · Show page 3 overlay">#4</button> <span class="badge heading">H2</span></div><div class="entry"><span>SAMMANSTÄLLD REDOVISNING</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#5 · Show page 3 overlay">#5</button> <span class="badge body">P</span></div><div class="entry"><span>Årsredovisningen ska innehålla en sammanställd redovisning som även innefattar den kommunala verksamhet som till exempel bedrivs i bolagsform. De kommunala bolagen använder sig av årsredovisningslagen, Redovisningsrådets rekommendationer samt Bokföringsnämndens allmänna råd. Vid avvikelse i redovisningsprinciper mellan kommun och kommunala bolag är kommunens redovisningsprinciper vägledande för den sammanställda redovisningen.</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#6 · Show page 3 overlay">#6</button> <span class="badge body">P</span></div><div class="entry"><span>Den sammanställda redovisningen utgår från RKR R16. Redovisningen har upprättats enligt förvärvsmetoden med proportionell konsolidering. Förvärvsmetoden innebär att eget kapital i det förvärvade bolaget elimineras vid förvärvstidpunkten, i redovisningen ingår endast kapital som intjänats efter förvärvet. Med proportionell konsolidering menas att i redovisningen ingår endast så stor del av företagets resultat- och balansräkning som svarar mot kommunens ägarandel.</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#7 · Show page 3 overlay">#7</button> <span class="badge body">P</span></div><div class="entry"><span>Huvudregeln är att den sammanställda redovisningen omfattar bolag där kommunen har en ägarandel på minst 20 procent. Krinova AB har dock undantagits, med hänvisning till att bolagets omsättning uppgår till mindre än 5 procent av kommunens skatteintäkter och generella statsbidrag. Eliminering av koncerninterna mellanhavanden har gjorts enligt väsentlighetsprincipen.</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#8 · Show page 3 overlay">#8</button> <span class="badge body">P</span></div><div class="entry"><span>Justering av ingående eget kapital sker vid konsolideringen i de fall där det egna kapitalet skiljer sig åt mellan de preliminära årsredovisningarna i bolagen och de årsredovisningar som slutligen fastställdes för föregående räkenskapsår.</span></div></div><div class="reader-block"><div class="block-label"><button class="ordinal" type="button" aria-pressed="false" aria-label="#9 · Show page 3 overlay">#9</button> <span class="badge body">P</span></div><div class="entry"><span>I den sammanställda redovisningen tas 20,6 procent av de obeskattade reserverna upp som uppskjuten skatteskuld i form av en avsättning. Resterande 79,4 procent förs till eget kapital.</span></div></div>
+    </section>
+  </div>
+
+  </div>
+</main>
+<footer lang="en"><span>EU EN 301 549 (Ch. 10) / DOS-lagen · WCAG 2.2 AA &amp; ISO 14289-1 (PDF/UA-1)</span><strong>Automated hard gates · PASS</strong>
+  <span>PDF SHA-256 <code>9d3d20ae385903ed870ac9d625749d7e589390e0bfb3df5e21cb9446d60b65fd</code></span>
+</footer>
+<script>(() => {
+  const layout = matchMedia("(min-width: 960px)");
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const header = document.querySelector(".topbar");
+  const details = document.querySelector("#preview-details");
+  const detailsBody = details.querySelector(".details-body");
+  const detailsToggle = document.querySelector("#details-toggle");
+  const sync = document.querySelector("#sync-scroll");
+  const panes = [document.querySelector("#overlay-panel"), document.querySelector("#reader-panel")];
+  const pairs = [...document.querySelectorAll(".page-pair")];
+  const overlays = pairs.map(pair => pair.querySelector(".overlay-page"));
+  const streams = pairs.map(pair => pair.querySelector(".page-group"));
+  const groups = [overlays, streams];
+  const unmapped = document.querySelector(".page-group:not([data-page])");
+  const jumps = [...document.querySelectorAll("[data-jump]")];
+  const targets = new Map();
+  const scripted = new WeakMap();
+  const panePositions = new WeakMap();
+  let activePage = 0;
+  let activeSide = 1;
+  let animation = 0;
+  let previousTime = 0;
+  let scrolled = false;
+  let pinned = false;
+
+  function showCurrentJump() {
+    const jump = jumps[activePage];
+    const nav = jump.parentElement;
+    const link = jump.getBoundingClientRect();
+    const strip = nav.getBoundingClientRect();
+    if (link.left < strip.left) nav.scrollLeft += link.left - strip.left - 4;
+    if (link.right > strip.right) nav.scrollLeft += link.right - strip.right + 4;
+  }
+
+  function setCurrent(index) {
+    if (index === activePage) return;
+    jumps[activePage].removeAttribute("aria-current");
+    activePage = index;
+    jumps[index].setAttribute("aria-current", "page");
+    showCurrentJump();
+  }
+
+  function collapsedHeight() {
+    return header.getBoundingClientRect().height - details.getBoundingClientRect().height;
+  }
+
+  function measureHeader() {
+    const style = document.documentElement.style;
+    style.setProperty("--header-height", `${header.offsetHeight}px`);
+    style.setProperty("--full-header-height", `${collapsedHeight() + detailsBody.offsetHeight}px`);
+  }
+
+  function updateTopbar() {
+    const top = layout.matches ? Math.max(...panes.map(pane => pane.scrollTop)) : window.scrollY;
+    if (top > 40) scrolled = true;
+    if (top <= 8) scrolled = pinned = false;
+    const compact = scrolled && !pinned && !details.contains(document.activeElement);
+    header.classList.toggle("is-scrolled", scrolled);
+    header.classList.toggle("is-compact", compact);
+    const expanded = String(!compact);
+    if (detailsToggle.getAttribute("aria-expanded") === expanded) return;
+    detailsToggle.setAttribute("aria-expanded", expanded);
+    detailsToggle.textContent = compact ? "Details ▾" : "Hide ▴";
+    showCurrentJump();
+  }
+
+  function animate(time) {
+    animation = 0;
+    const step = 1 - Math.exp(-Math.max(16, time - previousTime) / 55);
+    previousTime = time;
+    for (const [pane, target] of targets) {
+      const end = Math.min(target, pane.scrollHeight - pane.clientHeight);
+      const delta = end - pane.scrollTop;
+      if (reducedMotion.matches || Math.abs(delta) <= 1) {
+        pane.scrollTop = end;
+        targets.delete(pane);
+      } else {
+        pane.scrollTop += delta * step;
+      }
+      scripted.set(pane, pane.scrollTop);
+    }
+    if (targets.size) animation = requestAnimationFrame(animate);
+  }
+
+  function move(pane, top) {
+    targets.set(pane, top);
+    if (!animation) {
+      previousTime = performance.now();
+      animation = requestAnimationFrame(animate);
+    }
+  }
+
+  function pagePosition(pane, pages) {
+    const top = pane.scrollTop;
+    let index = pages.findLastIndex(page => page.offsetTop <= top + 1);
+    index = Math.max(0, index);
+    const start = pages[index].offsetTop;
+    const end = pageEnd(pane, pages, index);
+    return {index, progress: Math.max(0, Math.min(1, (top - start) / Math.max(1, end - start)))};
+  }
+
+  function pageEnd(pane, pages, index) {
+    return pages[index + 1]?.offsetTop ?? pane.scrollHeight - pane.clientHeight;
+  }
+
+  // Both panels use the same page index and a fraction of that page's scroll range.
+  function synchronize(source, destination) {
+    const pane = panes[source];
+    const top = pane.scrollTop;
+    const limit = pane.scrollHeight - pane.clientHeight;
+    const previous = panePositions.get(pane);
+    panePositions.set(pane, top);
+    // Resizing can clamp the other pane to its new scroll limit.
+    if (top === scripted.get(pane) || (top === limit && previous > limit)) return;
+    scripted.delete(pane);
+    targets.delete(pane);
+    activeSide = source;
+    const {index, progress} = pagePosition(pane, groups[source]);
+    setCurrent(index);
+    if (sync.getAttribute("aria-pressed") === "true") {
+      const other = panes[destination];
+      const otherPages = groups[destination];
+      const start = otherPages[index].offsetTop;
+      move(other, start + progress * (pageEnd(other, otherPages, index) - start));
+    }
+  }
+
+  function goToPage(index, selection = false) {
+    setCurrent(index);
+    if (!layout.matches) {
+      if (selection) return;
+      const full = pinned || details.contains(document.activeElement);
+      const height = collapsedHeight() + (full ? detailsBody.offsetHeight : 0);
+      const top = index === 0 ? 0 : window.scrollY + pairs[index].getBoundingClientRect().top - height;
+      window.scrollTo({top, behavior: reducedMotion.matches ? "instant" : "smooth"});
+      return;
+    }
+    for (const [side, pane] of panes.entries()) {
+      const pages = groups[side];
+      if (!selection || (side === 0 && pagePosition(pane, pages).index !== index)) {
+        // An already queued scroll event must not cancel the newly requested jump.
+        scripted.set(pane, pane.scrollTop);
+        move(pane, pages[index].offsetTop);
+      }
+    }
+  }
+
+  function useLayout() {
+    targets.clear();
+    document.body.classList.toggle("split", layout.matches);
+    for (const [index, pair] of pairs.entries()) {
+      if (layout.matches) {
+        panes[0].append(overlays[index]);
+        panes[1].append(streams[index]);
+      } else {
+        pair.append(overlays[index], streams[index]);
+      }
+    }
+    if (unmapped) (layout.matches ? panes[1] : document.querySelector(".pairs")).append(unmapped);
+    if (layout.matches) {
+      for (const [side, pane] of panes.entries()) {
+        pane.scrollTop = groups[side][activePage].offsetTop;
+        scripted.set(pane, pane.scrollTop);
+        panePositions.set(pane, pane.scrollTop);
+      }
+    }
+    measureHeader();
+    if (!layout.matches && activePage > 0) goToPage(activePage);
+    updateTopbar();
+  }
+
+  panes.forEach((pane, side) => {
+    pane.addEventListener("scroll", () => {
+      synchronize(side, 1 - side);
+      updateTopbar();
+    }, {passive: true});
+    for (const input of ["wheel", "touchstart", "pointerdown", "keydown"]) {
+      pane.addEventListener(input, () => targets.delete(pane), {passive: true});
+    }
+  });
+  for (const [index, jump] of jumps.entries()) {
+    jump.addEventListener("click", event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      goToPage(index);
+    });
+  }
+  sync.addEventListener("click", () => {
+    const enabled = sync.getAttribute("aria-pressed") !== "true";
+    sync.setAttribute("aria-pressed", enabled);
+    sync.textContent = `Sync scroll: ${enabled ? "ON" : "OFF"}`;
+    targets.clear();
+    if (enabled && layout.matches) {
+      scripted.delete(panes[activeSide]);
+      synchronize(activeSide, 1 - activeSide);
+    }
+  });
+  detailsToggle.addEventListener("click", () => {
+    pinned = header.classList.contains("is-compact");
+    updateTopbar();
+  });
+  details.addEventListener("focusin", updateTopbar);
+  details.addEventListener("focusout", () => queueMicrotask(updateTopbar));
+  document.querySelector("#preview").addEventListener("click", event => {
+    const block = event.target.closest(".reader-block");
+    const control = block?.querySelector(".ordinal");
+    if (!control || (event.target !== control && !getSelection().isCollapsed)) return;
+    const selected = document.querySelector(".reader-block.selected");
+    selected?.classList.remove("selected");
+    selected?.querySelector(".ordinal").setAttribute("aria-pressed", "false");
+    block.classList.add("selected");
+    control.setAttribute("aria-pressed", "true");
+    activeSide = 1;
+    const group = block.closest(".page-group");
+    goToPage(Number(group.dataset.page) - 1, true);
+    if (block.getBoundingClientRect().top < group.firstElementChild.getBoundingClientRect().bottom) {
+      block.scrollIntoView({block: "start", behavior: "instant"});
+    }
+  });
+  const headerSize = new ResizeObserver(measureHeader);
+  for (const element of [header, detailsBody]) headerSize.observe(element);
+  window.addEventListener("scroll", () => {
+    if (layout.matches) return;
+    updateTopbar();
+    const index = pairs.findLastIndex(pair => pair.getBoundingClientRect().top <= header.offsetHeight + 1);
+    setCurrent(Math.max(0, index));
+  }, {passive: true});
+  layout.addEventListener("change", useLayout);
+  const initialPage = pairs.findIndex(pair => "#" + pair.id === location.hash);
+  if (initialPage >= 0) setCurrent(initialPage);
+  document.body.classList.add("preview-ready");
+  useLayout();
+})();
+</script>
+</body>
+</html>

@@ -1,12 +1,43 @@
 <!doctype html>
-<html lang="en-US">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="White-label PDF/UA-1 remediation for US web agencies. Inspect verified samples or request a free two-page test with visual QA proof.">
-  <title>ClearTag QA | White-Label PDF/UA-1 Remediation</title>
+  <meta name="description" content="White-label PDF/UA-1 and WCAG 2.2 AA remediation for US, UK and EU public-sector agencies. Inspect five verified reports or request a free two-page test.">
+  <title>ClearTag QA | White-Label PDF/UA-1 &amp; WCAG 2.2 AA · US, UK &amp; EU</title>
+  <link rel="canonical" href="https://cleartag-qa.github.io/">
+  <link rel="alternate" hreflang="en" href="https://cleartag-qa.github.io/">
+  <link rel="alternate" hreflang="sv" href="https://cleartag-qa.github.io/sv/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://cleartag-qa.github.io/zh-hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://cleartag-qa.github.io/zh-hant/">
+  <link rel="alternate" hreflang="x-default" href="https://cleartag-qa.github.io/">
+  <script>
+    (() => {
+      document.addEventListener("click", event => {
+        const link = event.target.closest("[data-lang-choice]");
+        if (!link) return;
+        try { localStorage.setItem("cleartag_lang", link.dataset.langChoice); } catch {}
+      });
+      const pageLang = "en";
+      if (pageLang !== "en" || !["http:", "https:"].includes(location.protocol)
+          || new URLSearchParams(location.search).getAll("lang").includes("en")
+          || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent)) return;
+      try {
+        if (localStorage.getItem("cleartag_lang")) return;
+      } catch { return; }
+
+      const redirect = path => location.replace(path + window.location.hash);
+      for (const lang of navigator.languages || [navigator.language]) {
+        if (/^en/i.test(lang)) return;
+        if (/^sv/i.test(lang)) return redirect("./sv/");
+        if (/^zh-(tw|hk|mo|hant)/i.test(lang)) return redirect("./zh-hant/");
+        if (/^zh/i.test(lang)) return redirect("./zh-hans/");
+      }
+      if (Intl.DateTimeFormat().resolvedOptions().timeZone === "Europe/Stockholm") redirect("./sv/");
+    })();
+  </script>
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
-  <link rel="stylesheet" href="styles.css?v=e314d74a">
+  <link rel="stylesheet" href="styles.css?v=baa6924f">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -21,15 +52,18 @@
           <li><a href="#request-test">Free 2-Page Test</a></li>
         </ul>
       </nav>
+      <nav class="lang-switch" aria-label="Language">
+        <a href="./" hreflang="en" lang="en" data-lang-choice="en" aria-label="English" aria-current="page">EN</a><span aria-hidden="true">·</span><a href="./sv/" hreflang="sv" lang="sv-SE" data-lang-choice="sv" aria-label="Svenska">SV</a><span aria-hidden="true">·</span><a href="./zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang-choice="zh-hans" aria-label="简体中文">简</a><span aria-hidden="true">·</span><a href="./zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant" aria-label="繁體中文">繁</a>
+      </nav>
     </div>
   </header>
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
         <div>
-          <p class="eyebrow">ADA Title II overflow for US agencies</p>
-          <h1 id="hero-title">White-label PDF remediation</h1>
-          <p class="hero-copy">Ship accessible budgets, financial reports and catalogs under your agency’s brand. Test your two hardest pages and verify the results before booking a pilot.</p>
+          <p class="eyebrow">US ADA Title II · UK PSBAR 2018 · EU/Sweden EN 301 549</p>
+          <h1 id="hero-title">White-Label <span class="unit">PDF/UA-1</span> &amp; <span class="unit">WCAG 2.2 AA</span> Remediation for US, UK &amp; EU <span class="unit">Public-Sector</span> Agencies</h1>
+          <p class="hero-copy">Send two difficult pages from a budget or annual financial report. We’ll return a tagged PDF and verifiable QA evidence within 24 hours, free.</p>
           <div class="actions">
             <a class="button primary" href="#request-test">Request Free 2-Page Test</a>
             <a class="button hero-samples" href="#samples">Samples</a>
@@ -42,8 +76,8 @@
             <div><dt>veraPDF PDF/UA-1 errors</dt><dd>0</dd></div>
             <div><dt>Visual pixel change</dt><dd>0.0000%</dd></div>
           </dl>
-          <p><strong>8 Automated Gates + Visual Page-by-Page Audit</strong><br>Strict Page 1→N order and table checks</p>
-          <p><strong>5 PM ET intake · 9 AM ET overnight SLA</strong><br>For agreed overnight batches</p>
+          <p><strong>10 Automated Hard Gates + Page-by-Page Visual QA</strong><br>Reading order, table numeric conservation and multi-level header IDs</p>
+          <p><strong>Hong Kong UTC+8 · Overnight delivery</strong><br>Asynchronous handoffs for UK, EU and US teams</p>
         </div>
       </div>
       <a class="scroll-cue" id="scroll-cue" href="#how-it-works" aria-label="Scroll to How It Works">
@@ -61,15 +95,15 @@
         <ol class="step-grid" role="list">
           <li>
             <h3><span>01</span> Send 2 Tough Pages ($0)</h3>
-            <p>Share a public PDF link and pick the two hardest pages. Tables and charts are welcome. Get the remediated PDF and visual QA proof within 24 hours.</p>
+            <p>Share a public PDF link and pick the two hardest pages. We handle English and Swedish (sv-SE), multi-level merged headers, cross-page tables and charts. Receive the remediated PDF and visual QA proof within 24 hours.</p>
           </li>
           <li>
             <h3><span>02</span> Verify Yourself, Escrow via Contra</h3>
-            <p>Run the files through PAC 2024 or axesCheck. Fund a pilot through Contra Escrow and release payment after zero-error verification.</p>
+            <p>Inspect the files in PAC 2024 or axesCheck. Fund a pilot through Contra Escrow and release payment only after zero-error verification.</p>
           </li>
           <li>
             <h3><span>03</span> Overnight White-Label Delivery</h3>
-            <p>Send by 5 PM ET for 9 AM ET delivery on agreed batches. Receive the remediated PDF, 4K Before/After Result Card, official QA Certificate PDF and split-screen reading-order preview. Choose neutral delivery or automatic branding with your agency logo.</p>
+            <p>We agree on turnaround and batch milestones upfront. Receive the remediated PDF, 4K Before/After Result Card, QA Certificate PDF and split-screen reading-order preview—either neutral or automatically branded with your agency logo.</p>
           </li>
         </ol>
       </div>
@@ -78,7 +112,7 @@
     <section class="wrap section" aria-labelledby="samples">
       <div class="section-intro">
         <h2 id="samples">Remediated samples</h2>
-        <p>Compare each page’s numbered overlay with its tagged reading order. Download the PDFs to verify them in PAC 2024 or axesCheck.</p>
+        <p>Five public reports from the US, Sweden and London. Compare each numbered page overlay with its tagged reading order, and inspect the before-and-after validation counts.</p>
       </div>
       <div class="sample-grid">
         <article class="sample" aria-labelledby="saccounty_budget_3p">
@@ -87,6 +121,7 @@
          alt="First page of the Sacramento County budget excerpt, with a pie chart of revenue sources" loading="lazy" decoding="async">
   </div>
   <div class="sample-content">
+    <p class="region fine">ADA TITLE II · en-US</p>
     <p class="fine">3 pages · PDF/UA-1</p>
     <h3 id="saccounty_budget_3p">Sacramento County budget</h3>
     <dl class="counts" aria-label="veraPDF failed checks">
@@ -99,7 +134,7 @@
       <a class="button solid sample-open" href="assets/samples/sac_screen_reader_preview.html"
          target="_blank" rel="noopener" aria-label="Split-Screen Preview for Sacramento County budget">Split-Screen Preview <span aria-hidden="true">↗</span></a>
       <a class="button" href="assets/samples/saccounty_budget_3p_result_card.png" target="_blank" rel="noopener"
-         aria-label="Result Card for Sacramento County budget">Result Card <span aria-hidden="true">↗</span></a>
+         aria-label="4K Result Card for Sacramento County budget">4K Result Card <span aria-hidden="true">↗</span></a>
       <a class="button" href="assets/samples/saccounty_budget_3p_remediated.pdf" target="_blank" rel="noopener" aria-label="Download PDF for Sacramento County budget">Download PDF</a>
       <a class="text-link" href="assets/samples/saccounty_budget_3p_qa_signoff.html" target="_blank" rel="noopener" aria-label="QA Sign-Off for Sacramento County budget">QA Sign-Off</a>
     </div>
@@ -111,6 +146,7 @@
          alt="First page of Macomb Community College’s HEERF quarterly report" loading="lazy" decoding="async">
   </div>
   <div class="sample-content">
+    <p class="region fine">ADA TITLE II · en-US</p>
     <p class="fine">3 pages · PDF/UA-1</p>
     <h3 id="macomb_heerf_3p">Macomb Community College HEERF</h3>
     <dl class="counts" aria-label="veraPDF failed checks">
@@ -123,7 +159,7 @@
       <a class="button solid sample-open" href="assets/samples/macomb_screen_reader_preview.html"
          target="_blank" rel="noopener" aria-label="Split-Screen Preview for Macomb Community College HEERF">Split-Screen Preview <span aria-hidden="true">↗</span></a>
       <a class="button" href="assets/samples/macomb_heerf_3p_result_card.png" target="_blank" rel="noopener"
-         aria-label="Result Card for Macomb Community College HEERF">Result Card <span aria-hidden="true">↗</span></a>
+         aria-label="4K Result Card for Macomb Community College HEERF">4K Result Card <span aria-hidden="true">↗</span></a>
       <a class="button" href="assets/samples/macomb_heerf_3p_remediated.pdf" target="_blank" rel="noopener" aria-label="Download PDF for Macomb Community College HEERF">Download PDF</a>
       <a class="text-link" href="assets/samples/macomb_heerf_3p_qa_signoff.html" target="_blank" rel="noopener" aria-label="QA Sign-Off for Macomb Community College HEERF">QA Sign-Off</a>
     </div>
@@ -135,6 +171,7 @@
          alt="New Lenox School District 122 budget summary with financial tables" loading="lazy" decoding="async">
   </div>
   <div class="sample-content">
+    <p class="region fine">ADA TITLE II · en-US</p>
     <p class="fine">1 page · PDF/UA-1</p>
     <h3 id="nlsd122_budget_1p">New Lenox School District 122 budget</h3>
     <dl class="counts" aria-label="veraPDF failed checks">
@@ -147,9 +184,59 @@
       <a class="button solid sample-open" href="assets/samples/nlsd_screen_reader_preview.html"
          target="_blank" rel="noopener" aria-label="Split-Screen Preview for New Lenox School District 122 budget">Split-Screen Preview <span aria-hidden="true">↗</span></a>
       <a class="button" href="assets/samples/nlsd122_budget_1p_result_card.png" target="_blank" rel="noopener"
-         aria-label="Result Card for New Lenox School District 122 budget">Result Card <span aria-hidden="true">↗</span></a>
+         aria-label="4K Result Card for New Lenox School District 122 budget">4K Result Card <span aria-hidden="true">↗</span></a>
       <a class="button" href="assets/samples/nlsd122_budget_1p_remediated.pdf" target="_blank" rel="noopener" aria-label="Download PDF for New Lenox School District 122 budget">Download PDF</a>
       <a class="text-link" href="assets/samples/nlsd122_budget_1p_qa_signoff.html" target="_blank" rel="noopener" aria-label="QA Sign-Off for New Lenox School District 122 budget">QA Sign-Off</a>
+    </div>
+  </div>
+</article>
+<article class="sample" aria-labelledby="kristianstad_finance_3p">
+  <div class="sample-preview">
+    <img src="assets/samples/kristianstad_finance_3p_preview.png" width="596" height="842"
+         alt="Swedish income statement and balance sheet for Kristianstad Municipality and Group" loading="lazy" decoding="async">
+  </div>
+  <div class="sample-content">
+    <p class="region fine">EN 301 549 · sv-SE</p>
+    <p class="fine">3 pages · PDF/UA-1</p>
+    <h3 id="kristianstad_finance_3p">Kristianstad · Annual report 2025</h3>
+    <dl class="counts" aria-label="veraPDF failed checks">
+      <div><dt>Before</dt><dd>1,468</dd></div>
+      <div><dt>After</dt><dd>0</dd></div>
+    </dl>
+    <p class="fine"><strong>0.0000%</strong> visual change at 150 DPI</p>
+    <p class="sample-status fine"><strong>veraPDF</strong> · PDF/UA-1 and WCAG 2.2 machine profiles passed.</p>
+    <div class="sample-actions">
+      <a class="button solid sample-open" href="assets/samples/kristianstad_screen_reader_preview.html"
+         target="_blank" rel="noopener" aria-label="Split-Screen Preview for Kristianstad · Annual report 2025">Split-Screen Preview <span aria-hidden="true">↗</span></a>
+      <a class="button" href="assets/samples/kristianstad_finance_3p_result_card.png" target="_blank" rel="noopener"
+         aria-label="4K Result Card for Kristianstad · Annual report 2025">4K Result Card <span aria-hidden="true">↗</span></a>
+      <a class="button" href="assets/samples/kristianstad_finance_3p_remediated.pdf" target="_blank" rel="noopener" aria-label="Download PDF for Kristianstad · Annual report 2025">Download PDF</a>
+      <a class="text-link" href="assets/samples/kristianstad_finance_3p_qa_signoff.html" target="_blank" rel="noopener" aria-label="QA Sign-Off for Kristianstad · Annual report 2025">QA Sign-Off</a>
+    </div>
+  </div>
+</article>
+<article class="sample" aria-labelledby="croydon_accounts_3p">
+  <div class="sample-preview">
+    <img src="assets/samples/croydon_accounts_3p_preview.png" width="842" height="596"
+         alt="London Borough of Croydon movement in reserves statement with current and prior year figures" loading="lazy" decoding="async">
+  </div>
+  <div class="sample-content">
+    <p class="region fine">UK PSBAR 2018 · en-GB</p>
+    <p class="fine">3 pages · PDF/UA-1</p>
+    <h3 id="croydon_accounts_3p">London · Croydon accounts 2025/26</h3>
+    <dl class="counts" aria-label="veraPDF failed checks">
+      <div><dt>Before</dt><dd>1,122</dd></div>
+      <div><dt>After</dt><dd>0</dd></div>
+    </dl>
+    <p class="fine"><strong>0.0000%</strong> visual change at 150 DPI</p>
+    <p class="sample-status fine"><strong>veraPDF</strong> · PDF/UA-1 and WCAG 2.2 machine profiles passed.</p>
+    <div class="sample-actions">
+      <a class="button solid sample-open" href="assets/samples/croydon_screen_reader_preview.html"
+         target="_blank" rel="noopener" aria-label="Split-Screen Preview for London · Croydon accounts 2025/26">Split-Screen Preview <span aria-hidden="true">↗</span></a>
+      <a class="button" href="assets/samples/croydon_accounts_3p_result_card.png" target="_blank" rel="noopener"
+         aria-label="4K Result Card for London · Croydon accounts 2025/26">4K Result Card <span aria-hidden="true">↗</span></a>
+      <a class="button" href="assets/samples/croydon_accounts_3p_remediated.pdf" target="_blank" rel="noopener" aria-label="Download PDF for London · Croydon accounts 2025/26">Download PDF</a>
+      <a class="text-link" href="assets/samples/croydon_accounts_3p_qa_signoff.html" target="_blank" rel="noopener" aria-label="QA Sign-Off for London · Croydon accounts 2025/26">QA Sign-Off</a>
     </div>
   </div>
 </article>
@@ -160,7 +247,7 @@
       <div class="wrap">
         <div class="section-intro">
           <h2 id="delivery-title">White-Label Delivery: Unbranded or Co-Branded With Your Logo</h2>
-          <p>Choose how your remediated PDF, 4K Before/After Result Card, official QA Certificate PDF and split-screen reading-order preview are packaged for your clients.</p>
+          <p>Choose how your remediated PDF, 4K Before/After Result Card, QA Certificate PDF and split-screen reading-order preview are packaged for your clients.</p>
         </div>
         <div class="delivery-grid">
           <article class="delivery-card" aria-labelledby="neutral-title">
@@ -202,7 +289,7 @@
       <div class="wrap rates-inner">
         <div>
           <h2 id="pricing">Wholesale pricing</h2>
-          <p>Paid pilots include the remediated PDF, 4K Before/After Result Card, official QA Certificate PDF and split-screen reading-order preview. Delivery is available with neutral branding or automatically branded with your agency logo.</p>
+          <p>A standard white-label NDA is available. Paid pilots include the remediated PDF, 4K Before/After Result Card, QA Certificate PDF and split-screen reading-order preview—with neutral branding or your agency logo.</p>
           <a class="button solid" href="assets/ClearTag_QA_WhiteLabel_Rate_Card.pdf" target="_blank" rel="noopener">Download 1-Page Rate Card (PDF)</a>
         </div>
         <div>
@@ -224,7 +311,7 @@
                 <span class="price-detail">$10/page · no rush fee</span></td>
               <td><strong class="price-scope">Up to 15 pages · Any complexity</strong>
                 <span class="price-detail">tables &amp; charts incl. · 24–48h</span>
-                <a class="price-action" href="https://contra.com/s/sAOBvEoA-pdfua-1-remediation-pilot-pack-s-up-to-15-pages" target="_blank" rel="noopener" aria-label="Book on Contra for Pilot Pack S">Book on Contra →</a></td>
+                <a class="price-action" href="https://contra.com/s/sAOBvEoA-pdfua-1-remediation-pilot-pack-s-up-to-15-pages" target="_blank" rel="noopener" aria-label="Book on Contra → · Pilot Pack S">Book on Contra →</a></td>
             </tr>
             <tr class="price-value">
               <th scope="row"><span class="price-offer">Pilot Pack M</span>
@@ -233,12 +320,12 @@
                 <span class="price-detail">~$8.43/page · save 16%</span></td>
               <td><strong class="price-scope">Up to 35 pages · Any complexity</strong>
                 <span class="price-detail">tables &amp; charts incl. · 48h</span>
-                <a class="price-action" href="https://contra.com/s/kWPEcclg-pdfua-1-remediation-pilot-pack-m-up-to-35-pages" target="_blank" rel="noopener" aria-label="Book on Contra for Pilot Pack M">Book on Contra →</a></td>
+                <a class="price-action" href="https://contra.com/s/kWPEcclg-pdfua-1-remediation-pilot-pack-m-up-to-35-pages" target="_blank" rel="noopener" aria-label="Book on Contra → · Pilot Pack M">Book on Contra →</a></td>
             </tr>
             <tr class="price-wholesale">
               <th scope="row"><span class="price-offer">Standard Pages</span>
                 <span class="price-badge">WHOLESALE</span></th>
-              <td><strong class="price-rate">$5<wbr>/page</strong>
+              <td><strong class="price-rate">$5/page</strong>
                 <span class="price-detail">text-first layouts</span></td>
               <td><strong class="price-scope">50+ pages ongoing</strong>
                 <span class="price-detail">clean text, headings &amp; lists</span></td>
@@ -246,14 +333,14 @@
             <tr class="price-wholesale">
               <th scope="row"><span class="price-offer">Complex Tables / Charts</span>
                 <span class="price-badge">WHOLESALE</span></th>
-              <td><strong class="price-rate">$10–$12<wbr>/page</strong>
+              <td><strong class="price-rate">$10–$12/page</strong>
                 <span class="price-detail">dense data &amp; visuals</span></td>
               <td><strong class="price-scope">25+ pages ongoing</strong>
                 <span class="price-detail">multi-column, tables &amp; charts</span></td>
             </tr>
           </tbody>
           </table>
-          <p id="batch-terms" class="fine">Pilots cover any complexity with zero rush fees. Ongoing wholesale minimums (50+ standard or 25+ complex pages) start after your pilot.</p>
+          <p id="batch-terms" class="fine">Pilots include tables and charts with no rush fee. For reports of 150+ pages, ask for a custom fixed quote and staged batch delivery.</p>
         </div>
       </div>
     </section>
@@ -261,7 +348,7 @@
     <section class="wrap section scope" id="request-test" aria-labelledby="intake-title">
       <div class="scope-copy">
         <h2 id="escrow">Escrow, Scope &amp; Direct Contact</h2>
-        <p>100% of paid work goes through Contra Escrow. Release payment after you verify zero PDF/UA-1 errors in PAC 2024 or axesCheck.</p>
+        <p>We use Contra Escrow for paid work. Verify zero PDF/UA-1 errors in PAC 2024 or axesCheck before approving release. Contra’s review and release terms apply.</p>
         <div class="contra-actions">
           <a class="button solid" href="https://contra.com/owen_harborline_desk_3mhc63gm" target="_blank" rel="noopener">View Portfolio &amp; Book on Contra <span aria-hidden="true">→</span></a>
           <div class="contra-pilots">
@@ -278,9 +365,10 @@
           <p class="fine"><strong>Principal</strong> · Owen — Harborline Desk · Hong Kong (UTC+8)</p>
         </div>
         <ul class="scope-list">
+          <li>Machine profiles cover part of WCAG 2.2 AA. Confirm navigation with assistive technology before publication.</li>
           <li>OCR for scanned PDFs and interactive AcroForms are quoted separately.</li>
           <li>We preserve your brand colors and flag source contrast issues under WCAG 1.4.3 in the QA report.</li>
-          <li>For private or non-public PDFs, email the file as an attachment to <a href="mailto:harborline.desk@gmail.com">harborline.desk@gmail.com</a>. Use the form for public PDF links only.</li>
+          <li>For private or pre-publication PDFs, email the file as an attachment to <a href="mailto:harborline.desk@gmail.com">harborline.desk@gmail.com</a>. Use the form for public PDF links only.</li>
         </ul>
       </div>
       <div class="intake">
@@ -298,7 +386,7 @@
           <div class="field">
             <label for="pdf-url">Public PDF URL</label>
             <input id="pdf-url" name="pdf_url" type="url" pattern="https?://.+" maxlength="2048"
-                   placeholder="https://example.gov/budget.pdf" required>
+                   placeholder="https://example.gov/annual-report.pdf" required>
           </div>
           <div class="field">
             <label for="pages-to-test">Pages to Test</label>
@@ -407,6 +495,7 @@
     })();
 
     (() => {
+      const messages = {"email_copied": "Email address copied.", "email_copy_fail": "Select the email address above to copy it.", "request_copied": "Request copied.", "request_copy_fail": "Select and copy the request below.", "sending": "Sending your request\u2026", "received_no_copy": "Request received. The confirmation email could not be sent.", "delivery_fallback": "We couldn\u2019t confirm online delivery. You can send your request using the options below."};
       const get = (id) => document.getElementById(id);
       const email = get("contact-email").textContent.trim();
       const form = get("test-form");
@@ -449,8 +538,8 @@
         }
       };
       get("copy-email").addEventListener("click", async () => {
-        get("copy-feedback").textContent = await copyText(email) ? "Email address copied."
-          : "Select the email address above to copy it.";
+        get("copy-feedback").textContent = await copyText(email) ? messages.email_copied
+          : messages.email_copy_fail;
       });
 
       const updateRequestLinks = (body) => {
@@ -470,8 +559,8 @@
       get("copy-request").addEventListener("click", async () => {
         const copied = await copyText(requestText.value);
         requestText.hidden = copied;
-        get("request-copy-status").textContent = copied ? "Request copied."
-          : "Select and copy the request below.";
+        get("request-copy-status").textContent = copied ? messages.request_copied
+          : messages.request_copy_fail;
         if (!copied) {
           requestText.focus();
           requestText.select();
@@ -502,7 +591,7 @@
 
         options.hidden = true;
         submit.disabled = true;
-        status.textContent = "Sending your request…";
+        status.textContent = messages.sending;
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 20000);
         try {
@@ -513,7 +602,7 @@
           if (!response.ok) throw new Error("Unsuccessful response");
           const result = await response.json();
           if (result.received === true && result.ok === false) {
-            status.textContent = "Request received. The confirmation email could not be sent.";
+            status.textContent = messages.received_no_copy;
             form.reset();
             updateEmail();
             return;
@@ -524,7 +613,7 @@
           form.reset();
           updateEmail();
         } catch {
-          status.textContent = "We couldn’t confirm online delivery. You can send your request using the options below.";
+          status.textContent = messages.delivery_fallback;
           showOptions(body);
         } finally {
           clearTimeout(timeout);

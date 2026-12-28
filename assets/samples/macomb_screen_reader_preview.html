@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -258,12 +258,24 @@ footer code { font-size: .76rem; }
 @media (prefers-reduced-motion: reduce) {
   .topbar-details { transition: none; }
 }
+
+.qa-brand{display:inline-flex;align-items:center;gap:.55em;max-width:100%;min-width:0;
+ font-weight:750;line-height:1.2;vertical-align:middle}
+.qa-brand--badge{padding:.35em .75em;background:#fff;color:#0F2942;border-radius:8px;
+ box-shadow:0 1px 2px rgba(15,41,66,.14)}
+.qa-brand img{display:block;flex:none;width:auto;height:auto;max-width:96px;max-height:30px}
+.qa-brand span{min-width:0;overflow-wrap:anywhere}
+
+.topbar { background: #0F2942; color: white; }
+.topbar .metrics dt { color: #CBD5E1; }
+.topbar a:focus-visible, .topbar button:focus-visible { outline-color: #A7F3D0; }
+nav a[aria-current="page"] { background: #D7E5F4; color: #0F2942; }
 </style>
 </head>
 <body>
 <a class="skip" href="#preview">Skip to preview</a>
 <div class="topbar-shell">
-  <header class="topbar">
+  <header lang="en" class="topbar">
     <div class="topbar-details" id="preview-details">
       <div class="details-clip"><div class="details-body">
         <div class="heading-row"><h1>Macomb Community College HEERF</h1><span class="status pass">PASS</span></div>
@@ -277,7 +289,7 @@ footer code { font-size: .76rem; }
       <button id="sync-scroll" type="button" aria-label="Sync scroll" aria-pressed="true">Sync scroll: ON</button>
       <button id="details-toggle" type="button" aria-controls="preview-details" aria-expanded="true">Hide ▴</button>
     </div>
-    <div class="topbar-aside"><a class="back-link" href="../../#samples">← Back to samples</a></div>
+    <div class="topbar-aside"><div class="qa-brand" title="Accessibility QA"><span>Accessibility QA</span></div><a class="back-link" href="../../#samples">← Back to samples</a></div>
   </header>
 </div>
 <main id="preview" tabindex="-1">
@@ -317,8 +329,8 @@ footer code { font-size: .76rem; }
 
   </div>
 </main>
-<footer><strong>Automated hard gates · PASS</strong>
-  <span>PDF SHA-256 <code>8cc4d1755904cb67f953138178e684ccc40785be18ab49e741f13a880caac731</code></span>
+<footer lang="en"><span>DOJ ADA Title II (28 CFR Part 35) · WCAG 2.2 AA &amp; ISO 14289-1 (PDF/UA-1)</span><strong>Automated hard gates · PASS</strong>
+  <span>PDF SHA-256 <code>a6ffd9de7218cc6a3900f6413f9dd1496dfbc1be2e7d84a968292e30dc383cc7</code></span>
 </footer>
 <script>(() => {
   const layout = matchMedia("(min-width: 960px)");

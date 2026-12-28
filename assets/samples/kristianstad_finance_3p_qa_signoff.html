@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kristianstad · Annual report 2025 | QA Sign-Off | ClearTag QA</title>
+  <link rel="stylesheet" href="../../styles.css?v=baa6924f">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../../">ClearTag <span>QA</span></a>
+      <nav aria-label="Main"><a href="../../#samples">All samples</a></nav>
+    </div>
+  </header>
+  <main class="wrap section report" id="main" tabindex="-1">
+    <p class="fine">EN 301 549 · ACCESSIBILITY VERIFICATION</p>
+    <p>EU EN 301 549 (Ch. 10) / DOS-lagen · WCAG 2.2 AA &amp; ISO 14289-1 (PDF/UA-1)</p>
+    <h1>Kristianstad · Annual report 2025 QA sign-off</h1>
+    <p class="report-meta">3 pages remediated · PDF/UA-1 (ISO 14289-1) · 2026-12-28 03:46 UTC</p>
+    <div class="report-actions">
+      <a class="button" href="kristianstad_finance_3p_remediated.pdf" target="_blank" rel="noopener">Download sample PDF</a>
+      <a class="button" href="kristianstad_finance_3p_qa_signoff.md" target="_blank" rel="noopener">Download original sign-off (Markdown)</a>
+    </div>
+    <h2>Automated validation</h2>
+    <table aria-label="Sample validation results">
+      <thead><tr><th scope="col">Check</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">veraPDF failed rules</th><td>7</td><td>0</td></tr>
+        <tr><th scope="row">veraPDF failed checks</th><td>1,468</td><td>0</td></tr>
+        <tr><th scope="row">WCAG 2.2 machine checks failed</th><td>1,466</td><td>0</td></tr>
+        <tr><th scope="row">Visual pixel change (150 DPI)</th><td>Baseline</td><td>0.0000%</td></tr>
+      </tbody>
+    </table>
+    <h2>Structure, reading order and contrast</h2>
+    <p>10 automated hard gates passed. Document language sv-SE. The semantic HTML check reconciled 339 numeric tokens in tagged tables.</p>
+    <p>Source contrast flagged for visual review.</p>
+    <h2>Structural remediation</h2>
+    <ul>
+       <li><strong>Document Metadata &amp; Viewer Settings</strong>: Set document <code>/Title</code>, <code>/Lang</code> (<code>sv-SE</code>), <code>/DisplayDocTitle true</code>, <code>/MarkInfo /Marked true</code>, and PDF/UA-1 XMP identifier (<code>pdfuaid:part=1</code>).</li>
+       <li><strong>Logical reading order</strong> · Checked page sequence, content references and heading levels.</li>
+       <li><strong>Artifacts</strong> · Reading order excludes content tagged as decorative or repetitive.</li>
+       <li><strong>Tables</strong> · 3 tagged tables and 121 valid header cells. The audit checks header scope and explicit references across merged cells.</li>
+       <li><strong>Figures</strong> · 1 of 1 tagged figures have alternative text.</li>
+    </ul>
+    <h2>Visual review and assistive technology</h2>
+    <ul>
+       <li><strong>Logical Reading Flow Audit</strong>: Compare the structure stream against each page layout — <code>Local review PASS · 3/3 pages · 2026-12-28</code></li>
+       <li><strong>Complex Table Header Announcement</strong>: Check header announcement in Adobe Acrobat Reader with VoiceOver — <code>Live VoiceOver check not performed</code></li>
+       <li><strong>Alternative Text Accuracy</strong>: Compare Alt text against each visual figure — <code>Local review PASS · 3/3 pages · 2026-12-28</code></li>
+    </ul>
+  </main>
+</body>
+</html>
