@@ -41,10 +41,17 @@ body{overflow-wrap:anywhere}
 .study h2{font-size:clamp(1.5rem,3vw,2.25rem);letter-spacing:-.02em}
 .study h3{margin-top:1.6rem}
 .study a{font-weight:650}
-.list,.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.9rem}
+.list,.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14.5rem),1fr));gap:.85rem}
 .list {margin:2rem 0}
-.list a{display:flex;align-items:center;justify-content:space-between;padding:1rem;background:var(--wash);border-radius:.4rem}
-.list a:hover{background:var(--mint)}
+.list a{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.9rem 1rem;background:white;border:1px solid var(--line);border-radius:.55rem;text-decoration:none;color:var(--navy);transition:border-color .15s ease,background-color .15s ease,transform .15s ease}
+.list a:hover{background:#e7f6f2;border-color:#087965;transform:translateY(-1px)}
+.list a:focus-visible{outline:2px solid #087965;outline-offset:2px}
+.lang-card-id{display:flex;align-items:center;gap:.65rem;min-width:0}
+.lang-card-labels{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.lang-card-labels strong{font-size:.95rem;color:var(--navy);font-weight:700}
+.lang-card-labels small{font-size:.76rem;color:#475b6d;font-weight:500}
+.lang-arrow{color:#087965;flex-shrink:0;font-weight:700}
+.eyebrow-region{display:inline-flex;align-items:center;gap:.5rem;flex-wrap:wrap}
 .panel{background:white;border:1px solid var(--line);padding:1.25rem;border-radius:.65rem}
 .qa{background:var(--wash)}
 .study table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
@@ -82,7 +89,7 @@ body{overflow-wrap:anywhere}
 <nav><a href="../">Limbi</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap hero-inner">
-<div><p class="eyebrow">Română · PDF/UA-1</p><h1>Documente PDF accesibile pentru sectorul public</h1>
+<div><p class="eyebrow eyebrow-region"><svg class="flag-icon" data-region-flag="RO" width="20" height="14" viewBox="0 0 18 12" aria-hidden="true" focusable="false"><rect width="6" height="12" fill="#002b7f"/><rect x="6" width="6" height="12" fill="#fcd116"/><rect x="12" width="6" height="12" fill="#ce1126"/><rect x=".35" y=".35" width="17.3" height="11.3" fill="none" stroke="rgba(15,23,42,.22)" stroke-width=".7"/></svg><span>Română · România · PDF/UA-1</span></p><h1>Documente PDF accesibile pentru sectorul public</h1>
 <p class="hero-copy">Corectăm ordinea de citire și anteturile tabelelor. În acest exemplu am transformat graficele din două rapoarte de audit în tabele care pot fi parcurse cu un cititor de ecran.</p>
 <div class="actions"><a class="button primary" href="ro-RO.pdf" target="_blank" rel="noopener">Descărcați exemplul (PDF)</a></div></div>
 <div class="gate-panel"><h2>Testați gratuit două pagini</h2><p>Trimiteți un link public și indicați cele mai dificile două pagini. În 24 de ore veți primi un PDF etichetat și un raport de verificare. Putem folosi identitatea vizuală a organizației dumneavoastră.</p>

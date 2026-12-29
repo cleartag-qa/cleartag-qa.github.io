@@ -41,10 +41,17 @@ body{overflow-wrap:anywhere}
 .study h2{font-size:clamp(1.5rem,3vw,2.25rem);letter-spacing:-.02em}
 .study h3{margin-top:1.6rem}
 .study a{font-weight:650}
-.list,.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.9rem}
+.list,.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14.5rem),1fr));gap:.85rem}
 .list {margin:2rem 0}
-.list a{display:flex;align-items:center;justify-content:space-between;padding:1rem;background:var(--wash);border-radius:.4rem}
-.list a:hover{background:var(--mint)}
+.list a{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.9rem 1rem;background:white;border:1px solid var(--line);border-radius:.55rem;text-decoration:none;color:var(--navy);transition:border-color .15s ease,background-color .15s ease,transform .15s ease}
+.list a:hover{background:#e7f6f2;border-color:#087965;transform:translateY(-1px)}
+.list a:focus-visible{outline:2px solid #087965;outline-offset:2px}
+.lang-card-id{display:flex;align-items:center;gap:.65rem;min-width:0}
+.lang-card-labels{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.lang-card-labels strong{font-size:.95rem;color:var(--navy);font-weight:700}
+.lang-card-labels small{font-size:.76rem;color:#475b6d;font-weight:500}
+.lang-arrow{color:#087965;flex-shrink:0;font-weight:700}
+.eyebrow-region{display:inline-flex;align-items:center;gap:.5rem;flex-wrap:wrap}
 .panel{background:white;border:1px solid var(--line);padding:1.25rem;border-radius:.65rem}
 .qa{background:var(--wash)}
 .study table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
@@ -82,7 +89,7 @@ body{overflow-wrap:anywhere}
 <nav><a href="../">Idiomas</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap hero-inner">
-<div><p class="eyebrow">Português · PDF/UA-1</p><h1>PDF acessíveis para o setor público</h1>
+<div><p class="eyebrow eyebrow-region"><svg class="flag-icon" data-region-flag="PT" width="20" height="14" viewBox="0 0 18 12" aria-hidden="true" focusable="false"><rect width="7" height="12" fill="#006600"/><rect x="7" width="11" height="12" fill="#ff0000"/><circle cx="7" cy="6" r="2.2" fill="#ffcc00"/><rect x="6.1" y="5" width="1.8" height="2" rx=".4" fill="#ffffff"/><rect x=".35" y=".35" width="17.3" height="11.3" fill="none" stroke="rgba(15,23,42,.22)" stroke-width=".7"/></svg><span>Português · Portugal · PDF/UA-1</span></p><h1>PDF acessíveis para o setor público</h1>
 <p class="hero-copy">Corrigimos a ordem de leitura e os cabeçalhos das tabelas. Neste exemplo, convertemos gráficos de dois relatórios de auditoria em tabelas que podem ser consultadas com um leitor de ecrã.</p>
 <div class="actions"><a class="button primary" href="pt-PT.pdf" target="_blank" rel="noopener">Descarregar exemplo (PDF)</a></div></div>
 <div class="gate-panel"><h2>Experimente gratuitamente em duas páginas</h2><p>Envie-nos uma ligação pública e indique as duas páginas mais complexas. Em 24 horas receberá um PDF com etiquetas e um relatório de verificação. Podemos entregar os ficheiros com a sua marca.</p>

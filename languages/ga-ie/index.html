@@ -41,10 +41,17 @@ body{overflow-wrap:anywhere}
 .study h2{font-size:clamp(1.5rem,3vw,2.25rem);letter-spacing:-.02em}
 .study h3{margin-top:1.6rem}
 .study a{font-weight:650}
-.list,.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.9rem}
+.list,.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14.5rem),1fr));gap:.85rem}
 .list {margin:2rem 0}
-.list a{display:flex;align-items:center;justify-content:space-between;padding:1rem;background:var(--wash);border-radius:.4rem}
-.list a:hover{background:var(--mint)}
+.list a{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.9rem 1rem;background:white;border:1px solid var(--line);border-radius:.55rem;text-decoration:none;color:var(--navy);transition:border-color .15s ease,background-color .15s ease,transform .15s ease}
+.list a:hover{background:#e7f6f2;border-color:#087965;transform:translateY(-1px)}
+.list a:focus-visible{outline:2px solid #087965;outline-offset:2px}
+.lang-card-id{display:flex;align-items:center;gap:.65rem;min-width:0}
+.lang-card-labels{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.lang-card-labels strong{font-size:.95rem;color:var(--navy);font-weight:700}
+.lang-card-labels small{font-size:.76rem;color:#475b6d;font-weight:500}
+.lang-arrow{color:#087965;flex-shrink:0;font-weight:700}
+.eyebrow-region{display:inline-flex;align-items:center;gap:.5rem;flex-wrap:wrap}
 .panel{background:white;border:1px solid var(--line);padding:1.25rem;border-radius:.65rem}
 .qa{background:var(--wash)}
 .study table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
@@ -82,7 +89,7 @@ body{overflow-wrap:anywhere}
 <nav><a href="../">Teangacha</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap hero-inner">
-<div><p class="eyebrow">Gaeilge · PDF/UA-1</p><h1>Comhaid PDF inrochtana don earnáil phoiblí</h1>
+<div><p class="eyebrow eyebrow-region"><svg class="flag-icon" data-region-flag="IE" width="20" height="14" viewBox="0 0 18 12" aria-hidden="true" focusable="false"><rect width="6" height="12" fill="#169b62"/><rect x="6" width="6" height="12" fill="#ffffff"/><rect x="12" width="6" height="12" fill="#ff883e"/><rect x=".35" y=".35" width="17.3" height="11.3" fill="none" stroke="rgba(15,23,42,.22)" stroke-width=".7"/></svg><span>Gaeilge · Éire · PDF/UA-1</span></p><h1>Comhaid PDF inrochtana don earnáil phoiblí</h1>
 <p class="hero-copy">Ceartaímid ord na léitheoireachta agus ceanntásca na dtáblaí. Sa sampla seo, rinneamar táblaí de na cairteacha in dhá thuarascáil iniúchóireachta ionas gur féidir iad a léamh le léitheoir scáileáin.</p>
 <div class="actions"><a class="button primary" href="ga-IE.pdf" target="_blank" rel="noopener">Íoslódáil an sampla (PDF)</a></div></div>
 <div class="gate-panel"><h2>Bain triail as dhá leathanach saor in aisce</h2><p>Seol nasc poiblí chugainn agus luaigh an dá leathanach is casta. Gheobhaidh tú PDF clibeáilte agus tuarascáil seiceála laistigh de 24 uair an chloig. Is féidir linn do lógó a chur leo.</p>

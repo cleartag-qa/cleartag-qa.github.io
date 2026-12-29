@@ -41,10 +41,17 @@ body{overflow-wrap:anywhere}
 .study h2{font-size:clamp(1.5rem,3vw,2.25rem);letter-spacing:-.02em}
 .study h3{margin-top:1.6rem}
 .study a{font-weight:650}
-.list,.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.9rem}
+.list,.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14.5rem),1fr));gap:.85rem}
 .list {margin:2rem 0}
-.list a{display:flex;align-items:center;justify-content:space-between;padding:1rem;background:var(--wash);border-radius:.4rem}
-.list a:hover{background:var(--mint)}
+.list a{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.9rem 1rem;background:white;border:1px solid var(--line);border-radius:.55rem;text-decoration:none;color:var(--navy);transition:border-color .15s ease,background-color .15s ease,transform .15s ease}
+.list a:hover{background:#e7f6f2;border-color:#087965;transform:translateY(-1px)}
+.list a:focus-visible{outline:2px solid #087965;outline-offset:2px}
+.lang-card-id{display:flex;align-items:center;gap:.65rem;min-width:0}
+.lang-card-labels{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.lang-card-labels strong{font-size:.95rem;color:var(--navy);font-weight:700}
+.lang-card-labels small{font-size:.76rem;color:#475b6d;font-weight:500}
+.lang-arrow{color:#087965;flex-shrink:0;font-weight:700}
+.eyebrow-region{display:inline-flex;align-items:center;gap:.5rem;flex-wrap:wrap}
 .panel{background:white;border:1px solid var(--line);padding:1.25rem;border-radius:.65rem}
 .qa{background:var(--wash)}
 .study table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
@@ -82,7 +89,7 @@ body{overflow-wrap:anywhere}
 <nav><a href="../">Jazyky</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap hero-inner">
-<div><p class="eyebrow">Slovenčina · PDF/UA-1</p><h1>Prístupné dokumenty PDF pre verejnú správu</h1>
+<div><p class="eyebrow eyebrow-region"><svg class="flag-icon" data-region-flag="SK" width="20" height="14" viewBox="0 0 18 12" aria-hidden="true" focusable="false"><rect width="18" height="4" fill="#ffffff"/><rect y="4" width="18" height="4" fill="#0b4ea2"/><rect y="8" width="18" height="4" fill="#ee1c25"/><path d="M4.2,3.4 h3 v2.7 c0,1.4 -1.5,2.2 -1.5,2.2 s-1.5,-0.8 -1.5,-2.2 Z" fill="#ee1c25" stroke="#ffffff" stroke-width=".45"/><rect x=".35" y=".35" width="17.3" height="11.3" fill="none" stroke="rgba(15,23,42,.22)" stroke-width=".7"/></svg><span>Slovenčina · Slovensko · PDF/UA-1</span></p><h1>Prístupné dokumenty PDF pre verejnú správu</h1>
 <p class="hero-copy">Opravujeme poradie čítania a hlavičky tabuliek. V tejto ukážke sme grafy z dvoch audítorských správ previedli do tabuliek prístupných pre čítačky obrazovky.</p>
 <div class="actions"><a class="button primary" href="sk-SK.pdf" target="_blank" rel="noopener">Stiahnuť ukážku (PDF)</a></div></div>
 <div class="gate-panel"><h2>Vyskúšajte dve strany bezplatne</h2><p>Pošlite nám verejný odkaz a čísla dvoch najnáročnejších strán. Do 24 hodín dostanete označkovaný PDF dokument a správu o kontrole. Výstupy môžeme dodať pod vašou značkou.</p>
