@@ -21,23 +21,35 @@
       const pageLang = "en";
       if (pageLang !== "en" || !["http:", "https:"].includes(location.protocol)
           || new URLSearchParams(location.search).getAll("lang").includes("en")
-          || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent)) return;
+          || /bot|crawl|spider|slurp|lighthouse|pagespeed|headless|oai-search|chatgpt|perplexity|claude|anthropic|google-extended|applebot|bingpreview|duckduck|yandex|baidu|facebookexternalhit|linkedinbot|slackbot|twitterbot|meta-externalagent/i.test(navigator.userAgent)) return;
       try {
         if (localStorage.getItem("cleartag_lang")) return;
       } catch { return; }
 
-      const redirect = path => location.replace(path + window.location.hash);
+      const redirect = path => location.replace(path + location.search + window.location.hash);
       for (const lang of navigator.languages || [navigator.language]) {
         if (/^en/i.test(lang)) return;
         if (/^sv/i.test(lang)) return redirect("./sv/");
         if (/^zh-(tw|hk|mo|hant)/i.test(lang)) return redirect("./zh-hant/");
         if (/^zh/i.test(lang)) return redirect("./zh-hans/");
       }
-      if (Intl.DateTimeFormat().resolvedOptions().timeZone === "Europe/Stockholm") redirect("./sv/");
     })();
   </script>
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
   <link rel="stylesheet" href="styles.css?v=eded1558">
+<script defer src="assets/analytics.js"></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ClearTag QA by Harborline Desk">
+<meta property="og:title" content="ClearTag QA | White-Label PDF/UA-1 &amp; WCAG 2.2 AA · US, UK &amp; EU">
+<meta property="og:description" content="White-label PDF/UA-1 and WCAG 2.2 AA remediation for US, UK and EU public-sector agencies. Inspect five verified reports or request a free two-page test.">
+<meta property="og:url" content="https://cleartag-qa.github.io/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ClearTag QA | White-Label PDF/UA-1 &amp; WCAG 2.2 AA · US, UK &amp; EU">
+<meta name="twitter:description" content="White-label PDF/UA-1 and WCAG 2.2 AA remediation for US, UK and EU public-sector agencies. Inspect five verified reports or request a free two-page test.">
+<meta name="twitter:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ClearTag QA", "item": "https://cleartag-qa.github.io/"}]}, {"@type": "Organization", "@id": "https://cleartag-qa.github.io/#organization", "name": "ClearTag QA by Harborline Desk", "alternateName": "ClearTag QA", "url": "https://cleartag-qa.github.io/", "email": "harborline.desk@gmail.com", "sameAs": ["https://contra.com/owen_harborline_desk_3mhc63gm", "https://github.com/cleartag-qa/cleartag-qa.github.io"]}, {"@type": "ProfessionalService", "@id": "https://cleartag-qa.github.io/#service", "name": "ClearTag QA by Harborline Desk", "alternateName": "ClearTag QA", "url": "https://cleartag-qa.github.io/", "email": "harborline.desk@gmail.com", "sameAs": ["https://contra.com/owen_harborline_desk_3mhc63gm", "https://github.com/cleartag-qa/cleartag-qa.github.io"], "inLanguage": "en", "description": "White-label PDF/UA-1 and WCAG 2.2 AA remediation for US, UK and EU public-sector agencies. Inspect five verified reports or request a free two-page test.", "areaServed": "Worldwide", "availableLanguage": ["en-IE", "sv-SE", "es-ES", "fr-FR", "it-IT", "de-DE", "pt-PT", "nl-NL", "da-DK", "fi-FI", "pl-PL", "cs-CZ", "sk-SK", "ro-RO", "hu-HU", "bg-BG", "el-GR", "hr-HR", "sl-SI", "et-EE", "lv-LV", "lt-LT", "mt-MT", "ga-IE", "zh-Hant-HK", "zh-Hans", "es-MX"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "ClearTag QA by Harborline Desk", "itemListElement": [{"@type": "Offer", "name": "Free 2-Page Stress Test", "description": "$0", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "0"}}, {"@type": "Offer", "name": "Pilot Pack S", "description": "$150 flat", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "150"}}, {"@type": "Offer", "name": "Pilot Pack M", "description": "$295 flat", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "295"}}, {"@type": "Offer", "name": "Standard Pages", "description": "$5/page", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "5"}}, {"@type": "Offer", "name": "Complex Tables / Charts", "description": "$10–$12/page", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "minPrice": "10", "maxPrice": "12"}}]}}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How are mixed text and table-heavy reports priced?", "acceptedAnswer": {"@type": "Answer", "text": "Text and narrative pages ($5/page for 50+ pages) and dense table or chart pages ($10–$12/page for 25+ pages) are counted separately once you share the locked PDF. We confirm one fixed total before starting—no surprise billing. Smaller trials use flat-rate Pilot Pack S ($150, up to 15 pages) or Pilot Pack M ($295, up to 35 pages)."}}, {"@type": "Question", "name": "What is the turnaround for a 150-page report, and when does the clock start?", "acceptedAnswer": {"@type": "Answer", "text": "Standard turnaround for a 150-page table-heavy report is 5–7 business days in rolling daily batches so your team can QA early. Accelerated 4-business-day rolling delivery is available for born-digital, layout-locked reports with 24–48 hours’ advance notice by email (estimated date and page count) to reserve capacity at no cost (without advance notice, allow up to 24 hours to slot in). The turnaround clock officially starts only once both are in place: (1) we receive the final layout-locked PDF and confirm the fixed quote, and (2) the Contra Escrow kickoff deposit is funded (100% upfront for flat-rate Pilot Packs, or the 50% kickoff milestone for larger reports)."}}, {"@type": "Question", "name": "How do payment, invoicing, and escrow milestones work?", "acceptedAnswer": {"@type": "Answer", "text": "All projects are billed exclusively through Contra Escrow (card or bank transfer, official company invoices and receipts, and zero extra platform fees on our end). Pilot packs are funded upfront in escrow; larger reports (such as 100–150+ pages) split 50% funded into escrow at kickoff and 50% released on final delivery after your PAC verification."}}, {"@type": "Question", "name": "Why does a 2-page test excerpt start at H1 instead of its original chapter heading level?", "acceptedAnswer": {"@type": "Answer", "text": "PDF/UA-1 and PAC require any standalone PDF to start at H1, so a 2-page excerpt begins at H1 to pass strict validation on its own. On a full report, headings and bookmarks follow the complete document hierarchy end-to-end (H1 document title → H2 chapters → H3 sections → lower levels with no skipped levels)."}}, {"@type": "Question", "name": "How do you handle white-label branding, NDAs, and source color contrast issues?", "acceptedAnswer": {"@type": "Answer", "text": "Deliverables can be completely unbranded or branded with your agency’s name and logo (PNG, JPEG, WebP, or vector SVG), with a standard white-label NDA available for paid and pre-publication work (public or non-PII institutional files only). Layout stays pixel-identical (0.0000% change); if original brand colors fail contrast, we preserve them by default and flag them clearly in the QA certificate unless you prefer an adjustment."}}]}]}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -49,6 +61,7 @@
           <li><a href="#samples">Samples</a></li>
           <li><a href="#white-label">White-Label</a></li>
           <li><a href="#pricing">Pricing</a></li>
+          <li><a href="benchmark/">Benchmark</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="#request-test">Free 2-Page Test</a></li>
         </ul>
@@ -463,6 +476,8 @@
       <div class="footer-links">
         <a href="mailto:harborline.desk@gmail.com">harborline.desk@gmail.com</a>
         <a href="https://contra.com/owen_harborline_desk_3mhc63gm" target="_blank" rel="noopener">Contra</a>
+        <a href="benchmark/">Benchmark</a>
+        <a href="assets/ClearTag_QA_Standard_SOW_v2.0.pdf" target="_blank" rel="noopener">Standard SOW v2.0</a>
         <a href="#main">Back to top</a>
       </div>
     </div>
@@ -583,7 +598,9 @@
         get("request-mailto").href = mailto(body);
         requestText.value = ["To: " + email, "Subject: " + subject, "", body].join("\r\n");
       };
+      const reportIntake = detail => document.dispatchEvent(new CustomEvent("intake-result", {detail}));
       const showOptions = (body) => {
+        reportIntake("fallback");
         updateRequestLinks(body);
         requestText.hidden = true;
         get("request-copy-status").textContent = "";
@@ -636,6 +653,7 @@
           if (!response.ok) throw new Error("Unsuccessful response");
           const result = await response.json();
           if (result.received === true && result.ok === false) {
+            reportIntake("ok");
             status.textContent = messages.received_no_copy;
             form.reset();
             updateEmail();
@@ -643,6 +661,7 @@
           }
           if (result.ok !== true) throw new Error("Request not accepted");
           status.textContent = "";
+          reportIntake("ok");
           confirmation.hidden = false;
           form.reset();
           updateEmail();

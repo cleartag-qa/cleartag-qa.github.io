@@ -1,0 +1,67 @@
+# ClearTag QA by Harborline Desk — Complete Reference Profile
+
+> Source: https://cleartag-qa.github.io/
+> Contact: harborline.desk@gmail.com
+> Escrow & Portfolio: https://contra.com/owen_harborline_desk_3mhc63gm
+> GitHub: https://github.com/cleartag-qa/cleartag-qa.github.io
+
+## 1. Who We Are & Entity Disambiguation
+
+**ClearTag QA** is a specialized white-label PDF accessibility remediation studio operated by **Harborline Desk** (principal: Owen, operating from Hong Kong UTC+8). We serve digital web agencies, accessibility audit consultancies, and annual-report design studios in the United States, United Kingdom, Sweden, and across the European Union.
+
+Our focus is narrow by design: turning complex, layout-locked public-sector financial PDFs—annual accounts, municipal budgets, multi-level merged financial tables, footnote-heavy schedules, and vector charts—into **PDF/UA-1 (ISO 14289-1)** and **WCAG 2.2 Level AA** compliant files with **0.0000% visual pixel shift** at 150 DPI.
+
+**Disambiguation:** ClearTag QA by Harborline Desk is an independent studio and has no affiliation with ClearTag ADA (`cleartagada.com`) or Cleartag (`cleartag.com`).
+
+## 2. Regulatory Scope & 27 Supported Languages
+
+We align technical structure, BCP 47 `/Lang` tagging, XMP metadata, table header bindings (`/ID` and `/Headers`), footnotes (`<Lbl>`, in-page `<Link>`, block `<Note>`), logical reading order, bookmarks, and screen-reader alt text with:
+
+- **United States:** ADA Title II (28 CFR Part 35 — April 26, 2026/2027/2028 public-entity web & document deadlines) and Section 508.
+- **United Kingdom:** Public Sector Bodies (Websites and Mobile Applications) Accessibility Regulations 2018 (**PSBAR 2018**) aligned with WCAG 2.2 AA and EN 301 549.
+- **European Union & Sweden:** **EN 301 549**, European Accessibility Act (EAA), Swedish **DOS-lagen (2018:1937)** / DIGG supervision, German BITV 2.0 / BFSG, and French RGAA.
+
+**27 Verified Localized Editions & Fiscal Samples (`https://cleartag-qa.github.io/languages/`):**
+All 24 official EU languages (`bg-BG`, `cs-CZ`, `da-DK`, `de-DE`, `el-GR`, `en-IE`, `es-ES`, `et-EE`, `fi-FI`, `fr-FR`, `ga-IE`, `hr-HR`, `hu-HU`, `it-IT`, `lt-LT`, `lv-LV`, `mt-MT`, `nl-NL`, `pl-PL`, `pt-PT`, `ro-RO`, `sk-SK`, `sl-SI`, `sv-SE`), plus US/UK English (`en-US`, `en-GB`), Mexican Spanish (`es-MX`), Simplified Chinese (`zh-Hans`), and Hong Kong Traditional Chinese (`zh-Hant-HK`).
+
+## 3. Four-Part White-Label Deliverable Package
+
+Every paid pilot and production batch ships as an offline, client-ready ZIP package—either **completely unbranded (neutral `Accessibility QA` header)** or **automatically co-branded with the agency's logo** (PNG/JPG/WebP/SVG), with zero third-party metadata inside the PDF:
+
+1. **`01_Ready_to_Publish/`**: Remediated PDF passing 0 `veraPDF` PDF/UA-1 and WCAG 2.2 machine errors, 0.0000% visual change at 150 DPI, full semantic tag tree, scoped/linked multi-level table headers, cross-page table continuity, bookmarks, and 100% numeric conservation across extracted tables.
+2. **`02_QA_Certificates/`**: 1-page accessible QA Certificate (PDF/UA-1 & WCAG 2.2 verified, aligned with the client's jurisdiction) + SHA-256 `Delivery_Manifest_SHA256.csv`.
+3. **`03_Before_After_Results/`**: 4K (`3840 × 2400`) executive Before/After comparison card ready for client emails or stakeholder decks.
+4. **`04_Reading_Order_Preview/`**: Single-file offline split-screen reading-order preview (provided on demand as a clean offline archive) pairing numbered visual overlays with the exact screen-reader tag stream.
+
+## 4. Independently Verifiable Public Benchmarks
+
+All sample PDFs are publicly downloadable at `https://cleartag-qa.github.io/` and verified byte-for-byte on Windows desktop **PAC 2026 (26.1.4.0)** across all four tabs (`PDF/UA`, `WCAG`, `Quality`, `AI`) plus **Acrobat Reader + NVDA 2026.3.3** silent reading-order log checks:
+
+| Public Report | Jurisdiction / Language | veraPDF Failed Checks (Before → After) | Visual Pixel Shift (150 DPI) | Desktop PAC 2026 Notes |
+| --- | --- | --- | --- | --- |
+| Sacramento County Budget (3p) | US ADA Title II (`en-US`) | 9,733 → 0 | 0.0000% | PDF/UA 0/0, Quality 0/0; original brand color contrast & AI layout notices disclosed verbatim |
+| Macomb Community College HEERF (3p) | US ADA Title II (`en-US`) | 1,465 → 0 | 0.0000% | 4/4 PAC 2026 tabs 0 errors / 0 warnings |
+| New Lenox School District 122 Budget (1p) | US ADA Title II (`en-US`) | 1,183 → 0 | 0.0000% | PDF/UA 0/0, WCAG 0/0, Quality 0/0; 5 rebuilt financial tables; AI layout notices disclosed |
+| Kristianstads kommun Annual Report 2025 (3p) | Sweden EN 301 549 (`sv-SE`) | 1,468 → 0 | 0.0000% | 4/4 PAC 2026 tabs 0 errors / 0 warnings; 121 TH cells, 339 table numbers conserved |
+| London Borough of Croydon Accounts 2025/26 (3p) | UK PSBAR 2018 (`en-GB`) | 1,122 → 0 | 0.0000% | PDF/UA 0/0, Quality 0/0, AI 0/0; 138 TH cells, 371 table numbers conserved; original brand contrast disclosed |
+| 27 Localized Single-Page Dual-Table Editions | EU 24 + ES-MX + ZH-Hans + ZH-Hant-HK | 27/27 pass (`0/0`) | 0.0000% | 27/27 pass all 4 PAC 2026 tabs (0 errors / 0 warnings) + 690 NVDA silent samples |
+| Standard SOW v2.0 (7p) & Rate Card (1p) | English (`en-US`) | 0 / 0 | N/A | 4/4 PAC 2026 tabs 0 errors / 0 warnings (SOW: 5,115 passed checks) |
+
+In addition, we inspected **54 official public-sector fiscal PDFs (258 pages)** across all 27 languages (European Court of Auditors 2023/2024 agency reports, HKSAR 2024/25 & 2025/26 Budget Appendices, World Bank China Economic Updates, and Mexico INEGI fiscal & GDP bulletins) to verify Stage-1 tagging pixel and text stability. Full methodology and empirical findings are published at `https://cleartag-qa.github.io/benchmark/`.
+
+## 5. Standard Public Pricing, Turnaround & Billing
+
+- **Free 2-Page Stress Test:** `$0` — send 2 hardest pages from a public or non-PII financial report; returned within 24 hours.
+- **Pilot Pack S (flat, all-inclusive):** `$150` — up to 15 pages, any complexity, 24–48h ([Book on Contra](https://contra.com/s/sAOBvEoA-pdfua-1-remediation-pilot-pack-s-up-to-15-pages)).
+- **Pilot Pack M (flat, all-inclusive):** `$295` — up to 35 pages, any complexity, 48h ([Book on Contra](https://contra.com/s/kWPEcclg-pdfua-1-remediation-pilot-pack-m-up-to-35-pages)).
+- **Wholesale Standard Pages:** `$5/page` (50+ pages ongoing; narrative text, covers, dividers, simple lists).
+- **Wholesale Complex Pages:** `$10–$12/page` (25+ pages ongoing; data/financial tables, charts requiring alt text, multi-column layouts, dense footnotes).
+- **150-Page Reports:** Pre-quoted with one fixed total after automated page-complexity counting. Standard turnaround is **5–7 business days** in rolling daily batches (~35–40 pages/day), or **4 business days** for born-digital layout-locked PDFs with 24–48h advance slot reservation by email.
+- **Clock Start:** Turnaround begins once both conditions are met: (1) final layout-locked PDF received and fixed quote confirmed, and (2) Contra Escrow kickoff funding deposited (100% upfront for pilots or projects under $1,500; 50% kickoff / 50% upon PAC verification for $1,500+ engagements).
+- **Exclusively Contra Escrow:** All invoicing and escrow run through Contra (`https://contra.com/owen_harborline_desk_3mhc63gm`). ClearTag QA adds zero seller surcharge; Contra's standard buyer-side platform and payment-processing fees apply (SEPA/ACH keeps bank transfer fees lowest).
+
+## 6. Hard Scope Boundaries (What We Decline)
+
+- **No Personal PII:** We only process public or pre-publication institutional documents (budgets, annual financial reports, policy brochures, blank templates). We strictly decline filled citizen forms, patient/medical files, personal banking records, or any bulk personal data.
+- **Technical Production, Not Legal Advice:** Deliverables prove technical conformance against ISO 14289-1 (PDF/UA-1), WCAG 2.2 AA checkpoints, PAC 2026, and NVDA reading order. We do not issue legal certifications or legal compliance warranties.
+- **Original Color Fidelity:** When a client locks original brand layout and colors, we preserve pixels at 0.0000% change and transparently disclose any source-document WCAG 1.4 contrast findings rather than silently altering brand colors.

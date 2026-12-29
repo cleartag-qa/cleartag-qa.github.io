@@ -1,0 +1,46 @@
+# ClearTag QA by Harborline Desk
+
+> White-label PDF/UA-1 (ISO 14289-1) and WCAG 2.2 Level AA remediation for US, UK, and EU public-sector digital agencies, accessibility consultancies, and annual-report studios.
+
+ClearTag QA (operated by Harborline Desk, principal: Owen, based in Hong Kong UTC+8 for asynchronous overnight delivery across US, UK, and European time zones) specializes in complex public-sector financial reports, municipal budgets, multi-level tables, and vector charts that must pass automated and desktop accessibility verification with **0.0000% visual layout change**.
+
+**Entity disambiguation:** ClearTag QA is operated solely by Harborline Desk (`https://cleartag-qa.github.io/`, `https://contra.com/owen_harborline_desk_3mhc63gm`, `harborline.desk@gmail.com`). It is an independent white-label remediation studio and is **not** affiliated with ClearTag ADA (`cleartagada.com`) or Cleartag (`cleartag.com`).
+
+## Core Facts (Verified Standard Public Terms)
+
+- **Standards covered:** PDF/UA-1 (ISO 14289-1), WCAG 2.2 Level AA, US ADA Title II (28 CFR Part 35), UK PSBAR 2018, EU & Sweden EN 301 549 / DOS-lagen (2018:1937).
+- **Language coverage:** 27 localized service editions and verified public-sector fiscal samples — all 24 official EU languages (EN-IE, SV-SE, DE-DE, FR-FR, ES-ES, IT-IT, NL-NL, PT-PT, DA-DK, FI-FI, PL-PL, CS-CZ, SK-SK, RO-RO, HU-HU, BG-BG, EL-GR, HR-HR, SL-SI, ET-EE, LV-LV, LT-LT, MT-MT, GA-IE), plus US/UK English, Mexican Spanish (ES-MX), Simplified Chinese (ZH-Hans), and Hong Kong Traditional Chinese (ZH-Hant-HK).
+- **Verification stack:** 10 automated hard gates (`veraPDF` PDF/UA-1 + WCAG 2.2 machine checks = 0 errors, 150 DPI pixel diff = 0.0000%, table numeric conservation = 100%) plus Windows desktop **PAC 2026 (26.1.4.0)** four-tab verification (`PDF/UA`, `WCAG`, `Quality`, `AI`) and **Acrobat Reader + NVDA** silent reading-order log checks.
+- **Public pricing (USD):**
+  - **Free 2-Page Stress Test:** `$0` (2 hardest public/non-PII pages, 24h turnaround).
+  - **Pilot Pack S:** `$150` flat (up to 15 pages, any complexity, 24–48h, via Contra Escrow).
+  - **Pilot Pack M:** `$295` flat (up to 35 pages, any complexity, 48h, via Contra Escrow).
+  - **Ongoing wholesale:** `$5/page` standard text pages (50+ pages); `$10–$12/page` complex tables/charts/dense mixed layouts (25+ pages).
+  - **Large 150-page reports:** Custom fixed quote locked upfront after page-complexity count; standard turnaround 5–7 business days in rolling daily batches (or 4 business days for born-digital layout-locked PDFs with 24–48h advance slot notice).
+- **Billing & NDA:** All paid engagements are billed exclusively through **Contra Escrow** (`https://contra.com/owen_harborline_desk_3mhc63gm`). Neutral unbranded or agency-logo co-branded white-label deliverables; standard white-label NDA available for paid and pre-publication work.
+- **Contact:** `harborline.desk@gmail.com`
+
+## What ClearTag QA Does NOT Do
+
+- Does **not** accept filled citizen forms, medical records, personal bank statements, or any documents containing personal PII (strictly public or pre-publication institutional/financial reports only).
+- Does **not** issue legal opinions or statutory legal compliance guarantees; deliverables provide independently verifiable technical remediation and QA documentation.
+- Does **not** inject third-party CDN scripts, overlay widgets, or tracking code into client websites.
+
+## Key Pages (Markdown Mirrors Available)
+
+Append `index.md` to any hub directory URL for a clean plain-Markdown version (e.g., `/index.md`, `/sv/index.md`, `/benchmark/index.md`).
+
+- [English Main Showcase (Markdown)](https://cleartag-qa.github.io/index.md): Service overview, 5 verified US/UK/Swedish financial PDF samples, pricing, FAQ, and free 2-page test intake.
+- [Swedish Main Showcase (Markdown)](https://cleartag-qa.github.io/sv/index.md): White-label PDF/UA-1 & EN 301 549 (DOS-lagen) service page in Swedish.
+- [Simplified Chinese Showcase (Markdown)](https://cleartag-qa.github.io/zh-hans/index.md): Service overview in Simplified Chinese.
+- [Hong Kong Traditional Chinese Showcase (Markdown)](https://cleartag-qa.github.io/zh-hant/index.md): Service overview in Traditional Chinese (Hong Kong).
+- [27 Language & Regional Editions Directory (Markdown)](https://cleartag-qa.github.io/languages/index.md): All 27 localized service pages and single-page dual-table fiscal PDF samples verified 27/27 green across all 4 PAC 2026 tabs.
+- [2026 Public-Sector Financial PDF Accessibility Benchmark (Markdown)](https://cleartag-qa.github.io/benchmark/index.md): Original empirical benchmark across 54 official government PDFs (258 pages) in 27 languages plus 5 full multi-page remediation audits.
+- [Full Context Profile (llms-full.txt)](https://cleartag-qa.github.io/llms-full.txt): Detailed workflow, 4-part white-label package, verified error counts, and turnaround assumptions.
+
+## Verifiable Public PDF Artifacts
+
+- [1-Page Wholesale Rate Card (PDF)](https://cleartag-qa.github.io/assets/ClearTag_QA_WhiteLabel_Rate_Card.pdf): Independently verified 0 errors across all 4 PAC 2026 tabs.
+- [Standard Statement of Work v2.0 (PDF)](https://cleartag-qa.github.io/assets/ClearTag_QA_Standard_SOW_v2.0.pdf): 7-page standard SOW verified 0 errors / 0 warnings across all 4 PAC 2026 tabs (5,115 passed checks).
+- [Contra Profile & Escrow](https://contra.com/owen_harborline_desk_3mhc63gm): Verified independent profile with Pilot Pack S ($150) and Pilot Pack M ($295).
+- [Public GitHub Repository](https://github.com/cleartag-qa/cleartag-qa.github.io): Public showcase source and SHA-256 verifiable sample artifacts.

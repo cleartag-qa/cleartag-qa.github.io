@@ -21,23 +21,35 @@
       const pageLang = "zh-hant";
       if (pageLang !== "en" || !["http:", "https:"].includes(location.protocol)
           || new URLSearchParams(location.search).getAll("lang").includes("en")
-          || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent)) return;
+          || /bot|crawl|spider|slurp|lighthouse|pagespeed|headless|oai-search|chatgpt|perplexity|claude|anthropic|google-extended|applebot|bingpreview|duckduck|yandex|baidu|facebookexternalhit|linkedinbot|slackbot|twitterbot|meta-externalagent/i.test(navigator.userAgent)) return;
       try {
         if (localStorage.getItem("cleartag_lang")) return;
       } catch { return; }
 
-      const redirect = path => location.replace(path + window.location.hash);
+      const redirect = path => location.replace(path + location.search + window.location.hash);
       for (const lang of navigator.languages || [navigator.language]) {
         if (/^en/i.test(lang)) return;
         if (/^sv/i.test(lang)) return redirect("./sv/");
         if (/^zh-(tw|hk|mo|hant)/i.test(lang)) return redirect("./zh-hant/");
         if (/^zh/i.test(lang)) return redirect("./zh-hans/");
       }
-      if (Intl.DateTimeFormat().resolvedOptions().timeZone === "Europe/Stockholm") redirect("./sv/");
     })();
   </script>
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
   <link rel="stylesheet" href="../styles.css?v=eded1558">
+<script defer src="../assets/analytics.js"></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ClearTag QA by Harborline Desk">
+<meta property="og:title" content="ClearTag QA | 美英歐公共機構 PDF/UA-1 與 WCAG 2.2 AA 白牌無障礙修復">
+<meta property="og:description" content="專為歐美數碼代理商及公共機構提供白牌 PDF/UA-1 與 WCAG 2.2 AA 無障礙修復，涵蓋美國 ADA Title II、英國 PSBAR 2018 及歐盟／瑞典 EN 301 549。免費試修 2 頁複雜財報。">
+<meta property="og:url" content="https://cleartag-qa.github.io/zh-hant/">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ClearTag QA | 美英歐公共機構 PDF/UA-1 與 WCAG 2.2 AA 白牌無障礙修復">
+<meta name="twitter:description" content="專為歐美數碼代理商及公共機構提供白牌 PDF/UA-1 與 WCAG 2.2 AA 無障礙修復，涵蓋美國 ADA Title II、英國 PSBAR 2018 及歐盟／瑞典 EN 301 549。免費試修 2 頁複雜財報。">
+<meta name="twitter:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "inLanguage": "zh-Hant", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ClearTag QA", "item": "https://cleartag-qa.github.io/"}, {"@type": "ListItem", "position": 2, "name": "ClearTag QA | 美英歐公共機構 PDF/UA-1 與 WCAG 2.2 AA 白牌無障礙修復", "item": "https://cleartag-qa.github.io/zh-hant/"}]}, {"@type": "Organization", "@id": "https://cleartag-qa.github.io/#organization", "name": "ClearTag QA by Harborline Desk", "alternateName": "ClearTag QA", "url": "https://cleartag-qa.github.io/", "email": "harborline.desk@gmail.com", "sameAs": ["https://contra.com/owen_harborline_desk_3mhc63gm", "https://github.com/cleartag-qa/cleartag-qa.github.io"]}, {"@type": "ProfessionalService", "@id": "https://cleartag-qa.github.io/zh-hant/#service", "name": "ClearTag QA by Harborline Desk", "alternateName": "ClearTag QA", "url": "https://cleartag-qa.github.io/zh-hant/", "email": "harborline.desk@gmail.com", "sameAs": ["https://contra.com/owen_harborline_desk_3mhc63gm", "https://github.com/cleartag-qa/cleartag-qa.github.io"], "inLanguage": "zh-Hant", "description": "專為歐美數碼代理商及公共機構提供白牌 PDF/UA-1 與 WCAG 2.2 AA 無障礙修復，涵蓋美國 ADA Title II、英國 PSBAR 2018 及歐盟／瑞典 EN 301 549。免費試修 2 頁複雜財報。", "areaServed": "Worldwide", "availableLanguage": ["en-IE", "sv-SE", "es-ES", "fr-FR", "it-IT", "de-DE", "pt-PT", "nl-NL", "da-DK", "fi-FI", "pl-PL", "cs-CZ", "sk-SK", "ro-RO", "hu-HU", "bg-BG", "el-GR", "hr-HR", "sl-SI", "et-EE", "lv-LV", "lt-LT", "mt-MT", "ga-IE", "zh-Hant-HK", "zh-Hans", "es-MX"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "ClearTag QA by Harborline Desk", "itemListElement": [{"@type": "Offer", "name": "Free 2-Page Stress Test", "description": "$0", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "0"}}, {"@type": "Offer", "name": "Pilot Pack S", "description": "$150 flat", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "150"}}, {"@type": "Offer", "name": "Pilot Pack M", "description": "$295 flat", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "295"}}, {"@type": "Offer", "name": "Standard Pages", "description": "$5/page", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "5"}}, {"@type": "Offer", "name": "Complex Tables / Charts", "description": "$10–$12/page", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "minPrice": "10", "maxPrice": "12"}}]}}, {"@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntity": [{"@type": "Question", "name": "同時包含內文與大量複雜表格的混合報告如何計價？", "acceptedAnswer": {"@type": "Answer", "text": "收到定稿 PDF 後，我們會分別統計純文字／敘述頁（50 頁以上 $5/頁）與高密度表格／圖表頁（25 頁以上 $10–$12/頁），開工前確認單一固定總價，絕無額外加價。小規模試單可直接選用固定價的試單包 S（$150，最多 15 頁）或試單包 M（$295，最多 35 頁）。"}}, {"@type": "Question", "name": "150 頁大型報告的交期多久？工期從何時起算？", "acceptedAnswer": {"@type": "Answer", "text": "150 頁高密度表格報告的標準交期為 5–7 個工作天，採每日滾動分批交付，方便貴司提早並行質素檢查。原生數碼排版且版面已鎖定的報告，提前 24–48 小時以電郵告知預計日期與頁數即可免費預約產能，享有 4 個工作天加速滾動交付（未提前預約者請預留最多 24 小時排入檔期）。工期僅於以下兩項條件同時齊備後方正式起算：（1）收到最終版面鎖定 PDF 並確認固定報價；（2）Contra Escrow 開工託管款已入帳（固定價試單包為 100% 預存，大型報告為 50% 開工里程碑託管款）。"}}, {"@type": "Question", "name": "如何付款與發出發票？大型報告支援分期託管嗎？", "acceptedAnswer": {"@type": "Answer", "text": "所有項目均統一透過 Contra Escrow 資金託管結算，支援信用卡或銀行轉帳並提供正式公司發票與收據，我方不額外加收平台手續費。試單包須於開工前全額存入託管；100–150 頁以上的大型報告採 50%／50% 里程碑拆分：開工時存入 50% 託管款，終稿交付並經貴司完成 PAC 驗證後再發放尾款 50%。"}}, {"@type": "Question", "name": "為什麼 2 頁試修節錄會從 H1 開始，而不是沿用原章節的標題層級？", "acceptedAnswer": {"@type": "Answer", "text": "PDF/UA-1 與 PAC 規範要求任何獨立 PDF 文件皆須自 H1 起頭，因此 2 頁獨立節錄會以 H1 起始，確保單獨驗證零錯誤。在完整報告中，標題標籤與 PDF 書籤將端到端完整對應全文層級（H1 文件主標題 → H2 章節 → H3 次標題 → 更低層級，絕不跳級）。"}}, {"@type": "Question", "name": "白牌貼標、保密協議（NDA）與原稿配色對比度問題如何處理？", "acceptedAnswer": {"@type": "Answer", "text": "交付成果支援完全無第三方品牌的純中性模式，或自動套印貴司名稱與標誌（支援 PNG、JPEG、WebP 與向量 SVG）；付費及尚未公開項目可簽署標準白牌 NDA（僅承接公開或不含個人資料 PII 之機構文件）。版面視覺維持像素級一致（0.0000% 變動）；若原始品牌配色未達 WCAG 對比度標準，我們預設完整保留原色並於 QA 證書中明確標示，除非您希望調整。"}}]}]}</script>
 </head>
 <body>
   <a class="skip" href="#main">跳至主要內容</a>
@@ -49,6 +61,7 @@
           <li><a href="#samples">實測案例</a></li>
           <li><a href="#white-label">白牌交付</a></li>
           <li><a href="#pricing">批發報價</a></li>
+          <li><a href="../benchmark/">基準報告</a></li>
           <li><a href="#faq">常見問題</a></li>
           <li><a href="#request-test">免費 2 頁測試</a></li>
         </ul>
@@ -115,7 +128,7 @@
       <div class="section-intro">
         <h2 id="samples">已驗證實測案例</h2>
         <p>精選來自美國、瑞典與英國倫敦的 5 份真實公共機構財報及預算文件。您可逐頁對照編號標記與讀屏軟件朗讀流，並下載成品自行查驗。</p>
-        <p><a href="../languages/"><strong>瀏覽 27 個語言及地區版本 →</strong></a></p>
+        <p><a href="../languages/"><strong>瀏覽 27 個語言及地區版本 →</strong></a> · <a href="../languages/zh-hant-hk/">繁體中文 PDF 樣板 →</a></p>
       </div>
       <div class="sample-grid">
         <article class="sample" aria-labelledby="saccounty_budget_3p">
@@ -463,6 +476,8 @@
       <div class="footer-links">
         <a href="mailto:harborline.desk@gmail.com">harborline.desk@gmail.com</a>
         <a href="https://contra.com/owen_harborline_desk_3mhc63gm" target="_blank" rel="noopener">Contra</a>
+        <a href="../benchmark/">基準報告</a>
+        <a href="../assets/ClearTag_QA_Standard_SOW_v2.0.pdf" target="_blank" rel="noopener">Standard SOW v2.0</a>
         <a href="#main">返回頂部</a>
       </div>
     </div>
@@ -583,7 +598,9 @@
         get("request-mailto").href = mailto(body);
         requestText.value = ["To: " + email, "Subject: " + subject, "", body].join("\r\n");
       };
+      const reportIntake = detail => document.dispatchEvent(new CustomEvent("intake-result", {detail}));
       const showOptions = (body) => {
+        reportIntake("fallback");
         updateRequestLinks(body);
         requestText.hidden = true;
         get("request-copy-status").textContent = "";
@@ -636,6 +653,7 @@
           if (!response.ok) throw new Error("Unsuccessful response");
           const result = await response.json();
           if (result.received === true && result.ok === false) {
+            reportIntake("ok");
             status.textContent = messages.received_no_copy;
             form.reset();
             updateEmail();
@@ -643,6 +661,7 @@
           }
           if (result.ok !== true) throw new Error("Request not accepted");
           status.textContent = "";
+          reportIntake("ok");
           confirmation.hidden = false;
           form.reset();
           updateEmail();

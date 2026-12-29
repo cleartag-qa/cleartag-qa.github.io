@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages</title>
+<link rel="stylesheet" href="../styles.css?v=eded1558">
+<style>
+article.wrap {max-width:70rem;padding-block:3rem;overflow-wrap:anywhere}
+article h1 {font-size:clamp(2rem,4vw,3.4rem);max-width:32ch;letter-spacing:-.025em}
+article h2 {font-size:clamp(1.45rem,3vw,2rem);margin-top:2em;max-width:42ch}
+article p,article ol,article ul {max-width:74ch;line-height:1.75;margin-block:1.2em}
+article li {margin-block:.75em}
+blockquote {margin:2rem 0;background:#eef8f6;border-left:4px solid #087965;padding:.25rem 1.4rem}
+.results {overflow:auto}
+.results table {min-width:58rem;table-layout:auto;font-size:.94rem}
+.results th,.results td {padding:.8rem;vertical-align:top}
+.results tr:nth-child(even) {background:#f4f7fa}
+</style><script defer src="../assets/analytics.js"></script>
+<meta name="description" content="Empirical findings from inspecting 54 government and institutional fiscal PDFs (258 pages) across 27 languages plus 5 full multi-page public-sector remediations verified in veraPDF , Windows PAC 2026 (26.1.4.0) , and Acrobat Reader + NVDA 2026.3.3 .">
+<link rel="canonical" href="https://cleartag-qa.github.io/benchmark/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ClearTag QA by Harborline Desk">
+<meta property="og:title" content="2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages">
+<meta property="og:description" content="Empirical findings from inspecting 54 government and institutional fiscal PDFs (258 pages) across 27 languages plus 5 full multi-page public-sector remediations verified in veraPDF , Windows PAC 2026 (26.1.4.0) , and Acrobat Reader + NVDA 2026.3.3 .">
+<meta property="og:url" content="https://cleartag-qa.github.io/benchmark/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages">
+<meta name="twitter:description" content="Empirical findings from inspecting 54 government and institutional fiscal PDFs (258 pages) across 27 languages plus 5 full multi-page public-sector remediations verified in veraPDF , Windows PAC 2026 (26.1.4.0) , and Acrobat Reader + NVDA 2026.3.3 .">
+<meta name="twitter:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ClearTag QA", "item": "https://cleartag-qa.github.io/"}, {"@type": "ListItem", "position": 2, "name": "2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages", "item": "https://cleartag-qa.github.io/benchmark/"}]}, {"@type": "TechArticle", "name": "2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages", "description": "Empirical findings from inspecting 54 government and institutional fiscal PDFs (258 pages) across 27 languages plus 5 full multi-page public-sector remediations verified in veraPDF , Windows PAC 2026 (26.1.4.0) , and Acrobat Reader + NVDA 2026.3.3 .", "url": "https://cleartag-qa.github.io/benchmark/", "inLanguage": "en", "headline": "2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages", "author": {"@type": "Organization", "@id": "https://cleartag-qa.github.io/#organization", "name": "ClearTag QA by Harborline Desk", "alternateName": "ClearTag QA", "url": "https://cleartag-qa.github.io/", "email": "harborline.desk@gmail.com", "sameAs": ["https://contra.com/owen_harborline_desk_3mhc63gm", "https://github.com/cleartag-qa/cleartag-qa.github.io"]}}]}</script>
+</head><body>
+<a class="skip" href="#main">Skip to report</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="wordmark" href="../">ClearTag <span>QA</span></a>
+<nav aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../languages/">27 languages</a></li>
+<li><a href="../#samples">QA evidence</a></li></ul></nav></div></header>
+<main id="main"><article class="wrap"><h1>2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages</h1>
+<blockquote>
+<p>Empirical findings from inspecting 54 government and institutional fiscal PDFs (258 pages) across 27 languages plus 5 full multi-page public-sector remediations verified in <code>veraPDF</code>, Windows <strong>PAC 2026 (26.1.4.0)</strong>, and <strong>Acrobat Reader + NVDA 2026.3.3</strong>.</p>
+</blockquote>
+<h2>Executive Summary (Answer-First)</h2>
+<p>Across five public-sector financial reports from the United States, United Kingdom, and Sweden—covering municipal budgets, community-college expenditure tables, and local-authority statements of accounts—the raw published PDFs averaged <strong>2,994 <code>veraPDF</code> PDF/UA-1 failed checks per excerpt</strong> (ranging from <strong>1,122</strong> on London Borough of Croydon's 3-page accounts to <strong>9,733</strong> on Sacramento County's 3-page budget). Every single failure was eliminated (<code>0</code> <code>veraPDF</code> PDF/UA-1 errors and <code>0.0000%</code> visual pixel shift at 150 DPI) through structured semantic tagging, explicit <code>/ID</code> and <code>/Headers</code> table-cell bindings, vector-chart <code>&lt;Figure&gt;</code> grouping, and footnote referencing.</p>
+<p>In parallel, we inspected <strong>54 official public-sector fiscal PDFs (258 pages) across 27 languages</strong>—all 24 official European Union languages plus Mexican Spanish (<code>es-MX</code>), Simplified Chinese (<code>zh-Hans</code>), and Hong Kong Traditional Chinese (<code>zh-Hant-HK</code>)—and built 27 localized dual-table fiscal reference PDFs. After resolving three subtle layout patterns that trigger <strong>PAC 2026's new AI-assisted visual check</strong>, <strong>27 out of 27 localized samples passed all four PAC 2026 tabs (<code>PDF/UA</code>, <code>WCAG</code>, <code>Quality</code>, <code>AI</code>) with 0 errors and 0 warnings</strong>, backed by <strong>690 silent NVDA reading-order samples</strong>.</p>
+<h2>1. Five Full Multi-Page Remediation Benchmarks (US, UK &amp; Sweden)</h2>
+<p>Each excerpt below was sourced from a live public government website, remediated without modifying a single visual pixel (<code>0.0000%</code> diff at 150 DPI), and re-verified byte-for-byte on a Windows desktop running <strong>PAC 26.1.4.0</strong> and <strong>NVDA 2026.3.3</strong>.</p>
+<div class="results" role="region" aria-label="Benchmark results" tabindex="0"><table>
+<thead>
+<tr>
+<th>Public Document</th>
+<th>Framework &amp; Locale</th>
+<th style="text-align:right">Pages</th>
+<th style="text-align:right">Raw <code>veraPDF</code> Failed Checks</th>
+<th style="text-align:right">Post-Fix <code>veraPDF</code> Errors</th>
+<th style="text-align:right">Visual Shift (150 DPI)</th>
+<th>Desktop PAC 2026 &amp; Disclosure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sacramento County Budget</td>
+<td>US ADA Title II (<code>en-US</code>)</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">9,733</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.0000%</td>
+<td>PDF/UA 0/0, Quality 0/0; source brand contrast (186 WCAG) &amp; 6 AI layout notices disclosed verbatim</td>
+</tr>
+<tr>
+<td>Macomb Community College HEERF</td>
+<td>US ADA Title II (<code>en-US</code>)</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">1,465</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.0000%</td>
+<td><strong>4/4 PAC 2026 tabs green</strong> (0 errors, 0 warnings); 8.59:1 contrast PASS; 19 NVDA samples</td>
+</tr>
+<tr>
+<td>New Lenox School District 122 Budget</td>
+<td>US ADA Title II (<code>en-US</code>)</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1,183</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.0000%</td>
+<td>PDF/UA 0/0, WCAG 0/0, Quality 0/0; 5 tables rebuilt; 6 AI layout notices disclosed</td>
+</tr>
+<tr>
+<td>Kristianstads kommun Annual Report 2025</td>
+<td>Sweden EN 301 549 (<code>sv-SE</code>)</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">1,468</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.0000%</td>
+<td><strong>4/4 PAC 2026 tabs green</strong>; 121 TH cells, 339 table numbers conserved; 19 NVDA samples</td>
+</tr>
+<tr>
+<td>London Borough of Croydon Accounts 2025/26</td>
+<td>UK PSBAR 2018 (<code>en-GB</code>)</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">1,122</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.0000%</td>
+<td>PDF/UA 0/0, Quality 0/0, AI 0/0; 138 TH cells, 371 table numbers conserved; source contrast (759 WCAG) disclosed</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why contrast disclosures matter:</strong> When an agency's public-sector client locks visual brand layout before publication, silently repainting brand colors breaks visual sign-off, while hiding contrast warnings breaks agency trust. ClearTag QA preserves original pixels (<code>0.0000%</code> diff) by default and logs exact WCAG 1.4 contrast findings transparently in both the QA certificate and HTML/Markdown sign-off evidence.</p>
+<h2>2. 54 Official Reports Across 27 Languages (258 Pages Inspected)</h2>
+<p>To verify multilingual tagging fidelity—including right-to-left punctuation boundaries, Nordic/Central-European diacritics (<code>åäö</code>, <code>čřšž</code>, <code>łńśźż</code>), Greek, Cyrillic, and CJK glyph encoding—we tested 54 official public-sector fiscal PDFs:</p>
+<ul>
+<li><strong>24 EU official languages (48 PDFs, 240 pages):</strong> European Court of Auditors 2023 and 2024 annual agency reports across all 24 official EU languages (5 pages sampled per file, cross-checking agency budget totals, headcount tables, and cross-year figures).</li>
+<li><strong>Hong Kong Traditional &amp; Simplified Chinese (4 PDFs, 12 pages):</strong> HKSAR 2024/25 and 2025/26 Budget Appendices (operating accounts, pages 7–9) plus World Bank June and December 2025 China Economic Updates (3 pages each).</li>
+<li><strong>Mexican Spanish (2 PDFs, 6 pages):</strong> INEGI state public-finance tables (pages 20–22) and quarterly GDP statistical bulletin (pages 1–3).</li>
+</ul>
+<p>All 258 inspected pages passed Stage-1 cleanup and tagging with <strong>0.0000% pixel drift and 100% extracted text preservation</strong>, and all <strong>27 localized dual-table reference PDFs</strong> passed Windows PAC 26.1.4.0 with <strong>0 errors and 0 warnings across all four tabs</strong> plus <strong>690 NVDA silent log samples</strong>.</p>
+<h2>3. Three Real PAC 2026 Findings Agencies Miss in Automated Tools</h2>
+<p>Most teams only check <code>veraPDF</code> or older PAC 2024 rules and get surprised when a client opens the final PDF in <strong>PAC 2026</strong>. Our 27-language desktop verification uncovered three specific structural traps that fail PAC 2026's <code>Quality</code> and <code>AI-assisted check</code> tabs even when <code>PDF/UA-1</code> is already 0/0:</p>
+<ol>
+<li><strong>Bold <code>&lt;P&gt;</code> masthead/footer lines flagged as missing headings (<code>AI</code> tab):</strong> PAC 2026's visual AI model flags bold, isolated <code>&lt;P&gt;</code> labels in top/bottom banners as likely untagged <code>&lt;H&gt;</code> headings. Switching to authentic semantic hierarchy (<code>H1</code> document title → <code>H2</code> table &amp; source headings → regular-weight <code>&lt;P&gt;</code> attribution, with zero fake <code>/Artifact</code> hiding) dropped AI warnings across our 27 localized samples from <strong>43 warnings across 25 files down to 0/27</strong>.</li>
+<li><strong>Standalone <code>©</code> copyright lines misclassified as lists (<code>AI</code> tab):</strong> A standalone paragraph starting with <code>©</code> visually resembles a bullet marker to visual-layout detectors, triggering false <code>&lt;L&gt;</code> list warnings. Merging attribution and copyright cleanly into one regular-weight source paragraph under a real <code>H2</code> heading eliminates the false list detection while improving screen-reader flow.</li>
+<li><strong>Unlinked footnotes inside <code>&lt;P&gt;</code> (<code>Quality</code> tab):</strong> Financial tables frequently carry footnotes (<code>*</code>, <code>1</code>, <code>2</code>). Placing <code>&lt;Note&gt;</code> directly inside <code>&lt;P&gt;</code> without a <code>&lt;Lbl&gt;</code> tag or an in-page <code>&lt;Link&gt;</code> / <code>&lt;Reference&gt;</code> triggers three separate PAC Quality warnings. Proper footnote tagging separates block <code>&lt;Note&gt;</code> elements with explicit <code>&lt;Lbl&gt;</code> labels and in-page references.</li>
+</ol>
+<h2>4. Real Automation vs. Human QA Turnaround Baseline (150-Page Reports)</h2>
+<p>Automated tagging accelerates structural scaffolding, but real agency-grade zero-error remediation still requires human verification of complex tables, reading order, footnotes, and alt text:</p>
+<ul>
+<li><strong>Measured automation throughput:</strong> Full pipeline replay of 6 complex multi-page reports (15 pages including QA package generation) took <strong>72.38 seconds</strong> (~4.83 s/page); continuous 150-page French official report pre-check + Stage-1 tagging took <strong>11.60 seconds</strong>; Windows desktop PAC 2026 + NVDA verification averages <strong>44.8 seconds per PDF file</strong>.</li>
+<li><strong>Measured end-to-end delivery schedule for 150-page reports (including human table/footnote/alt-text QA and 2h final sign-off):</strong>
+<ul>
+<li><strong>Text-heavy standard layouts:</strong> 7–12 hours (<strong>1–2 business days</strong>)</li>
+<li><strong>Mixed narrative, tables, and charts:</strong> 14.5–27 hours (<strong>2–4 business days</strong>)</li>
+<li><strong>Dense multi-level financial tables and footnotes:</strong> 32–52 hours (<strong>4–7 business days</strong>; <strong>4 business days</strong> in rolling daily batches with 24–48h advance slot reservation)</li>
+</ul>
+</li>
+</ul>
+<h2>5. How Agencies Can Verify This Independently</h2>
+<p>Every sample PDF, the 1-page Rate Card, and the 7-page Standard SOW v2.0 (5,115 passed checks, 0 errors, 0 warnings in PAC 2026) are published openly on <a href="https://cleartag-qa.github.io/">cleartag-qa.github.io</a>. Download any file and test it directly in <strong>PAC 2026</strong>, <strong>veraPDF</strong>, or <strong>NVDA</strong>—or email two challenging pages from your next public or non-PII financial report to <code>harborline.desk@gmail.com</code> for a free 24-hour stress test.</p>
+</article></main></body></html>

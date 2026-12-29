@@ -21,23 +21,35 @@
       const pageLang = "sv";
       if (pageLang !== "en" || !["http:", "https:"].includes(location.protocol)
           || new URLSearchParams(location.search).getAll("lang").includes("en")
-          || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent)) return;
+          || /bot|crawl|spider|slurp|lighthouse|pagespeed|headless|oai-search|chatgpt|perplexity|claude|anthropic|google-extended|applebot|bingpreview|duckduck|yandex|baidu|facebookexternalhit|linkedinbot|slackbot|twitterbot|meta-externalagent/i.test(navigator.userAgent)) return;
       try {
         if (localStorage.getItem("cleartag_lang")) return;
       } catch { return; }
 
-      const redirect = path => location.replace(path + window.location.hash);
+      const redirect = path => location.replace(path + location.search + window.location.hash);
       for (const lang of navigator.languages || [navigator.language]) {
         if (/^en/i.test(lang)) return;
         if (/^sv/i.test(lang)) return redirect("./sv/");
         if (/^zh-(tw|hk|mo|hant)/i.test(lang)) return redirect("./zh-hant/");
         if (/^zh/i.test(lang)) return redirect("./zh-hans/");
       }
-      if (Intl.DateTimeFormat().resolvedOptions().timeZone === "Europe/Stockholm") redirect("./sv/");
     })();
   </script>
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
   <link rel="stylesheet" href="../styles.css?v=eded1558">
+<script defer src="../assets/analytics.js"></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ClearTag QA by Harborline Desk">
+<meta property="og:title" content="ClearTag QA | White-label PDF/UA-1 &amp; WCAG 2.2 AA · EN 301 549">
+<meta property="og:description" content="White-label-anpassning av PDF enligt PDF/UA-1, WCAG 2.2 AA och EN 301 549 (DOS-lagen) för byråer och offentliga aktörer. Testa två sidor kostnadsfritt.">
+<meta property="og:url" content="https://cleartag-qa.github.io/sv/">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ClearTag QA | White-label PDF/UA-1 &amp; WCAG 2.2 AA · EN 301 549">
+<meta name="twitter:description" content="White-label-anpassning av PDF enligt PDF/UA-1, WCAG 2.2 AA och EN 301 549 (DOS-lagen) för byråer och offentliga aktörer. Testa två sidor kostnadsfritt.">
+<meta name="twitter:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "inLanguage": "sv-SE", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ClearTag QA", "item": "https://cleartag-qa.github.io/"}, {"@type": "ListItem", "position": 2, "name": "ClearTag QA | White-label PDF/UA-1 & WCAG 2.2 AA · EN 301 549", "item": "https://cleartag-qa.github.io/sv/"}]}, {"@type": "Organization", "@id": "https://cleartag-qa.github.io/#organization", "name": "ClearTag QA by Harborline Desk", "alternateName": "ClearTag QA", "url": "https://cleartag-qa.github.io/", "email": "harborline.desk@gmail.com", "sameAs": ["https://contra.com/owen_harborline_desk_3mhc63gm", "https://github.com/cleartag-qa/cleartag-qa.github.io"]}, {"@type": "ProfessionalService", "@id": "https://cleartag-qa.github.io/sv/#service", "name": "ClearTag QA by Harborline Desk", "alternateName": "ClearTag QA", "url": "https://cleartag-qa.github.io/sv/", "email": "harborline.desk@gmail.com", "sameAs": ["https://contra.com/owen_harborline_desk_3mhc63gm", "https://github.com/cleartag-qa/cleartag-qa.github.io"], "inLanguage": "sv-SE", "description": "White-label-anpassning av PDF enligt PDF/UA-1, WCAG 2.2 AA och EN 301 549 (DOS-lagen) för byråer och offentliga aktörer. Testa två sidor kostnadsfritt.", "areaServed": "Worldwide", "availableLanguage": ["en-IE", "sv-SE", "es-ES", "fr-FR", "it-IT", "de-DE", "pt-PT", "nl-NL", "da-DK", "fi-FI", "pl-PL", "cs-CZ", "sk-SK", "ro-RO", "hu-HU", "bg-BG", "el-GR", "hr-HR", "sl-SI", "et-EE", "lv-LV", "lt-LT", "mt-MT", "ga-IE", "zh-Hant-HK", "zh-Hans", "es-MX"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "ClearTag QA by Harborline Desk", "itemListElement": [{"@type": "Offer", "name": "Free 2-Page Stress Test", "description": "$0", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "0"}}, {"@type": "Offer", "name": "Pilot Pack S", "description": "$150 flat", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "150"}}, {"@type": "Offer", "name": "Pilot Pack M", "description": "$295 flat", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "295"}}, {"@type": "Offer", "name": "Standard Pages", "description": "$5/page", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "5"}}, {"@type": "Offer", "name": "Complex Tables / Charts", "description": "$10–$12/page", "priceSpecification": {"@type": "UnitPriceSpecification", "priceCurrency": "USD", "minPrice": "10", "maxPrice": "12"}}]}}, {"@type": "FAQPage", "inLanguage": "sv-SE", "mainEntity": [{"@type": "Question", "name": "Hur prissätts rapporter med både löptext och täta tabeller?", "acceptedAnswer": {"@type": "Answer", "text": "Text- och löptextsidor ($5/sida vid 50+ sidor) samt sidor med täta tabeller eller diagram ($10–$12/sida vid 25+ sidor) räknas separat när ni delar den låsta PDF-filen. Vi bekräftar ett fast totalpris innan vi börjar – inga oväntade tillägg. För mindre tester gäller fast pris med Pilotpaket S ($150, upp till 15 sidor) eller Pilotpaket M ($295, upp till 35 sidor)."}}, {"@type": "Question", "name": "Vad är leveranstiden för en 150-sidig rapport, och när startar tidsräkningen?", "acceptedAnswer": {"@type": "Answer", "text": "Standardleveranstid för en tabelltung rapport på 150 sidor är 5–7 arbetsdagar i löpande dagliga delbatcher så att ert team kan börja granska tidigt. Snabbare löpande leverans på 4 arbetsdagar erbjuds för digitalt skapade, layoutlåsta rapporter när ni ger 24–48 timmars framförhållning via e-post (uppskattat datum och sidantal) för att reservera kapacitet kostnadsfritt (utan framförhållning, räkna med upp till 24 timmar för inplanering). Tidsräkningen startar officiellt först när båda villkoren är uppfyllda: (1) vi har mottagit den slutliga layoutlåsta PDF-filen och bekräftat det fasta totalpriset, och (2) startdepositionen i Contra Escrow är insatt (100 % i förskott för fasta Pilotpaket, eller 50 % startmilstolpe för större rapporter)."}}, {"@type": "Question", "name": "Hur fungerar betalning, fakturering och delbetalningar via escrow?", "acceptedAnswer": {"@type": "Answer", "text": "Alla uppdrag faktureras och betalas uteslutande via Contra Escrow (kort eller banköverföring, officiella företagsfakturor och kvitton, utan extra plattformsavgifter från vår sida). Pilotpaket deponeras i sin helhet vid uppstart; större rapporter (t.ex. 100–150+ sidor) delas upp i 50 % deposition i escrow vid uppstart och 50 % utbetalning vid slutleverans efter er verifiering i PAC."}}, {"@type": "Question", "name": "Varför börjar ett 2-sidorstest på H1 i stället för kapitlets ursprungliga rubriknivå?", "acceptedAnswer": {"@type": "Answer", "text": "PDF/UA-1 och PAC kräver att varje fristående PDF inleds med H1, så ett 2-sidigt utdrag startar på H1 för att klara strikt validering på egen hand. I en fullständig rapport följer rubriker och bokmärken hela dokumentets hierarki från början till slut (H1 dokumenttitel → H2 kapitel → H3 avsnitt → lägre nivåer utan överhoppade rubriknivåer)."}}, {"@type": "Question", "name": "Hur hanterar ni white-label-leverans, sekretessavtal (NDA) och kontrastbrister i källfilen?", "acceptedAnswer": {"@type": "Answer", "text": "Leveranserna kan vara helt neutrala utan avsändare eller profilerade under ert eget varumärke med er byrås namn och logotyp (PNG, JPEG, WebP eller vektor-SVG), med standardiserat white-label-sekretessavtal (NDA) för betalda och opublicerade uppdrag (endast offentliga eller icke-personuppgiftsbärande institutionella filer). Layouten förblir pixelidentisk (0,0000 % förändring); om ursprungliga profilfärger brister i kontrast bevarar vi dem som standard och markerar dem tydligt i QA-intyget om ni inte föredrar en justering."}}]}]}</script>
 </head>
 <body>
   <a class="skip" href="#main">Hoppa till huvudinnehåll</a>
@@ -49,6 +61,7 @@
           <li><a href="#samples">Exempel</a></li>
           <li><a href="#white-label">White-label</a></li>
           <li><a href="#pricing">Priser</a></li>
+          <li><a href="../benchmark/">Mätresultat</a></li>
           <li><a href="#faq">Vanliga frågor</a></li>
           <li><a href="#request-test">Gratis 2-sidorstest</a></li>
         </ul>
@@ -115,7 +128,7 @@
       <div class="section-intro">
         <h2 id="samples">Verifierade exempel</h2>
         <p>Fem offentliga rapporter från Sverige, Storbritannien och USA. Jämför sidans numrerade struktur med skärmläsarflödet och granska utfallet före och efter anpassning.</p>
-        <p><a href="../languages/"><strong>Utforska 27 språkversioner →</strong></a></p>
+        <p><a href="../languages/"><strong>Utforska 27 språkversioner →</strong></a> · <a href="../languages/sv-se/">Svenskt PDF-exempel →</a></p>
       </div>
       <div class="sample-grid">
         <article class="sample" aria-labelledby="saccounty_budget_3p">
@@ -463,6 +476,8 @@
       <div class="footer-links">
         <a href="mailto:harborline.desk@gmail.com">harborline.desk@gmail.com</a>
         <a href="https://contra.com/owen_harborline_desk_3mhc63gm" target="_blank" rel="noopener">Contra</a>
+        <a href="../benchmark/">Mätresultat</a>
+        <a href="../assets/ClearTag_QA_Standard_SOW_v2.0.pdf" target="_blank" rel="noopener">Standard SOW v2.0</a>
         <a href="#main">Till toppen</a>
       </div>
     </div>
@@ -583,7 +598,9 @@
         get("request-mailto").href = mailto(body);
         requestText.value = ["To: " + email, "Subject: " + subject, "", body].join("\r\n");
       };
+      const reportIntake = detail => document.dispatchEvent(new CustomEvent("intake-result", {detail}));
       const showOptions = (body) => {
+        reportIntake("fallback");
         updateRequestLinks(body);
         requestText.hidden = true;
         get("request-copy-status").textContent = "";
@@ -636,6 +653,7 @@
           if (!response.ok) throw new Error("Unsuccessful response");
           const result = await response.json();
           if (result.received === true && result.ok === false) {
+            reportIntake("ok");
             status.textContent = messages.received_no_copy;
             form.reset();
             updateEmail();
@@ -643,6 +661,7 @@
           }
           if (result.ok !== true) throw new Error("Request not accepted");
           status.textContent = "";
+          reportIntake("ok");
           confirmation.hidden = false;
           form.reset();
           updateEmail();
