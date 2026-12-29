@@ -8,6 +8,8 @@ article.wrap {max-width:70rem;padding-block:3rem;overflow-wrap:anywhere}
 article h1 {font-size:clamp(2rem,4vw,3.4rem);max-width:32ch;letter-spacing:-.025em}
 article h2 {font-size:clamp(1.45rem,3vw,2rem);margin-top:2em;max-width:42ch}
 article p,article ol,article ul {max-width:74ch;line-height:1.75;margin-block:1.2em}
+article pre {overflow:auto}
+article h3 {margin-top:1.5em}
 article li {margin-block:.75em}
 blockquote {margin:2rem 0;background:#eef8f6;border-left:4px solid #087965;padding:.25rem 1.4rem}
 .results {overflow:auto}
@@ -31,11 +33,16 @@ blockquote {margin:2rem 0;background:#eef8f6;border-left:4px solid #087965;paddi
 <meta name="twitter:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ClearTag QA", "item": "https://cleartag-qa.github.io/"}, {"@type": "ListItem", "position": 2, "name": "2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages", "item": "https://cleartag-qa.github.io/benchmark/"}]}, {"@type": "TechArticle", "name": "2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages", "description": "Empirical findings from inspecting 54 government and institutional fiscal PDFs (258 pages) across 27 languages plus 5 full multi-page public-sector remediations verified in veraPDF , Windows PAC 2026 (26.1.4.0) , and Acrobat Reader + NVDA 2026.3.3 .", "url": "https://cleartag-qa.github.io/benchmark/", "inLanguage": "en", "headline": "2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages", "author": {"@type": "Organization", "@id": "https://cleartag-qa.github.io/#organization", "name": "ClearTag QA by Harborline Desk", "alternateName": "ClearTag QA", "url": "https://cleartag-qa.github.io/", "email": "harborline.desk@gmail.com", "sameAs": ["https://contra.com/owen_harborline_desk_3mhc63gm", "https://github.com/cleartag-qa/cleartag-qa.github.io"]}}]}</script>
 </head><body>
-<a class="skip" href="#main">Skip to report</a>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
 <a class="wordmark" href="../">ClearTag <span>QA</span></a>
-<nav aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../languages/">27 languages</a></li>
-<li><a href="../#samples">QA evidence</a></li></ul></nav></div></header>
+<nav aria-label="Main"><ul>
+<li><a href="../">Home</a></li>
+<li><a href="../languages/">27 languages</a></li>
+<li><a href="../guides/">Guides</a></li>
+<li><a href="../benchmark/">Benchmark</a></li>
+<li><a href="../#samples">QA evidence</a></li>
+</ul></nav></div></header>
 <main id="main"><article class="wrap"><h1>2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages</h1>
 <blockquote>
 <p>Empirical findings from inspecting 54 government and institutional fiscal PDFs (258 pages) across 27 languages plus 5 full multi-page public-sector remediations verified in <code>veraPDF</code>, Windows <strong>PAC 2026 (26.1.4.0)</strong>, and <strong>Acrobat Reader + NVDA 2026.3.3</strong>.</p>
@@ -45,7 +52,7 @@ blockquote {margin:2rem 0;background:#eef8f6;border-left:4px solid #087965;paddi
 <p>In parallel, we inspected <strong>54 official public-sector fiscal PDFs (258 pages) across 27 languages</strong>—all 24 official European Union languages plus Mexican Spanish (<code>es-MX</code>), Simplified Chinese (<code>zh-Hans</code>), and Hong Kong Traditional Chinese (<code>zh-Hant-HK</code>)—and built 27 localized dual-table fiscal reference PDFs. After resolving three subtle layout patterns that trigger <strong>PAC 2026's new AI-assisted visual check</strong>, <strong>27 out of 27 localized samples passed all four PAC 2026 tabs (<code>PDF/UA</code>, <code>WCAG</code>, <code>Quality</code>, <code>AI</code>) with 0 errors and 0 warnings</strong>, backed by <strong>690 silent NVDA reading-order samples</strong>.</p>
 <h2>1. Five Full Multi-Page Remediation Benchmarks (US, UK &amp; Sweden)</h2>
 <p>Each excerpt below was sourced from a live public government website, remediated without modifying a single visual pixel (<code>0.0000%</code> diff at 150 DPI), and re-verified byte-for-byte on a Windows desktop running <strong>PAC 26.1.4.0</strong> and <strong>NVDA 2026.3.3</strong>.</p>
-<div class="results" role="region" aria-label="Benchmark results" tabindex="0"><table>
+<div class="results" role="region" aria-label="Scrollable table" tabindex="0"><table>
 <thead>
 <tr>
 <th>Public Document</th>

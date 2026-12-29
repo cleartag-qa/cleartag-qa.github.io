@@ -49,6 +49,13 @@ All sample PDFs are publicly downloadable at `https://cleartag-qa.github.io/` an
 
 In addition, we inspected **54 official public-sector fiscal PDFs (258 pages)** across all 27 languages (European Court of Auditors 2023/2024 agency reports, HKSAR 2024/25 & 2025/26 Budget Appendices, World Bank China Economic Updates, and Mexico INEGI fiscal & GDP bulletins) to verify Stage-1 tagging pixel and text stability. Full methodology and empirical findings are published at `https://cleartag-qa.github.io/benchmark/`.
 
+Plain-English agency handoff guides (strictly behind-the-scenes agency focus—zero end-client poaching) are published at `https://cleartag-qa.github.io/guides/` covering:
+- 200-page municipal financial tables & PAC 2026 (`https://cleartag-qa.github.io/guides/financial-tables-pac-2026/`)
+- UK Council Statements of Accounts under PSBAR 2018 (`https://cleartag-qa.github.io/guides/uk-council-accounts-psbar-2018/`)
+- US Municipal Budget Books & ACFRs under ADA Title II April 2027/2028 (`https://cleartag-qa.github.io/guides/us-ada-title-ii-budget-books/`)
+- European Municipal Annual Reports & Budgets under EN 301 549, Swedish DOS-lagen & French RGAA (`https://cleartag-qa.github.io/guides/eu-arsredovisning-rgaa-pdf-ua/`)
+- Open-source CC0 trilingual (EN/SV/FR) QA checklist repo: `https://github.com/cleartag-qa/public-sector-pdf-ua-checklist`
+
 ## 5. Standard Public Pricing, Turnaround & Billing
 
 - **Free 2-Page Stress Test:** `$0` — send 2 hardest pages from a public or non-PII financial report; returned within 24 hours.

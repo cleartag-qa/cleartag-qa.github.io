@@ -36,9 +36,16 @@ Append `index.md` to any hub directory URL for a clean plain-Markdown version (e
 - [Hong Kong Traditional Chinese Showcase (Markdown)](https://cleartag-qa.github.io/zh-hant/index.md): Service overview in Traditional Chinese (Hong Kong).
 - [27 Language & Regional Editions Directory (Markdown)](https://cleartag-qa.github.io/languages/index.md): All 27 localized service pages and single-page dual-table fiscal PDF samples verified 27/27 green across all 4 PAC 2026 tabs.
 - [2026 Public-Sector Financial PDF Accessibility Benchmark (Markdown)](https://cleartag-qa.github.io/benchmark/index.md): Original empirical benchmark across 54 official government PDFs (258 pages) in 27 languages plus 5 full multi-page remediation audits.
+- [Agency Practical Guides Hub (Markdown)](https://cleartag-qa.github.io/guides/index.md): Plain-English agency guides on passing PAC 2026 and NVDA for complex financial tables across UK PSBAR 2018, US ADA Title II (Apr 2027/2028), and EU EN 301 549 / DOS-lagen / RGAA.
+  - [How Agencies Pass PAC 2026 on 200-Page Financial Tables (Markdown)](https://cleartag-qa.github.io/guides/financial-tables-pac-2026/index.md)
+  - [UK Council Statements of Accounts: PSBAR 2018 Guide (Markdown)](https://cleartag-qa.github.io/guides/uk-council-accounts-psbar-2018/index.md)
+  - [US Municipal Budget Books Under ADA Title II (Markdown)](https://cleartag-qa.github.io/guides/us-ada-title-ii-budget-books/index.md)
+  - [European Annual Reports & Budgets: EN 301 549, DOS-lagen & RGAA (Markdown)](https://cleartag-qa.github.io/guides/eu-arsredovisning-rgaa-pdf-ua/index.md)
 - [Full Context Profile (llms-full.txt)](https://cleartag-qa.github.io/llms-full.txt): Detailed workflow, 4-part white-label package, verified error counts, and turnaround assumptions.
 
-## Verifiable Public PDF Artifacts
+## Verifiable Public PDF Artifacts & Open-Source Checklist
+
+- [Open-Source Trilingual Agency PDF/UA-1 QA Checklist (EN/SV/FR, CC0)](https://github.com/cleartag-qa/public-sector-pdf-ua-checklist): Copy-paste 10-point PAC 2026 & NVDA QA checklist for public-sector agencies.
 
 - [1-Page Wholesale Rate Card (PDF)](https://cleartag-qa.github.io/assets/ClearTag_QA_WhiteLabel_Rate_Card.pdf): Independently verified 0 errors across all 4 PAC 2026 tabs.
 - [Standard Statement of Work v2.0 (PDF)](https://cleartag-qa.github.io/assets/ClearTag_QA_Standard_SOW_v2.0.pdf): 7-page standard SOW verified 0 errors / 0 warnings across all 4 PAC 2026 tabs (5,115 passed checks).

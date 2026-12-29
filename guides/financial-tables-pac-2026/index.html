@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Agencies Pass PAC 2026 on 200-Page Municipal Financial Tables (Without Breaking the Layout)</title>
+<link rel="stylesheet" href="../../styles.css?v=eded1558">
+<style>
+article.wrap {max-width:70rem;padding-block:3rem;overflow-wrap:anywhere}
+article h1 {font-size:clamp(2rem,4vw,3.4rem);max-width:32ch;letter-spacing:-.025em}
+article h2 {font-size:clamp(1.45rem,3vw,2rem);margin-top:2em;max-width:42ch}
+article p,article ol,article ul {max-width:74ch;line-height:1.75;margin-block:1.2em}
+article pre {overflow:auto}
+article h3 {margin-top:1.5em}
+article li {margin-block:.75em}
+blockquote {margin:2rem 0;background:#eef8f6;border-left:4px solid #087965;padding:.25rem 1.4rem}
+.results {overflow:auto}
+.results table {min-width:58rem;table-layout:auto;font-size:.94rem}
+.results th,.results td {padding:.8rem;vertical-align:top}
+.results tr:nth-child(even) {background:#f4f7fa}
+</style><script defer src="../../assets/analytics.js"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4ee71356-03b2-4acd-85b4-4355117e0e92" data-fetch-credentials="omit" data-before-send="cleanJourney" data-exclude-search="true" data-exclude-hash="true"></script>
+<meta name="description" content="A plain-English QA handbook for web agencies, accessibility auditors, and report studios. Learn the 6 failures that trip up real public-sector financial PDFs in Windows PAC 2026 and NVDA—and how to inspect any remediated PDF in 5 minutes before handing it to your client.">
+<link rel="canonical" href="https://cleartag-qa.github.io/guides/financial-tables-pac-2026/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ClearTag QA by Harborline Desk">
+<meta property="og:title" content="How Agencies Pass PAC 2026 on 200-Page Municipal Financial Tables (Without Breaking the Layout)">
+<meta property="og:description" content="A plain-English QA handbook for web agencies, accessibility auditors, and report studios. Learn the 6 failures that trip up real public-sector financial PDFs in Windows PAC 2026 and NVDA—and how to inspect any remediated PDF in 5 minutes before handing it to your client.">
+<meta property="og:url" content="https://cleartag-qa.github.io/guides/financial-tables-pac-2026/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Agencies Pass PAC 2026 on 200-Page Municipal Financial Tables (Without Breaking the Layout)">
+<meta name="twitter:description" content="A plain-English QA handbook for web agencies, accessibility auditors, and report studios. Learn the 6 failures that trip up real public-sector financial PDFs in Windows PAC 2026 and NVDA—and how to inspect any remediated PDF in 5 minutes before handing it to your client.">
+<meta name="twitter:image" content="https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_result_card.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "inLanguage": "en", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ClearTag QA", "item": "https://cleartag-qa.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://cleartag-qa.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "How Agencies Pass PAC 2026 on 200-Page Municipal Financial Tables (Without Breaking the Layout)", "item": "https://cleartag-qa.github.io/guides/financial-tables-pac-2026/"}]}, {"@type": "TechArticle", "name": "How Agencies Pass PAC 2026 on 200-Page Municipal Financial Tables (Without Breaking the Layout)", "description": "A plain-English QA handbook for web agencies, accessibility auditors, and report studios. Learn the 6 failures that trip up real public-sector financial PDFs in Windows PAC 2026 and NVDA—and how to inspect any remediated PDF in 5 minutes before handing it to your client.", "url": "https://cleartag-qa.github.io/guides/financial-tables-pac-2026/", "inLanguage": "en", "headline": "How Agencies Pass PAC 2026 on 200-Page Municipal Financial Tables (Without Breaking the Layout)", "author": {"@type": "Organization", "@id": "https://cleartag-qa.github.io/#organization", "name": "ClearTag QA by Harborline Desk", "alternateName": "ClearTag QA", "url": "https://cleartag-qa.github.io/", "email": "harborline.desk@gmail.com", "sameAs": ["https://contra.com/owen_harborline_desk_3mhc63gm", "https://github.com/cleartag-qa/cleartag-qa.github.io"]}}]}</script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="wordmark" href="../../">ClearTag <span>QA</span></a>
+<nav aria-label="Main"><ul>
+<li><a href="../../">Home</a></li>
+<li><a href="../../languages/">27 languages</a></li>
+<li><a href="../../guides/">Guides</a></li>
+<li><a href="../../benchmark/">Benchmark</a></li>
+<li><a href="../../#samples">QA evidence</a></li>
+</ul></nav></div></header>
+<main id="main"><article class="wrap"><h1>How Agencies Pass PAC 2026 on 200-Page Municipal Financial Tables (Without Breaking the Layout)</h1>
+<blockquote>
+<p>A plain-English QA handbook for web agencies, accessibility auditors, and report studios. Learn the 6 failures that trip up real public-sector financial PDFs in Windows PAC 2026 and NVDA—and how to inspect any remediated PDF in 5 minutes before handing it to your client.</p>
+</blockquote>
+<blockquote>
+<p><strong>Agency-Only Note:</strong> ClearTag QA (by Harborline Desk) works strictly behind the scenes under NDA for web agencies, accessibility consultancies, and design studios. We do not pitch end-clients.</p>
+</blockquote>
+<h2>Why &quot;Auto-Tag in Acrobat&quot; Fails on Financial Reports</h2>
+<p>If your agency builds council, municipal, or university websites, you have probably seen this story before:</p>
+<p>The website itself is clean, fast, and WCAG 2.2 AA compliant. Then, ten days before go-live, the finance department drops a 180-page <strong>Statement of Accounts</strong>, <strong>Annual Comprehensive Financial Report (ACFR)</strong>, <strong>Årsredovisning</strong>, or <strong>Budget Primitif</strong> into the CMS.</p>
+<p>Someone runs Adobe Acrobat's auto-tagger, exports a green checkmark in Acrobat's built-in checker, and uploads it. A week later, an auditor runs <strong>Windows PAC 2026</strong> or opens the file in <strong>NVDA</strong>, and everything falls apart:</p>
+<ul>
+<li>A screen reader announces a row of numbers with no idea which year or fund each column belongs to.</li>
+<li>Running page headers and page numbers interrupt sentences mid-table.</li>
+<li>Footnotes sit disconnected at the bottom of the page with no link from the number that referenced them.</li>
+<li>Or worse, someone re-exported the file from Word or InDesign to &quot;fix&quot; the tags—and shifted the signed-off financial layout.</li>
+</ul>
+<p>Why? Because <strong>Adobe Acrobat's built-in checker is far looser than PAC 2026 (ISO 14289-1 / Matterhorn Protocol)</strong>, and complex financial tables cannot be fixed reliably by one-click auto-tagging.</p>
+<h2>The 6 Things That Actually Break in Financial PDFs</h2>
+<p>Across <a href="../../benchmark/">54 official public-sector fiscal PDFs (258 pages across 27 languages)</a> and multi-page municipal audits we have inspected, the same six defects cause almost every real-world rejection:</p>
+<h3>1. Multi-Level Merged Headers Without Explicit <code>ID</code> / <code>Headers</code> Links</h3>
+<p>Financial tables almost always have stacked column headers—for example, <strong>&quot;2025/26 Actual&quot;</strong> sitting above <strong>&quot;General Fund&quot;</strong> and <strong>&quot;Capital&quot;</strong>, or a spanning section banner inside the table body.</p>
+<p>Basic <code>Scope=&quot;Column&quot;</code> works only on flat, single-row headers. On two-tier or three-tier financial headers, <strong>PDF/UA-1 and PAC 2026 require explicit header cell IDs (<code>ID</code>) referenced by every data cell (<code>Headers</code>)</strong>, plus accurate <code>RowSpan</code> and <code>ColSpan</code> counts so every row adds up to the exact same column grid.</p>
+<h3>2. Real Content Accidentally Hidden as <code>/Artifact</code></h3>
+<p>To silence &quot;untagged content&quot; warnings quickly, sloppy workflows mark stray elements as decorative <code>/Artifact /Pagination</code> tags. If a rule is too broad, real footnotes, total rows, or bottom-of-page paragraphs quietly vanish from screen readers while remaining visible on screen.</p>
+<p>A clean workflow verifies <strong>100% text and numeric conservation</strong>: every visible number in every financial table must still exist in the semantic tag tree in the exact reading order.</p>
+<h3>3. Broken Footnotes That Fail PAC 2026's Quality Tab</h3>
+<p>In <strong>PAC 2026</strong>, passing the <code>PDF/UA</code> tab alone is no longer enough—many European and UK auditors also check the <strong>Quality</strong> and <strong>AI</strong> tabs. Financial footnotes frequently trigger Quality warnings when:</p>
+<ul>
+<li>The footnote marker (<code>1</code>, <code>*</code>, <code>a</code>) is not wrapped in <code>&lt;Lbl&gt;</code>.</li>
+<li>The <code>&lt;Note&gt;</code> block is nested improperly inside a <code>&lt;P&gt;</code> paragraph instead of standing cleanly as a block note.</li>
+<li>Clicking or pressing Enter on the inline footnote reference does not navigate via an in-page <code>&lt;Link&gt;</code> to the matching footnote.</li>
+</ul>
+<h3>4. Visual Drift on Layout-Locked Reports</h3>
+<p>Finance teams and auditors sign off on exact page breaks, column alignments, and typography. Re-authoring a locked PDF through Word or Canva almost always introduces subtle font substitutions, wrapped columns, or misaligned decimal points.</p>
+<p>Proper remediation edits only the <strong>logical tag tree, metadata, bookmarks, and invisible semantic bindings</strong>—leaving the visual appearance <strong>0.0000% changed at 150 DPI pixel comparison</strong>.</p>
+<h3>5. Wrong Document Language (<code>/Lang</code>) or Missing Font Character Maps</h3>
+<p>A Swedish <code>Årsredovisning</code> tagged as <code>en-US</code> makes NVDA pronounce Swedish financial terms in a mangled English accent. Similarly, legacy PDF generators often drop Unicode mappings (<code>ToUnicode</code> CMap), causing screen readers to speak gibberish or blank spaces when reading accented characters (<code>å</code>, <code>ä</code>, <code>ö</code>, <code>é</code>, <code>ç</code>) or currency symbols.</p>
+<p>Every multilingual PDF must carry the exact BCP 47 <code>/Lang</code> code (for example <code>en-GB</code>, <code>en-US</code>, <code>sv-SE</code>, <code>fr-FR</code>) and clean Unicode text extraction before delivery.</p>
+<h3>6. Unexplained Source Brand Contrast Warnings</h3>
+<p>Sometimes a municipality's locked brand palette (light grey captions or pale blue table banners) triggers WCAG 1.4 contrast findings in PAC 2026. Changing the client's official brand colors without permission breaks brand guidelines; ignoring the warnings surprises the client later.</p>
+<p>The right agency standard is <strong>preserve pixels at 0.0000% change by default, and explicitly document any source-palette contrast findings in the QA handover certificate</strong> so the client can decide whether to adjust colors in next year's design template.</p>
+<h2>The 5-Minute Agency QA Checklist (Before Sending a PDF to Your Client)</h2>
+<p>You do not need to be a PDF internals engineer to verify whether an internal fix or a subcontractor's delivery is genuinely ready. Run these 10 checks in 5 minutes:</p>
+<div class="results" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Check</th>
+<th>Tool</th>
+<th>Pass Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>PDF/UA-1 machine validation</td>
+<td>Windows PAC 2026 (<code>PDF/UA</code> tab) or <code>veraPDF</code></td>
+<td><strong>0 errors</strong> (Matterhorn / ISO 14289-1)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>WCAG machine checks</td>
+<td>PAC 2026 (<code>WCAG</code> tab)</td>
+<td><strong>0 structural errors</strong> (any locked-color contrast items explicitly documented)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Quality &amp; AI inspection</td>
+<td>PAC 2026 (<code>Quality</code> &amp; <code>AI</code> tabs)</td>
+<td>Reviewed cleanly; footnotes have <code>&lt;Lbl&gt;</code>, <code>&lt;Link&gt;</code>, and clean block <code>&lt;Note&gt;</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Multi-level table grid</td>
+<td>PAC 2026 Screen Reader Preview</td>
+<td>Every row has consistent column count; merged headers match every <code>TD</code> cell</td>
+</tr>
+<tr>
+<td>5</td>
+<td>100% numeric conservation</td>
+<td>Copy-paste / tag extraction spot check</td>
+<td>Every row total and currency value in the visual table appears in the tag tree</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Running headers &amp; footers</td>
+<td>PAC 2026 Screen Reader Preview</td>
+<td>Page numbers and running headers are marked <code>/Artifact</code> and never break sentences</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Visual fidelity</td>
+<td>Side-by-side overlay vs original PDF</td>
+<td><strong>Zero pixel shift</strong>—same page breaks, fonts, alignment, and chart graphics</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Document metadata &amp; <code>/Lang</code></td>
+<td>Acrobat Properties / PAC Metadata</td>
+<td>Meaningful document title, <code>DisplayDocTitle = true</code>, exact BCP 47 <code>/Lang</code></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Bookmarks &amp; headings</td>
+<td>Navigation pane</td>
+<td>Clean <code>H1 → H2 → H3</code> hierarchy (no skipped levels) matching PDF bookmarks</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Real screen-reader spot check</td>
+<td>Acrobat Reader + NVDA (Windows)</td>
+<td>Headings, one dense financial table, and one footnote read cleanly in order</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Want a copy-paste version for your team's Jira or client sign-off template? Grab our free CC0 trilingual checklist (English, Swedish, French) on GitHub: <a href="https://github.com/cleartag-qa/public-sector-pdf-ua-checklist">cleartag-qa/public-sector-pdf-ua-checklist</a>.</p>
+</blockquote>
+<h2>What Agencies Should Never Send to an Outside Vendor</h2>
+<p>Before handing any PDF to a remediation partner, run one fast hygiene check:</p>
+<ul>
+<li><strong>Public or pre-publication institutional reports only:</strong> Budgets, Statements of Accounts, Annual Reports, sustainability/ESG reports, and blank templates are safe for external remediation.</li>
+<li><strong>Keep personal PII strictly in-house:</strong> Never email filled citizen applications, medical records, payroll files, or personal tax/bank records to an external remediation desk.</li>
+</ul>
+<h2>Need a Quiet Behind-the-Scenes Overflow Partner?</h2>
+<p>If your team builds sites, runs accessibility audits, or designs annual reports—and would rather not burn senior hours hand-tagging 200-page financial tables—ClearTag QA operates strictly behind the scenes under your brand (neutral unbranded or co-branded with your agency logo, backed by NDA and Contra Escrow).</p>
+<ul>
+<li><strong>Test us on your hardest pages ($0):</strong> Email <code>harborline.desk@gmail.com</code> with 2 complex pages from a public or non-PII financial report. We return the remediated PDF, PAC 2026 verification, and before/after reading-order comparison within 24 hours.</li>
+<li><strong>Inspect real verified samples first:</strong> Download all 5 multi-page US/UK/Swedish financial samples and our <a href="../../benchmark/">27-language benchmark</a> directly from <a href="../../">cleartag-qa.github.io</a>.</li>
+<li><strong>Transparent public pilots:</strong> <a href="https://contra.com/s/sAOBvEoA-pdfua-1-remediation-pilot-pack-s-up-to-15-pages">Pilot Pack S ($150, up to 15 pages)</a> · <a href="https://contra.com/s/kWPEcclg-pdfua-1-remediation-pilot-pack-m-up-to-35-pages">Pilot Pack M ($295, up to 35 pages)</a> · Standard ongoing pages <code>$5/page</code>, complex table/chart pages <code>$10–$12/page</code>.</li>
+</ul>
+<p><strong>Related Guides:</strong> <a href="../uk-council-accounts-psbar-2018/">UK Council Statements of Accounts (PSBAR 2018)</a> · <a href="../us-ada-title-ii-budget-books/">US Municipal Budget Books (ADA Title II)</a> · <a href="../eu-arsredovisning-rgaa-pdf-ua/">European Annual Reports (EN 301 549 &amp; RGAA)</a></p>
+</article></main></body></html>
