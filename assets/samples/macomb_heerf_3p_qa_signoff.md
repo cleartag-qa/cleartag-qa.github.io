@@ -43,3 +43,9 @@
 ## 4. Scope & Technical Disclaimer
 
 This report records the automated veraPDF and local structure checks for the identified PDF. Manual visual and assistive-technology verification are recorded separately.
+
+## Windows desktop checks
+
+PAC 2026 · Pass. Errors / warnings · PDFUA 0/0 · WCAG 0/0 · QUALITY 0/0 · AI 0/0.
+
+NVDA 2026.3.3 with Acrobat Reader · Silent log sample passed for a heading and document content. This sample does not verify every page or replace a human screen-reader review.

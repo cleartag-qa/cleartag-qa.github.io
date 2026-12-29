@@ -32,7 +32,7 @@
 - **Logical reading order** · Checked page sequence, content references and heading levels.
 - **Artifacts** · Reading order excludes content tagged as decorative or repetitive.
 - **Tables** · 4 tagged tables and 138 valid header cells. The audit checks header scope and explicit references across merged cells.
-- **Figures** · 1 of 1 tagged figures have alternative text.
+- **Figures** · 1 of 1 tagged figures has alternative text.
 
 ## 3. Human & Screen-Reader Spot-Check Log (Matterhorn Manual Checks)
 
@@ -43,3 +43,9 @@
 ## 4. Scope & Technical Disclaimer
 
 This report records the automated veraPDF and local structure checks for the identified PDF. Manual visual and assistive-technology verification are recorded separately.
+
+## Windows desktop checks
+
+PAC 2026 · Open findings. Errors / warnings · PDFUA 0/0 · WCAG 759/0 · QUALITY 0/0 · AI 0/0. Source colors retained.
+
+NVDA 2026.3.3 with Acrobat Reader · Silent log sample passed for a heading and document content. This sample does not verify every page or replace a human screen-reader review.
