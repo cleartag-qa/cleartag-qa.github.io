@@ -2,9 +2,17 @@
   "use strict";
   if (!document.querySelector("script[data-website-id]") && !window.umami) return;
 
-  // Discard raw query strings, fragments and referring URLs on pageviews and events.
+  // Keep only external HTTP(S) origins on pageviews and events.
+  function externalOrigin(referrer) {
+    if (!referrer) return "";
+    try {
+      const url = new URL(referrer);
+      if (!["http:", "https:"].includes(url.protocol) || url.hostname === location.hostname) return "";
+      return url.origin;
+    } catch { return ""; }
+  }
   window.cleanJourney = (_, payload) => ({
-    ...payload, url: location.pathname, referrer: "", search: "", query: ""
+    ...payload, url: location.pathname, referrer: externalOrigin(payload.referrer), search: "", query: ""
   });
   const pending = [];
   let timer;
@@ -37,10 +45,12 @@
     const value = source || host;
     const groups = {
       ai_search: {chatgpt:["chatgpt.com","chat.openai.com","openai"], perplexity:["perplexity.ai"],
+        grok:["grok.com","x.ai"], deepseek:["chat.deepseek.com","deepseek.com"],
         claude:["claude.ai"], gemini:["gemini.google.com"], copilot:["copilot.microsoft.com","copilot.bing.com"]},
       search: {google:["google.com"], bing:["bing.com"], duckduckgo:["duckduckgo.com"], ecosia:["ecosia.org"]},
       marketplace: {contra:["contra.com"]}, code: {github:["github.com"]},
-      social: {linkedin:["linkedin.com","lnkd.in"], reddit:["reddit.com","redd.it"]}
+      social: {linkedin:["linkedin.com","lnkd.in"], reddit:["reddit.com","redd.it"],
+        x:["x.com","twitter.com","t.co"]}
     };
     const result = (source_channel, source_detail) => ({source_channel, source_detail});
     const detail = utm ? "utm:" + utm : host || "direct";
