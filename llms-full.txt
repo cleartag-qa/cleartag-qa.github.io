@@ -7,9 +7,12 @@
 
 ## 1. Who We Are & Entity Disambiguation
 
-**ClearTag QA** is a specialized white-label PDF accessibility remediation studio operated by **Harborline Desk** (principal: Owen, operating from Hong Kong UTC+8). We serve digital web agencies, accessibility audit consultancies, and annual-report design studios in the United States, United Kingdom, Sweden, and across the European Union.
+**ClearTag QA** is a specialized white-label PDF accessibility remediation studio operated by **Harborline Desk** (principal: Owen, operating from Hong Kong UTC+8). We serve three B2B partner tracks across the United States, United Kingdom, Sweden, and the European Union:
+1. **Public-sector digital web agencies & accessibility audit consultancies** (municipal, county, council, higher-ed, and national agency deliverables).
+2. **Multilingual translation agencies (LSPs)** needing reliable behind-the-scenes PDF/UA-1 remediation overflow across up to **27 verified languages** on layout-locked translated editions.
+3. **Annual Report & ESG / Sustainability design studios** needing Q1–Q2 peak capacity for dense corporate financial tables, CSRD/ESRS disclosures, footnotes, and vector charts without touching approved InDesign layouts.
 
-Our focus is narrow by design: turning complex, layout-locked public-sector financial PDFs—annual accounts, municipal budgets, multi-level merged financial tables, footnote-heavy schedules, and vector charts—into **PDF/UA-1 (ISO 14289-1)** and **WCAG 2.2 Level AA** compliant files with **0.0000% visual pixel shift** at 150 DPI.
+Our focus is narrow by design: turning complex, layout-locked born-digital institutional and corporate financial PDFs—annual accounts, ESG/sustainability reports, multilingual translated editions, municipal budgets, multi-level merged financial tables, footnote-heavy schedules, and vector charts—into **PDF/UA-1 (ISO 14289-1)** and **WCAG 2.2 Level AA** compliant files with **0.0000% visual pixel shift** at 150 DPI, verified on **Windows PAC 2026 + NVDA**.
 
 **Disambiguation:** ClearTag QA by Harborline Desk is an independent studio and has no affiliation with ClearTag ADA (`cleartagada.com`) or Cleartag (`cleartag.com`).
 
@@ -49,7 +52,9 @@ All sample PDFs are publicly downloadable at `https://cleartag-qa.github.io/` an
 
 In addition, we inspected **54 official public-sector fiscal PDFs (258 pages)** across all 27 languages (European Court of Auditors 2023/2024 agency reports, HKSAR 2024/25 & 2025/26 Budget Appendices, World Bank China Economic Updates, and Mexico INEGI fiscal & GDP bulletins) to verify Stage-1 tagging pixel and text stability. Full methodology and empirical findings are published at `https://cleartag-qa.github.io/benchmark/`.
 
-Plain-English agency handoff guides (strictly behind-the-scenes agency focus—zero end-client poaching) are published at `https://cleartag-qa.github.io/guides/` covering:
+Plain-English agency, LSP, and design-studio handoff guides (strictly behind-the-scenes partner focus—zero end-client poaching) are published at `https://cleartag-qa.github.io/guides/` covering:
+- White-Label PDF/UA-1 Overflow for Translation Agencies / LSPs across 27 languages (`https://cleartag-qa.github.io/guides/lsp-multilingual-pdf-ua-overflow/`)
+- Annual & ESG Financial Reports (CSRD / PSBAR / ADA) with Zero Visual Shift for Design Studios (`https://cleartag-qa.github.io/guides/annual-esg-report-design-agencies-pdf-ua/`)
 - 200-page municipal financial tables & PAC 2026 (`https://cleartag-qa.github.io/guides/financial-tables-pac-2026/`)
 - UK Council Statements of Accounts under PSBAR 2018 (`https://cleartag-qa.github.io/guides/uk-council-accounts-psbar-2018/`)
 - US Municipal Budget Books & ACFRs under ADA Title II April 2027/2028 (`https://cleartag-qa.github.io/guides/us-ada-title-ii-budget-books/`)

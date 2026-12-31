@@ -1,10 +1,10 @@
 Source: https://cleartag-qa.github.io/
 
-US ADA Title II · UK PSBAR 2018 · EU/Sweden EN 301 549
+Public-Sector Agencies · Multilingual LSPs (27 Languages) · Annual & ESG Design Studios
 
-# White-Label PDF/UA-1 & WCAG 2.2 AA Remediation for US, UK & EU Public-Sector Agencies
+# White-Label PDF/UA-1 & WCAG 2.2 AA Remediation — 27 Languages, Zero Visual Shift
 
-Send two difficult pages from a budget or annual financial report. We’ll return a tagged PDF and verifiable QA evidence within 24 hours, free.
+Layout-locked remediation for complex financial tables, annual & ESG reports, and multilingual translated editions. Send two difficult pages—we return a tagged PDF with Windows PAC 2026 + NVDA verification within 24 hours, free.
 
 [Request Free 2-Page Test](https://cleartag-qa.github.io/#request-test)
 [Samples](https://cleartag-qa.github.io/#samples)
@@ -12,17 +12,17 @@ Send two difficult pages from a budget or annual financial report. We’ll retur
 
 ## Delivery acceptance
 
-veraPDF PDF/UA-1 errors
+veraPDF + PAC 2026 errors
 :   0
 
 Visual pixel change
 :   0.0000%
 
-**10 Automated Hard Gates + Page-by-Page Visual QA**
-Reading order, table numeric conservation and multi-level header IDs
+**Windows PAC 2026 + NVDA Verified · 10 Hard Gates**
+Multi-level header IDs, footnote links, 100% numeric conservation & white-label QA certificate
 
-**Hong Kong UTC+8 · Overnight delivery**
-Asynchronous handoffs for UK, EU and US teams
+**27 Languages · 24–48h Advance Slot · UTC+8 Overnight**
+Rolling ~35–40 pp/day capacity for UK, EU, Nordic & US agencies, LSPs and reporting studios
 
 ## How It Works
 
@@ -35,6 +35,46 @@ Asynchronous handoffs for UK, EU and US teams
 3. ### 03 Overnight White-Label Delivery
 
    We agree on turnaround and batch milestones upfront. Receive the remediated PDF, 4K Before/After Result Card, QA Certificate PDF and split-screen reading-order preview—either neutral or automatically branded with your agency logo.
+
+## Built for Three White-Label Partner Workflows
+
+We work strictly behind the scenes under NDA—never pitching your end-clients. Choose the track that matches your delivery pipeline.
+
+TRANSLATION AGENCIES (LSPs)
+
+### Multilingual PDF/UA Overflow Across 27 Languages
+
+Keep your DTP team focused on translation layout. Send layout-locked localized PDFs across all 24 EU languages plus US/UK English, Mexican Spanish, and Chinese—we handle native BCP 47 tagging, Unicode glyph fidelity, mother-tongue chart alt text, and per-language white-label QA certificates.
+
+* 27/27 localized editions verified 4-tab green in Windows PAC 2026 + NVDA
+* Same-template rolling batches (~35–40 pp/day) with 24–48h advance slot hold
+* Neutral or LSP-branded white-label QA certificates & SHA-256 manifests
+
+[Read LSP Overflow Guide →](https://cleartag-qa.github.io/guides/lsp-multilingual-pdf-ua-overflow/)[Browse 27 Languages →](https://cleartag-qa.github.io/languages/)
+
+ANNUAL & ESG DESIGN STUDIOS
+
+### Zero-Shift Remediation for Complex Financial & ESG Reports
+
+Protect board-approved InDesign spreads during Q1–Q2 reporting crunch. We tag stacked multi-level financial headers, cross-page statements, accounting footnotes, and vector charts directly at the structure layer—0.0000% pixel change, no unauthorized brand color edits.
+
+* 0.0000% visual change at 150 DPI—typography & grids stay locked
+* Explicit ID/Headers bindings, footnote <Lbl>/<Link>/<Note> & 100% numeric check
+* 4-day rolling delivery on 150p locked reports with 24–48h advance notice
+
+[Read Annual & ESG Studio Guide →](https://cleartag-qa.github.io/guides/annual-esg-report-design-agencies-pdf-ua/)[See Verified Samples →](https://cleartag-qa.github.io/#samples)
+
+PUBLIC-SECTOR WEB & AUDIT AGENCIES
+
+### ADA Title II, UK PSBAR 2018 & EU EN 301 549 Backlogs
+
+Clear municipal budgets, Statements of Accounts, and higher-ed financial reports for Drupal, Sitevision, and RGAA launches without burning senior web-team hours on manual Acrobat tagging.
+
+* Aligned with US ADA Title II, UK PSBAR 2018 & EU/Sweden EN 301 549
+* Five live US, UK & Swedish public reports verifiable in PAC 2026
+* Zero PII accepted · Standard white-label NDA & Contra Escrow
+
+[Read PAC 2026 Tables Guide →](https://cleartag-qa.github.io/guides/financial-tables-pac-2026/)[Request Free 2-Page Test →](https://cleartag-qa.github.io/#request-test)
 
 ## Remediated samples
 
@@ -180,11 +220,11 @@ A standard white-label NDA is available. Paid pilots include the remediated PDF,
 | Standard Pages WHOLESALE | **$5/page** text-first layouts | **50+ pages ongoing** clean text, headings & lists |
 | Complex Tables / Charts WHOLESALE | **$10–$12/page** dense data & visuals | **25+ pages ongoing** multi-column, tables & charts |
 
-Pilots include tables and charts with no rush fee. For reports of 150+ pages, ask for a custom fixed quote and staged batch delivery.
+Pilots include tables and charts with no rush fee. Dedicated table-heavy annual/ESG report pilots and multi-language LSP batch quotes are booked via Contra Escrow; for 150+ page reports or 2–27 language suites, ask for a custom fixed quote and staged rolling delivery.
 
 ## Frequently Asked Questions
 
-Clear answers on mixed-report pricing, 150-page schedules, Contra Escrow milestones, heading hierarchy, and white-label delivery.
+Clear answers on mixed-report pricing, 150-page and multi-language schedules, Contra Escrow fees, heading hierarchy, and white-label delivery.
 
 ### How are mixed text and table-heavy reports priced?
 
@@ -194,13 +234,19 @@ Text and narrative pages ($5/page for 50+ pages) and dense table or chart pages 
 
 ### What is the turnaround for a 150-page report, and when does the clock start?
 
-Standard turnaround for a 150-page table-heavy report is 5–7 business days in rolling daily batches so your team can QA early. Accelerated 4-business-day rolling delivery is available for born-digital, layout-locked reports with 24–48 hours’ advance notice by email (estimated date and page count) to reserve capacity at no cost (without advance notice, allow up to 24 hours to slot in). The turnaround clock officially starts only once both are in place: (1) we receive the final layout-locked PDF and confirm the fixed quote, and (2) the Contra Escrow kickoff deposit is funded (100% upfront for flat-rate Pilot Packs, or the 50% kickoff milestone for larger reports).
+Standard turnaround for a 150-page table-heavy report is 5–7 business days in rolling daily batches (~35–40 pages/day) so your team can QA early. Accelerated 4-business-day rolling delivery is available for born-digital, layout-locked reports with 24–48 hours’ advance notice by email (estimated date and page count) to reserve capacity at no cost (without advance notice, allow up to 24 hours to slot in). The turnaround clock officially starts only once both are in place: (1) we receive the final layout-locked PDF and confirm the fixed quote, and (2) the Contra Escrow kickoff deposit is funded (100% upfront for flat-rate Pilot Packs, or the 50% kickoff milestone for larger reports).
 
 
 
-### How do payment, invoicing, and escrow milestones work?
+### How do payment, invoicing, and Contra buyer-side fees work?
 
-All projects are billed exclusively through Contra Escrow (card or bank transfer, official company invoices and receipts, and zero extra platform fees on our end). Pilot packs are funded upfront in escrow; larger reports (such as 100–150+ pages) split 50% funded into escrow at kickoff and 50% released on final delivery after your PAC verification.
+All projects are billed exclusively through Contra Escrow, which protects both sides and issues official company invoices and receipts. Our quoted rates are our net fee with zero extra seller markup; Contra’s standard buyer-side checkout and payment-processing fees apply separately at checkout (selecting ACH or SEPA bank transfer keeps processing fees lowest). Pilot packs and engagements under $1,500 are funded 100% in escrow before kickoff; larger reports ($1,500+) split 50% at kickoff and 50% upon final delivery after your PAC 2026 verification.
+
+
+
+### How do multilingual LSP overflows (2–27 languages) and Q1–Q2 annual/ESG peaks work?
+
+For translation agencies (LSPs) and corporate reporting studios running multiple language editions of the same locked template, we confirm one fixed quote per edition (standard wholesale rates: $5 text / $10–$12 complex tables) and reserve rolling daily capacity (~35–40 pages/day) with 24–48 hours’ free advance notice. Each language edition receives native BCP 47 /Lang tagging, localized alt text, Windows PAC 2026 + NVDA verification, and its own white-label QA certificate.
 
 
 
@@ -212,11 +258,11 @@ PDF/UA-1 and PAC require any standalone PDF to start at H1, so a 2-page excerpt 
 
 ### How do you handle white-label branding, NDAs, and source color contrast issues?
 
-Deliverables can be completely unbranded or branded with your agency’s name and logo (PNG, JPEG, WebP, or vector SVG), with a standard white-label NDA available for paid and pre-publication work (public or non-PII institutional files only). Layout stays pixel-identical (0.0000% change); if original brand colors fail contrast, we preserve them by default and flag them clearly in the QA certificate unless you prefer an adjustment.
+Deliverables can be completely unbranded or branded with your agency’s name and logo (PNG, JPEG, WebP, or vector SVG), with a standard white-label NDA available for paid and pre-publication work (public or non-PII institutional and corporate reports only). Layout stays pixel-identical (0.0000% change); if original brand colors fail contrast, we preserve them by default and flag them clearly in the QA certificate unless you prefer an adjustment.
 
 ## Escrow, Scope & Direct Contact
 
-We use Contra Escrow for paid work. Verify zero PDF/UA-1 errors in PAC 2026 or axesCheck before approving release. Contra’s review and release terms apply.
+We use Contra Escrow exclusively for paid work (0% markup on our end; ACH/SEPA keeps buyer-side Contra processing fees lowest). Verify zero PDF/UA-1 errors in PAC 2026 before approving release. Contra’s review and release terms apply.
 
 [View Portfolio & Book on Contra](https://contra.com/owen_harborline_desk_3mhc63gm)
 

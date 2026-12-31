@@ -90,6 +90,12 @@
       return track("contra_click", {target});
     }
     if (a.origin !== location.origin) return;
+    const partner = a.closest("[data-partner-track]");
+    const trackId = partner?.dataset.partnerTrack;
+    if (/^(lsp|annual_esg|public_sector)$/.test(trackId))
+      track("partner_track_click", {track: trackId});
+    const guide = p.match(/^\/guides\/(?:([a-z0-9-]{1,100})\/?)?$/);
+    if (guide) track("guide_open", {guide: guide[1] || "index"});
     if (a.hreflang || a.closest(".lang-switch") || a.dataset.language || /\/languages\/$/.test(p))
       track("lang_switch", {language: a.hreflang || a.dataset.language || "languages"});
     else if (/\/benchmark\/$/.test(p) && !a.hash) track("benchmark_open");

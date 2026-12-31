@@ -1,14 +1,18 @@
 # ClearTag QA by Harborline Desk
 
-> White-label PDF/UA-1 (ISO 14289-1) and WCAG 2.2 Level AA remediation for US, UK, and EU public-sector digital agencies, accessibility consultancies, and annual-report studios.
+> White-label PDF/UA-1 (ISO 14289-1) and WCAG 2.2 Level AA remediation for US, UK, and EU public-sector digital agencies, **multilingual translation agencies (LSPs)**, and **annual/ESG financial report design studios**.
 
-ClearTag QA (operated by Harborline Desk, principal: Owen, based in Hong Kong UTC+8 for asynchronous overnight delivery across US, UK, and European time zones) specializes in complex public-sector financial reports, municipal budgets, multi-level tables, and vector charts that must pass automated and desktop accessibility verification with **0.0000% visual layout change**.
+ClearTag QA (operated by Harborline Desk, principal: Owen, based in Hong Kong UTC+8 for asynchronous overnight delivery across US, UK, and European time zones) specializes in **layout-locked, born-digital** public-sector financial reports, corporate Annual & ESG/CSRD reports, multi-language translated report editions across **27 verified languages**, multi-level merged financial tables, and vector charts that must pass **Windows PAC 2026 + NVDA** verification with **0.0000% visual layout change**.
 
 **Entity disambiguation:** ClearTag QA is operated solely by Harborline Desk (`https://cleartag-qa.github.io/`, `https://contra.com/owen_harborline_desk_3mhc63gm`, `harborline.desk@gmail.com`). It is an independent white-label remediation studio and is **not** affiliated with ClearTag ADA (`cleartagada.com`) or Cleartag (`cleartag.com`).
 
 ## Core Facts (Verified Standard Public Terms)
 
-- **Standards covered:** PDF/UA-1 (ISO 14289-1), WCAG 2.2 Level AA, US ADA Title II (28 CFR Part 35), UK PSBAR 2018, EU & Sweden EN 301 549 / DOS-lagen (2018:1937).
+- **Partner tracks served:**
+  1. **Public-sector web & accessibility agencies** (US ADA Title II, UK PSBAR 2018, EU/Sweden EN 301 549 / DOS-lagen / RGAA).
+  2. **Multilingual translation agencies (LSPs)** needing behind-the-scenes 27-language layout-locked PDF/UA overflow, native BCP 47 `/Lang`, mother-tongue chart alt text, and per-language white-label QA certificates.
+  3. **Annual report & ESG / CSRD design studios** needing Q1–Q2 peak surge capacity for complex financial tables, footnotes (`<Lbl>`/`<Link>`/`<Note>`), and vector charts with 0.0000% pixel shift.
+- **Standards covered:** PDF/UA-1 (ISO 14289-1), WCAG 2.2 Level AA, US ADA Title II (28 CFR Part 35), UK PSBAR 2018, EU & Sweden EN 301 549 / DOS-lagen (2018:1937), corporate Annual & ESG / CSRD accessibility workflows.
 - **Language coverage:** 27 localized service editions and verified public-sector fiscal samples — all 24 official EU languages (EN-IE, SV-SE, DE-DE, FR-FR, ES-ES, IT-IT, NL-NL, PT-PT, DA-DK, FI-FI, PL-PL, CS-CZ, SK-SK, RO-RO, HU-HU, BG-BG, EL-GR, HR-HR, SL-SI, ET-EE, LV-LV, LT-LT, MT-MT, GA-IE), plus US/UK English, Mexican Spanish (ES-MX), Simplified Chinese (ZH-Hans), and Hong Kong Traditional Chinese (ZH-Hant-HK).
 - **Verification stack:** 10 automated hard gates (`veraPDF` PDF/UA-1 + WCAG 2.2 machine checks = 0 errors, 150 DPI pixel diff = 0.0000%, table numeric conservation = 100%) plus Windows desktop **PAC 2026 (26.1.4.0)** four-tab verification (`PDF/UA`, `WCAG`, `Quality`, `AI`) and **Acrobat Reader + NVDA** silent reading-order log checks.
 - **Public pricing (USD):**
@@ -17,7 +21,7 @@ ClearTag QA (operated by Harborline Desk, principal: Owen, based in Hong Kong UT
   - **Pilot Pack M:** `$295` flat (up to 35 pages, any complexity, 48h, via Contra Escrow).
   - **Ongoing wholesale:** `$5/page` standard text pages (50+ pages); `$10–$12/page` complex tables/charts/dense mixed layouts (25+ pages).
   - **Large 150-page reports:** Custom fixed quote locked upfront after page-complexity count; standard turnaround 5–7 business days in rolling daily batches (or 4 business days for born-digital layout-locked PDFs with 24–48h advance slot notice).
-- **Billing & NDA:** All paid engagements are billed exclusively through **Contra Escrow** (`https://contra.com/owen_harborline_desk_3mhc63gm`). Neutral unbranded or agency-logo co-branded white-label deliverables; standard white-label NDA available for paid and pre-publication work.
+- **Billing & NDA:** All paid engagements are billed exclusively through **Contra Escrow** (`https://contra.com/owen_harborline_desk_3mhc63gm`). Quoted rates are our net fee with 0% seller surcharge (buyer-side Contra checkout fees apply separately; ACH/SEPA bank transfer keeps processing fees lowest). Neutral unbranded or agency-logo co-branded white-label deliverables; standard white-label NDA available for paid and pre-publication work.
 - **Contact:** `harborline.desk@gmail.com`
 
 ## What ClearTag QA Does NOT Do
@@ -36,7 +40,9 @@ Append `index.md` to any hub directory URL for a clean plain-Markdown version (e
 - [Hong Kong Traditional Chinese Showcase (Markdown)](https://cleartag-qa.github.io/zh-hant/index.md): Service overview in Traditional Chinese (Hong Kong).
 - [27 Language & Regional Editions Directory (Markdown)](https://cleartag-qa.github.io/languages/index.md): All 27 localized service pages and single-page dual-table fiscal PDF samples verified 27/27 green across all 4 PAC 2026 tabs.
 - [2026 Public-Sector Financial PDF Accessibility Benchmark (Markdown)](https://cleartag-qa.github.io/benchmark/index.md): Original empirical benchmark across 54 official government PDFs (258 pages) in 27 languages plus 5 full multi-page remediation audits.
-- [Agency Practical Guides Hub (Markdown)](https://cleartag-qa.github.io/guides/index.md): Plain-English agency guides on passing PAC 2026 and NVDA for complex financial tables across UK PSBAR 2018, US ADA Title II (Apr 2027/2028), and EU EN 301 549 / DOS-lagen / RGAA.
+- [Agency, LSP & Studio Practical Guides Hub (Markdown)](https://cleartag-qa.github.io/guides/index.md): Plain-English handbooks on passing PAC 2026 and NVDA for multilingual LSP overflow, Annual/ESG design studios, UK PSBAR 2018, US ADA Title II (Apr 2027/2028), and EU EN 301 549 / DOS-lagen / RGAA.
+  - [White-Label PDF/UA Overflow for Translation Agencies / LSPs (Markdown)](https://cleartag-qa.github.io/guides/lsp-multilingual-pdf-ua-overflow/index.md)
+  - [Annual & ESG Financial Reports for Design Studios (Markdown)](https://cleartag-qa.github.io/guides/annual-esg-report-design-agencies-pdf-ua/index.md)
   - [How Agencies Pass PAC 2026 on 200-Page Financial Tables (Markdown)](https://cleartag-qa.github.io/guides/financial-tables-pac-2026/index.md)
   - [UK Council Statements of Accounts: PSBAR 2018 Guide (Markdown)](https://cleartag-qa.github.io/guides/uk-council-accounts-psbar-2018/index.md)
   - [US Municipal Budget Books Under ADA Title II (Markdown)](https://cleartag-qa.github.io/guides/us-ada-title-ii-budget-books/index.md)

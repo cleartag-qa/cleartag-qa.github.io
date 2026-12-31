@@ -1,10 +1,10 @@
 Source: https://cleartag-qa.github.io/sv/
 
-EU/Sverige EN 301 549 (DOS-lagen) · UK PSBAR 2018 · US ADA Title II
+Offentliga byråer · Flerspråkiga LSP (27 språk) · Års- & hållbarhetsredovisningar (ESG)
 
-# White-label-anpassning av PDF/UA-1 & WCAG 2.2 AA för offentliga rapporter
+# White-label-anpassning av PDF/UA-1 & WCAG 2.2 AA — 27 språk, noll layoutförskjutning
 
-Skicka två komplexa sidor ur en årsredovisning eller budget. Inom 24 timmar levererar vi en korrekt taggad PDF och fullständig QA-dokumentation – helt kostnadsfritt.
+Layoutlåst tillgänglighetsanpassning för komplexa ekonomitabeller, års- och hållbarhetsredovisningar samt flerspråkiga utgåvor. Skicka två krävande sidor – vi levererar taggad PDF verifierad i Windows PAC 2026 + NVDA inom 24 timmar, kostnadsfritt.
 
 [Beställ gratis 2-sidorstest](https://cleartag-qa.github.io/sv/#request-test)
 [Se exempel](https://cleartag-qa.github.io/sv/#samples)
@@ -12,17 +12,17 @@ Skicka två komplexa sidor ur en årsredovisning eller budget. Inom 24 timmar le
 
 ## Leveranskriterier
 
-veraPDF PDF/UA-1-fel
+veraPDF + PAC 2026-fel
 :   0
 
 Visuell pixelförändring
 :   0.0000%
 
-**10 automatiserade kvalitetskontroller + visuell granskning sida för sida**
-Läsordning, sifferkontroll i tabeller och flergradiga tabellrubriker
+**Windows PAC 2026 + NVDA-verifierad · 10 hårda kontroller**
+Flergradiga tabellrubriker, fotnotslänkar, 100 % sifferkontroll & white-label QA-intyg
 
-**Hongkong UTC+8 · Leverans över natten**
-Asynkron överlämning anpassad för svenska, europeiska och amerikanska team
+**27 språk · 24–48 tim förbokning · UTC+8 över natten**
+Löpande kapacitet (~35–40 sidor/dag) för svenska, europeiska och amerikanska byråer & LSP
 
 ## Så fungerar det
 
@@ -35,6 +35,46 @@ Asynkron överlämning anpassad för svenska, europeiska och amerikanska team
 3. ### 03 White-label-leverans över natten
 
    Vi kommer överens om tidsplan och delleveranser i förväg. Ni får den anpassade PDF-filen, 4K-resultatkort (före/efter), QA-intyg i PDF-format och delad skärmläsarvy – neutralt eller automatiskt märkt med er byrås logotyp.
+
+## Anpassat för tre white-label-flöden
+
+Vi arbetar strikt bakom kulisserna under sekretess (NDA) och kontaktar aldrig era slutkunder. Välj det spår som passar ert flöde.
+
+ÖVERSÄTTNINGSBYRÅER (LSP)
+
+### Flerspråkig PDF/UA-kapacitet i 27 språk
+
+Låt ert DTP-team fokusera på layouten. Skicka låsta översatta PDF-utgåvor i EU:s samtliga 24 officiella språk samt engelska, mexikansk spanska och kinesiska – vi levererar korrekt BCP 47-språkmärkning, alt-texter på målspråket och separata white-label QA-intyg per språk.
+
+* 27 av 27 språkversioner godkända i PAC 2026 (alla 4 flikar) + NVDA
+* Löpande leverans (~35–40 sidor/dag) med kostnadsfri 24–48 tim förbokning
+* Neutrala eller byråmärkta QA-intyg & SHA-256-verifikation per utgåva
+
+[Läs guide för översättningsbyråer (EN) →](https://cleartag-qa.github.io/guides/lsp-multilingual-pdf-ua-overflow/)[Utforska 27 språkversioner →](https://cleartag-qa.github.io/languages/)
+
+DESIGNBYRÅER · ÅRS- & ESG-RAPPORTER
+
+### Noll pixelförändring på komplexa års- & hållbarhetsredovisningar
+
+Bevara godkända InDesign-uppslag under högsäsongen Q1–Q2. Vi bygger semantisk taggning för flerradiga ekonomitabeller, fotnoter och vektordiagram direkt i den låsta PDF-filen – 0,0000 % visuell ändring och inga oönskade färgändringar.
+
+* 0,0000 % pixelförändring vid 150 DPI – typografi och marginaler förblir låsta
+* Full ID/Headers-bindning, fotnotslänkar (<Lbl>/<Link>/<Note>) & sifferkontroll
+* 4 arbetsdagars löpande leverans på 150 sidor vid 24–48 tim förvarning
+
+[Läs guide för års- & ESG-byråer (EN) →](https://cleartag-qa.github.io/guides/annual-esg-report-design-agencies-pdf-ua/)[Se verifierade exempel →](https://cleartag-qa.github.io/sv/#samples)
+
+OFFENTLIGA WEBB- & GRANSKNINGSBYRÅER
+
+### DOS-lagen, EN 301 549, UK PSBAR 2018 & US ADA Title II
+
+Rensa kommunala årsredovisningar, budgetar och högskolerapporter för Sitevision-, Drupal- och RGAA-lanseringar utan att binda upp ert eget team i manuell Acrobat-taggning.
+
+* Anpassat för EN 301 549 / DOS-lagen, UK PSBAR 2018 & US ADA Title II
+* Fem publika rapporter från Sverige, London och USA kontrollerbara i PAC 2026
+* Inga personuppgifter (PII) · Standard NDA & Contra Escrow
+
+[Läs PAC 2026-tabellguide (EN) →](https://cleartag-qa.github.io/guides/financial-tables-pac-2026/)[Beställ gratis 2-sidorstest →](https://cleartag-qa.github.io/sv/#request-test)
 
 ## Verifierade exempel
 
@@ -180,11 +220,11 @@ Standardiserat sekretessavtal (NDA) för white-label-uppdrag ingår vid behov. B
 | Standardsidor VOLYMPRIS | **$5/sida** textdominerad layout | **Löpande 50+ sidor** löptext, rubriker & listor |
 | Komplexa tabeller / diagram VOLYMPRIS | **$10–$12/sida** tät sifferdata & grafik | **Löpande 25+ sidor** flerspalt, tabeller & diagram |
 
-Pilotpaket inkluderar tabeller och diagram utan tillägg för brådskande leverans. För rapporter på 150+ sidor erbjuder vi fast paketpris och etappvisa delleveranser.
+Pilotpaket inkluderar tabeller och diagram utan tillägg för brådskande leverans. Särskilda pilotpaket för tabelltunga års-/ESG-rapporter och flerspråkiga LSP-batcher bokas via Contra Escrow; för rapporter på 150+ sidor eller 2–27 språk erbjuder vi fast paketpris och etappvisa delleveranser.
 
 ## Vanliga frågor
 
-Snabba svar om prissättning av blandade rapporter, tidsplan för 150 sidor, betalning via Contra Escrow, rubrikhierarki och white-label-leverans.
+Snabba svar om prissättning av blandade rapporter, 150-sidors och flerspråkiga tidsplaner, Contras köparavgifter, rubrikhierarki och white-label-leverans.
 
 ### Hur prissätts rapporter med både löptext och täta tabeller?
 
@@ -194,13 +234,19 @@ Text- och löptextsidor ($5/sida vid 50+ sidor) samt sidor med täta tabeller el
 
 ### Vad är leveranstiden för en 150-sidig rapport, och när startar tidsräkningen?
 
-Standardleveranstid för en tabelltung rapport på 150 sidor är 5–7 arbetsdagar i löpande dagliga delbatcher så att ert team kan börja granska tidigt. Snabbare löpande leverans på 4 arbetsdagar erbjuds för digitalt skapade, layoutlåsta rapporter när ni ger 24–48 timmars framförhållning via e-post (uppskattat datum och sidantal) för att reservera kapacitet kostnadsfritt (utan framförhållning, räkna med upp till 24 timmar för inplanering). Tidsräkningen startar officiellt först när båda villkoren är uppfyllda: (1) vi har mottagit den slutliga layoutlåsta PDF-filen och bekräftat det fasta totalpriset, och (2) startdepositionen i Contra Escrow är insatt (100 % i förskott för fasta Pilotpaket, eller 50 % startmilstolpe för större rapporter).
+Standardleveranstid för en tabelltung rapport på 150 sidor är 5–7 arbetsdagar i löpande dagliga delbatcher (~35–40 sidor/dag) så att ert team kan börja granska tidigt. Snabbare löpande leverans på 4 arbetsdagar erbjuds för digitalt skapade, layoutlåsta rapporter när ni ger 24–48 timmars framförhållning via e-post (uppskattat datum och sidantal) för att reservera kapacitet kostnadsfritt (utan framförhållning, räkna med upp till 24 timmar för inplanering). Tidsräkningen startar officiellt först när båda villkoren är uppfyllda: (1) vi har mottagit den slutliga layoutlåsta PDF-filen och bekräftat det fasta totalpriset, och (2) startdepositionen i Contra Escrow är insatt (100 % i förskott för fasta Pilotpaket, eller 50 % startmilstolpe för större rapporter).
 
 
 
-### Hur fungerar betalning, fakturering och delbetalningar via escrow?
+### Hur fungerar betalning, fakturering och köparavgifter i Contra Escrow?
 
-Alla uppdrag faktureras och betalas uteslutande via Contra Escrow (kort eller banköverföring, officiella företagsfakturor och kvitton, utan extra plattformsavgifter från vår sida). Pilotpaket deponeras i sin helhet vid uppstart; större rapporter (t.ex. 100–150+ sidor) delas upp i 50 % deposition i escrow vid uppstart och 50 % utbetalning vid slutleverans efter er verifiering i PAC.
+Alla uppdrag faktureras och betalas uteslutande via Contra Escrow med officiella företagsfakturor och kvitton. Våra priser är vårt nettopris utan extra påslag från vår sida; Contras ordinarie köparavgifter för plattform och betalning tillkommer separat i kassan (SEPA- eller ACH-banköverföring ger lägst avgifter). Pilotpaket och uppdrag under $1 500 deponeras 100 % vid uppstart; större rapporter ($1 500+) delas upp i 50 % vid uppstart och 50 % vid slutleverans efter er verifiering i PAC 2026.
+
+
+
+### Hur hanterar ni flerspråkiga LSP-projekt (2–27 språk) och högsäsong för års-/ESG-rapporter?
+
+För översättningsbyråer (LSP) och designbyråer som levererar flera språkversioner av samma layoutlåsta mall ger vi ett fast totalpris per utgåva enligt volympriser ($5 standardsidor / $10–$12 komplexa tabeller) och reserverar löpande kapacitet (~35–40 sidor/dag) vid 24–48 tim kostnadsfri förbokning. Varje språk får korrekt BCP 47 /Lang-tagg, alt-texter på målspråket, Windows PAC 2026 + NVDA-kontroll och eget white-label QA-intyg.
 
 
 
@@ -212,11 +258,11 @@ PDF/UA-1 och PAC kräver att varje fristående PDF inleds med H1, så ett 2-sidi
 
 ### Hur hanterar ni white-label-leverans, sekretessavtal (NDA) och kontrastbrister i källfilen?
 
-Leveranserna kan vara helt neutrala utan avsändare eller profilerade under ert eget varumärke med er byrås namn och logotyp (PNG, JPEG, WebP eller vektor-SVG), med standardiserat white-label-sekretessavtal (NDA) för betalda och opublicerade uppdrag (endast offentliga eller icke-personuppgiftsbärande institutionella filer). Layouten förblir pixelidentisk (0,0000 % förändring); om ursprungliga profilfärger brister i kontrast bevarar vi dem som standard och markerar dem tydligt i QA-intyget om ni inte föredrar en justering.
+Leveranserna kan vara helt neutrala utan avsändare eller profilerade under ert eget varumärke med er byrås namn och logotyp (PNG, JPEG, WebP eller vektor-SVG), med standardiserat white-label-sekretessavtal (NDA) för betalda och opublicerade uppdrag (endast offentliga eller icke-personuppgiftsbärande rapporter). Layouten förblir pixelidentisk (0,0000 % förändring); om ursprungliga profilfärger brister i kontrast bevarar vi dem som standard och markerar dem tydligt i QA-intyget om ni inte föredrar en justering.
 
 ## Deposition, avgränsning & direktkontakt
 
-Betalda uppdrag hanteras via Contra Escrow. Verifiera noll fel i PAC 2026 eller axesCheck innan utbetalningen frigörs. Contras villkor för granskning och utbetalning gäller.
+Betalda uppdrag hanteras uteslutande via Contra Escrow (0 % påslag från vår sida; SEPA/ACH ger lägst köparavgift). Verifiera noll fel i PAC 2026 innan utbetalningen frigörs. Contras villkor för granskning och utbetalning gäller.
 
 [Visa portfolio & boka på Contra](https://contra.com/owen_harborline_desk_3mhc63gm)
 

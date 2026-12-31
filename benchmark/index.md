@@ -2,7 +2,7 @@ Source: https://cleartag-qa.github.io/benchmark/
 
 # 2026 Public-Sector Financial PDF Accessibility Benchmark: 54 Official Reports Across 27 Languages
 
-> Empirical findings from inspecting 54 government and institutional fiscal PDFs (258 pages) across 27 languages plus 5 full multi-page public-sector remediations verified in `veraPDF`, Windows **PAC 2026 (26.1.4.0)**, and **Acrobat Reader + NVDA 2026.3.3**.
+> Empirical findings from inspecting 54 government and institutional fiscal PDFs (258 pages) across 27 languages plus 5 full multi-page public-sector remediations verified in `veraPDF`, Windows **PAC 2026 (26.1.4.0)**, and **Acrobat Reader + NVDA 2026.3.3**—built as a transparent QA reference for public-sector web agencies, **multilingual translation agencies (LSPs)**, and **annual/ESG financial report design studios**.
 
 ## Executive Summary (Answer-First)
 
@@ -50,8 +50,8 @@ Automated tagging accelerates structural scaffolding, but real agency-grade zero
 - **Measured end-to-end delivery schedule for 150-page reports (including human table/footnote/alt-text QA and 2h final sign-off):**
   - **Text-heavy standard layouts:** 7–12 hours (**1–2 business days**)
   - **Mixed narrative, tables, and charts:** 14.5–27 hours (**2–4 business days**)
-  - **Dense multi-level financial tables and footnotes:** 32–52 hours (**4–7 business days**; **4 business days** in rolling daily batches with 24–48h advance slot reservation)
+  - **Dense multi-level financial tables and footnotes:** 32–52 hours (**4–7 business days**; **4 business days** in rolling daily batches of ~35–40 pages/day with 24–48h advance slot reservation — ideal for **Q1–Q2 annual/ESG report sprints** and **multi-language LSP edition waves**)
 
-## 5. How Agencies Can Verify This Independently
+## 5. How Agencies, LSPs & Reporting Studios Can Verify This Independently
 
-Every sample PDF, the 1-page Rate Card, and the 7-page Standard SOW v2.0 (5,115 passed checks, 0 errors, 0 warnings in PAC 2026) are published openly on [cleartag-qa.github.io](https://cleartag-qa.github.io/). Download any file and test it directly in **PAC 2026**, **veraPDF**, or **NVDA**—or email two challenging pages from your next public or non-PII financial report to `harborline.desk@gmail.com` for a free 24-hour stress test.
+Every sample PDF, the 1-page Rate Card, and the 7-page Standard SOW v2.0 (5,115 passed checks, 0 errors, 0 warnings in PAC 2026) are published openly on [cleartag-qa.github.io](https://cleartag-qa.github.io/). Download any file and test it directly in **PAC 2026**, **veraPDF**, or **NVDA**, read our dedicated playbooks for [LSP multilingual PDF/UA overflow](../guides/lsp-multilingual-pdf-ua-overflow/) and [Annual & ESG report design studios](../guides/annual-esg-report-design-agencies-pdf-ua/), or email two challenging pages from your next public or non-PII financial report to `harborline.desk@gmail.com` for a free 24-hour stress test.

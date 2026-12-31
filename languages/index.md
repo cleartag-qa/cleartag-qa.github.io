@@ -62,6 +62,20 @@ Choose a language and region to download a sample, see the test results or reque
 
 [**Español (México)**México](https://cleartag-qa.github.io/languages/es-mx/)
 
+## Agency/LSP White-Label & Contra Escrow
+
+Wholesale from 50 standard pages at $5/page or 25 complex table/chart pages at $10–$12/page.
+Reserve a slot 24–48h in advance.
+
+[Pilot S · $150 flat](https://contra.com/s/sAOBvEoA-pdfua-1-remediation-pilot-pack-s-up-to-15-pages) ·
+[Pilot M · $295 flat](https://contra.com/s/kWPEcclg-pdfua-1-remediation-pilot-pack-m-up-to-35-pages) ·
+[Custom multilingual or annual report escrow](https://contra.com/owen_harborline_desk_3mhc63gm)
+
+QA certificates (PDF) · [Neutral sample](https://cleartag-qa.github.io/assets/samples/saccounty_budget_3p_qa_certificate_neutral.pdf) ·
+[Co-branded sample](https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_qa_certificate_cobranded.pdf)
+
+[LSP multilingual PDF/UA overflow guide →](https://cleartag-qa.github.io/guides/lsp-multilingual-pdf-ua-overflow/)
+
 ## What we tested
 
 Each one-page PDF presents selected figures from two official publications in new, tagged tables. The sources are linked on each page. These independent examples carry no endorsement from the original publishers.
