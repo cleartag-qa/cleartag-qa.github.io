@@ -65,7 +65,9 @@ Plain-English agency, LSP, and design-studio handoff guides (strictly behind-the
 
 - **Free 2-Page Stress Test:** `$0` — send 2 hardest pages from a public or non-PII financial report; returned within 24 hours.
 - **Pilot Pack S (flat, all-inclusive):** `$150` — up to 15 pages, any complexity, 24–48h ([Book on Contra](https://contra.com/s/sAOBvEoA-pdfua-1-remediation-pilot-pack-s-up-to-15-pages)).
-- **Pilot Pack M (flat, all-inclusive):** `$295` — up to 35 pages, any complexity, 48h ([Book on Contra](https://contra.com/s/kWPEcclg-pdfua-1-remediation-pilot-pack-m-up-to-35-pages)).
+- **Pilot Pack M (flat, all-inclusive):** `$295` — up to 35 mixed pages, any complexity, 48h ([Book on Contra](https://contra.com/s/kWPEcclg-pdfua-1-remediation-pilot-pack-m-up-to-35-pages)).
+- **Annual & ESG Financial Report Pilot (flat):** `$350` — up to 35 dense table/chart/footnote pages, 48h ([Book on Contra](https://contra.com/s/NFqovgYk-annual-and-esg-financial-report-pdfua-pilot-up-to-35-pages)).
+- **Multilingual LSP & Agency Overflow (27 languages):** Starting at `$350` ([Book on Contra](https://contra.com/s/cRAYMNY6-multilingual-lsp-pdfua-overflow-27-languages-white-label)).
 - **Wholesale Standard Pages:** `$5/page` (50+ pages ongoing; narrative text, covers, dividers, simple lists).
 - **Wholesale Complex Pages:** `$10–$12/page` (25+ pages ongoing; data/financial tables, charts requiring alt text, multi-column layouts, dense footnotes).
 - **150-Page Reports:** Pre-quoted with one fixed total after automated page-complexity counting. Standard turnaround is **5–7 business days** in rolling daily batches (~35–40 pages/day), or **4 business days** for born-digital layout-locked PDFs with 24–48h advance slot reservation by email.

@@ -56,6 +56,6 @@ Evaluating overflow DTP / PDF/UA vendors for your roster? Email `harborline.desk
 
 - **Browse all 27 verified language editions:** [cleartag-qa.github.io/languages/](../../languages/)
 - **Review 54-report empirical data:** [2026 Multilingual Benchmark](../../benchmark/)
-- **Book or review escrow terms:** [ClearTag QA on Contra](https://contra.com/owen_harborline_desk_3mhc63gm) · [Standard SOW v2.0 (PDF)](../../assets/ClearTag_QA_Standard_SOW_v2.0.pdf)
+- **Book Multilingual LSP Overflow on Contra Escrow:** [Multilingual LSP PDF/UA Overflow — 27 Languages (Starting at $350)](https://contra.com/s/cRAYMNY6-multilingual-lsp-pdfua-overflow-27-languages-white-label) · [Full Contra Profile](https://contra.com/owen_harborline_desk_3mhc63gm) · [Standard SOW v2.0 (PDF)](../../assets/ClearTag_QA_Standard_SOW_v2.0.pdf)
 
 **Related Guides:** [Annual & ESG Financial Reports for Design Studios](../annual-esg-report-design-agencies-pdf-ua/) · [Passing PAC 2026 on 200-Page Financial Tables](../financial-tables-pac-2026/) · [European Municipal Annual Reports (EN 301 549 & RGAA)](../eu-arsredovisning-rgaa-pdf-ua/)

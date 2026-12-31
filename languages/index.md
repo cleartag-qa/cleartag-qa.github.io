@@ -69,7 +69,9 @@ Reserve a slot 24–48h in advance.
 
 [Pilot S · $150 flat](https://contra.com/s/sAOBvEoA-pdfua-1-remediation-pilot-pack-s-up-to-15-pages) ·
 [Pilot M · $295 flat](https://contra.com/s/kWPEcclg-pdfua-1-remediation-pilot-pack-m-up-to-35-pages) ·
-[Custom multilingual or annual report escrow](https://contra.com/owen_harborline_desk_3mhc63gm)
+[Annual & ESG Pilot · $350](https://contra.com/s/NFqovgYk-annual-and-esg-financial-report-pdfua-pilot-up-to-35-pages) ·
+[Multilingual LSP Overflow (27 langs)](https://contra.com/s/cRAYMNY6-multilingual-lsp-pdfua-overflow-27-languages-white-label) ·
+[Contra profile](https://contra.com/owen_harborline_desk_3mhc63gm)
 
 QA certificates (PDF) · [Neutral sample](https://cleartag-qa.github.io/assets/samples/saccounty_budget_3p_qa_certificate_neutral.pdf) ·
 [Co-branded sample](https://cleartag-qa.github.io/assets/samples/macomb_heerf_3p_qa_certificate_cobranded.pdf)

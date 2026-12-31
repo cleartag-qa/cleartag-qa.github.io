@@ -86,7 +86,11 @@
     if (a.protocol === "mailto:") return track("mailto_click");
     const p = a.pathname;
     if (a.hostname === "contra.com") {
-      const target = p.includes("pilot-pack-s-") ? "pilot_s" : p.includes("pilot-pack-m-") ? "pilot_m" : "profile";
+      const target = p.includes("pilot-pack-s-") ? "pilot_s"
+        : p.includes("pilot-pack-m-") ? "pilot_m"
+        : p.includes("annual-and-esg-") ? "annual_esg_350"
+        : p.includes("multilingual-lsp-") ? "lsp_overflow_350"
+        : "profile";
       return track("contra_click", {target});
     }
     if (a.origin !== location.origin) return;

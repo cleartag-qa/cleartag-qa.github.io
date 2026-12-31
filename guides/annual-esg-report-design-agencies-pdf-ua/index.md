@@ -66,6 +66,6 @@ Want to benchmark our quality on a real spread before your peak reporting rush? 
 
 - **Inspect 5 real multi-page financial remediations:** [ClearTag QA Main Showcase](../../#samples)
 - **Check 27 multilingual editions (incl. Swedish, German, French, Dutch, UK/US English):** [27 Language Editions](../../languages/)
-- **Review terms & escrow:** [ClearTag QA on Contra](https://contra.com/owen_harborline_desk_3mhc63gm) · [Standard SOW v2.0 (PDF)](../../assets/ClearTag_QA_Standard_SOW_v2.0.pdf)
+- **Book Financial/ESG Pilot on Contra Escrow:** [Annual & ESG Financial Report Pilot — $350 Flat (Up to 35 Table/Chart Pages)](https://contra.com/s/NFqovgYk-annual-and-esg-financial-report-pdfua-pilot-up-to-35-pages) · [Full Contra Profile](https://contra.com/owen_harborline_desk_3mhc63gm) · [Standard SOW v2.0 (PDF)](../../assets/ClearTag_QA_Standard_SOW_v2.0.pdf)
 
 **Related Guides:** [White-Label PDF/UA Overflow for LSP Translation Agencies](../lsp-multilingual-pdf-ua-overflow/) · [Passing PAC 2026 on 200-Page Financial Tables](../financial-tables-pac-2026/) · [UK Council Statements of Accounts (PSBAR 2018)](../uk-council-accounts-psbar-2018/)
